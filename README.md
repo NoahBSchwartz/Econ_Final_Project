@@ -1,6 +1,6 @@
 Recently, frontier AI labs (OpenAI, Anthropic, Google DeepMind) have published responsible scaling policies (RSPs) to describe their plans for aligning and mitigating risks from increasingly intelligent autonomous systems [1, 2, 3]. Every RSP relies, in part, on leveraging weaker AI agents to gather, integrate, and elicit information to make progress towards the goal of aligning larger, potentially superintelligent, systems.
 
-The Anthropic RSP provides the most specific details on leveraging agents. They describe a team of ``interpretability specialists'' who have access to a larger, more intelligent model's internals. Their goal is to gather information with probes, logit scores, training data analysis, black-box and white-box red-teaming techniques, and adversarial prompting to ``prove'' a model is either safe or dangerous before release.
+The Anthropic RSP provides the most specific details on leveraging agents. They describe a team of interpretability specialists who have access to a larger, more intelligent model's internals. Their goal is to gather information with probes, logit scores, training data analysis, black-box and white-box red-teaming techniques, and adversarial prompting to ``prove'' a model is either safe or dangerous before release.
 
 Despite the immense reliance on this pillar of development, very little formal work has gone into describing how exactly agents will work together to accomplish goals. This paper describes a few small starting experiments towards tying decision-theoretic concepts into agentic workflows.
 
