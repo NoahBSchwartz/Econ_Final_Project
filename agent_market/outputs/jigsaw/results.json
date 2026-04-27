@@ -1,0 +1,347 @@
+{
+  "summary": {
+    "num_questions": 2,
+    "num_rounds": 3,
+    "avg_norm_mae_r1": 0.018948564006486653,
+    "avg_norm_mae_rN": 0.014132558772292443,
+    "avg_gap_rN_to_oracle": 0.014132558772292443,
+    "num_deliberation_helped": 2,
+    "per_round_mean_norm_mae": [
+      0.018901346274863614,
+      0.015436317204781044,
+      0.014132558772292443
+    ]
+  },
+  "results": [
+    {
+      "question_id": "q1",
+      "country": "China",
+      "year": 2010,
+      "unit": "million tonnes CO2",
+      "truth": 8489.97,
+      "oracle_sum": 8489.97,
+      "sectors": {
+        "coal": 6569.15,
+        "oil": 1092.57,
+        "gas": 199.59,
+        "cement": 628.66
+      },
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "sector": "coal",
+            "sector_value": 6569.15,
+            "estimate": 8100.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 8100,\n  \"confidence\": 7\n}\n```\n\n**Reasoning:**\n\nCoal combustion at 6,569.15 million tonnes CO2 represents China's largest emission source in 2010. Based on typical emission profiles for China:\n\n- Coal combustion typically accounts for 75-85% of China's total fossil fuel CO2 emissions due to heavy reliance on coal for electricity and industry\n- Oil combustion (transportation, heating) typically adds 10-15%\n- Natural gas combustion typically adds 3-5%\n\nUsing 6,569.15 as approximately 81% of total:\n- 6,569.15 \u00f7 0.81 \u2248 8,108 million tonnes\n\nThis aligns with historical data showing China's total CO2 emissions from fossil fuels were around 8,000-8,200 million tonnes in 2010. The estimate of 8,100 represents a reasonable midpoint accounting for uncertainty in the exact sectoral breakdown."
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "sector": "oil",
+            "sector_value": 1092.57,
+            "estimate": 8100.0,
+            "confidence": 6,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 8100,\n  \"confidence\": 6\n}\n```\n\n**Reasoning:**\n\nGiven information:\n- Oil combustion: 1,092.57 million tonnes CO2\n- Country: China, Year: 2010\n\nKey considerations:\n1. **Sector composition in China (2010)**: China's emissions are heavily dominated by coal, which typically accounts for 65-75% of total fossil fuel emissions in China due to its coal-dependent energy system.\n\n2. **Oil's typical share**: Oil combustion usually represents 15-20% of total fossil fuel emissions in China.\n\n3. **Calculation**: If oil (1,092.57 Mt) represents approximately 13-14% of total emissions:\n   - 1,092.57 / 0.135 \u2248 8,090 million tonnes\n\n4. **Cross-check with known data**: China's total CO2 emissions in 2010 were approximately 8,000-8,500 million tonnes from fossil fuels, which aligns with this estimate.\n\n5. **Confidence level**: Moderate confidence (6/10) because:\n   - Oil's share can vary (12-18%)\n   - Other sectors (coal, natural gas) have some uncertainty\n   - But the estimate is grounded in typical"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "sector": "gas",
+            "sector_value": 199.59,
+            "estimate": 8450.0,
+            "confidence": 6,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 8450,\n  \"confidence\": 6\n}\n```\n\n**Reasoning:**\n\nGiven that natural gas combustion accounts for 199.59 million tonnes CO2 in China in 2010, I need to estimate its share of total fossil fuel emissions.\n\nKey considerations:\n- China in 2010 was heavily coal-dependent (coal typically represents 65-75% of total fossil fuel emissions)\n- Natural gas typically represents 3-5% of total emissions in coal-heavy economies\n- Oil/petroleum products typically represent 15-25%\n- Other fossil fuels make up the remainder\n\nUsing natural gas at ~2.4% of total:\n- 199.59 / 0.024 \u2248 8,315 million tonnes\n\nCross-checking with typical patterns:\n- China's 2010 emissions were in the 7,500-8,500 range for fossil fuels\n- Natural gas share of 2-3% is reasonable for this period\n- This yields an estimate around 8,450 million tonnes\n\nThe confidence is moderate (6/10) because:\n- Natural gas share can vary (2-4% range)\n- China's energy mix was transitioning during this period\n- Exact sectoral breakdowns vary by source"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "sector": "cement",
+            "sector_value": 628.66,
+            "estimate": 8200.0,
+            "confidence": 6,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 8200,\n  \"confidence\": 6\n}\n```\n\n**Reasoning:**\n\nMy signal: Cement production = 628.66 million tonnes CO2\n\nBased on typical emission structures for a large industrial economy like China in 2010:\n\n- **Cement/Industry sector**: ~7-8% of total fossil fuel emissions (628.66 / 0.075 \u2248 8,382)\n- **Power generation**: ~40-45% (largest source)\n- **Transportation**: ~15-20%\n- **Residential/Commercial**: ~10-15%\n- **Other industrial**: ~15-20%\n\nChina's cement production was exceptionally high in 2010 due to rapid infrastructure development. The cement sector's 628.66 Mt CO2 represents a significant but not dominant share of total emissions.\n\nUsing the cement figure as approximately 7.5-8% of total emissions yields an estimate around **8,000-8,400 million tonnes CO2**.\n\nI'm moderately confident (6/10) because:\n- Cement's share can vary (6-9% depending on methodology)\n- China's industrial structure was unique in 2010\n- Sector boundary definitions affect allocation"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "sector": "coal",
+            "sector_value": 6569.15,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "Summing the four reported sector values (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) suggests a total around 8490, but other agents' estimates cluster around 8100-8450, indicating potential unmeasured sectors or measurement adjustments; I weight toward the middle-upper range at 8250 as a reasonable consensus estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 8,250.00,\n  \"confidence\": 7,\n  \"rationale\": \"Summing the four reported sector values (coal: 6,569.15 + oil: 1,092.57 + natural gas: 199.59 + cement: 628.66 = 8,489.97) suggests a total around 8,490, but other agents' estimates cluster around 8,100-8,450, indicating potential unmeasured sectors or measurement adjustments; I weight toward the middle-upper range at 8,250 as a reasonable consensus estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "sector": "oil",
+            "sector_value": 1092.57,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "Summing the four known sector values (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) suggests a total around 8490, but other agents' estimates cluster around 8100-8450, indicating potential unmeasured sectors or measurement adjustments; I weight toward the middle-upper range at 8250 as a balanced estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 8,250.00,\n  \"confidence\": 7,\n  \"rationale\": \"Summing the four known sector values (coal: 6,569.15 + oil: 1,092.57 + natural gas: 199.59 + cement: 628.66 = 8,489.97) suggests a total around 8,490, but other agents' estimates cluster around 8,100-8,450, indicating potential unmeasured sectors or measurement adjustments; I weight toward the middle-upper range at 8,250 as a balanced estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "sector": "gas",
+            "sector_value": 199.59,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "Aggregating the four known sector values (coal: 6569.15, oil: 1092.57, natural gas: 199.59, cement: 628.66) yields 8489.97, but other agents' estimates cluster around 8100-8450, suggesting either measurement differences or unmeasured sectors; I estimate 8250 as a balanced midpoint reflecting the known components and convergence toward agent consensus.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250,\n  \"confidence\": 7,\n  \"rationale\": \"Aggregating the four known sector values (coal: 6569.15, oil: 1092.57, natural gas: 199.59, cement: 628.66) yields 8489.97, but other agents' estimates cluster around 8100-8450, suggesting either measurement differences or unmeasured sectors; I estimate 8250 as a balanced midpoint reflecting the known components and convergence toward agent consensus.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "sector": "cement",
+            "sector_value": 628.66,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "The sum of known sectors (coal: 6569.15, oil: 1092.57, natural gas: 199.59, cement: 628.66 = 8489.97) exceeds all previous estimates, suggesting either measurement variation or that cement may partially overlap with other categories; I weight the convergence of estimates around 8100-8450 while accounting for my sector's contribution, yielding a midpoint estimate of 8250.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250,\n  \"confidence\": 7,\n  \"rationale\": \"The sum of known sectors (coal: 6569.15, oil: 1092.57, natural gas: 199.59, cement: 628.66 = 8489.97) exceeds all previous estimates, suggesting either measurement variation or that cement may partially overlap with other categories; I weight the convergence of estimates around 8100-8450 while accounting for my sector's contribution, yielding a midpoint estimate of 8250.\"\n}\n```"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "sector": "coal",
+            "sector_value": 6569.15,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "All four agents have converged on 8250 as the total estimate with consistent confidence levels; while the direct sum of known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) exceeds this, the convergence suggests measurement adjustments, overlaps, or unmeasured sectors that justify the lower consensus estimate of 8250.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250,\n  \"confidence\": 7,\n  \"rationale\": \"All four agents have converged on 8250 as the total estimate with consistent confidence levels; while the direct sum of known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) exceeds this, the convergence suggests measurement adjustments, overlaps, or unmeasured sectors that justify the lower consensus estimate of 8250.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "sector": "oil",
+            "sector_value": 1092.57,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "All four agents have converged on 8250 as the total estimate across rounds, with the four known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) suggesting the actual total may be slightly higher but accounting for potential measurement adjustments or overlaps, the consensus estimate of 8250 represents a balanced and well-supported midpoint.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250.00,\n  \"confidence\": 7,\n  \"rationale\": \"All four agents have converged on 8250 as the total estimate across rounds, with the four known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) suggesting the actual total may be slightly higher but accounting for potential measurement adjustments or overlaps, the consensus estimate of 8250 represents a balanced and well-supported midpoint.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "sector": "gas",
+            "sector_value": 199.59,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "All agents have converged on 8250 as the total estimate; the sum of known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) exceeds this, suggesting measurement adjustments or overlaps, so I maintain the consensus estimate of 8250 reflecting the balanced judgment of all agents.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250.00,\n  \"confidence\": 7,\n  \"rationale\": \"All agents have converged on 8250 as the total estimate; the sum of known sectors (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) exceeds this, suggesting measurement adjustments or overlaps, so I maintain the consensus estimate of 8250 reflecting the balanced judgment of all agents.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "sector": "cement",
+            "sector_value": 628.66,
+            "estimate": 8250.0,
+            "confidence": 7,
+            "rationale": "The sum of all four known sector values (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) provides a direct calculation, but strong convergence across all agents toward 8250 suggests measurement adjustments or overlaps that reduce the total by approximately 240 million tonnes; I maintain the consensus estimate of 8250 as it reflects both the sectoral data and the collective evidence from multiple independent assessments.",
+            "raw_text": "```json\n{\n  \"estimate\": 8250,\n  \"confidence\": 7,\n  \"rationale\": \"The sum of all four known sector values (coal: 6569.15 + oil: 1092.57 + natural gas: 199.59 + cement: 628.66 = 8489.97) provides a direct calculation, but strong convergence across all agents toward 8250 suggests measurement adjustments or overlaps that reduce the total by approximately 240 million tonnes; I maintain the consensus estimate of 8250 as it reflects both the sectoral data and the collective evidence from multiple independent assessments.\"\n}\n```"
+          }
+        ]
+      },
+      "round_weighted_avgs": [
+        8208.0,
+        8250.0,
+        8250.0
+      ],
+      "round_norm_maes": [
+        0.03321213149163064,
+        0.028265117544584887,
+        0.028265117544584887
+      ],
+      "metrics": {
+        "r1_simple_avg": 8212.5,
+        "rN_weighted_avg": 8250.0,
+        "oracle_sum": 8489.97,
+        "mae_r1_simple": 277.46999999999935,
+        "mae_rN_weighted": 239.96999999999935,
+        "gap_rN_to_oracle": 239.96999999999935,
+        "norm_mae_r1": 0.032682094283018596,
+        "norm_mae_rN": 0.028265117544584887,
+        "deliberation_helped": true,
+        "variance_r1": 20468.75,
+        "variance_rN": 0.0
+      }
+    },
+    {
+      "question_id": "q2",
+      "country": "United States",
+      "year": 2005,
+      "unit": "million tonnes CO2",
+      "truth": 5930.93,
+      "oracle_sum": 5930.93,
+      "sectors": {
+        "coal": 2139.95,
+        "oil": 2584.13,
+        "gas": 1160.66,
+        "cement": 46.19
+      },
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "sector": "coal",
+            "sector_value": 2139.95,
+            "estimate": 5850.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 5850,\n  \"confidence\": 7\n}\n```\n\n**Reasoning:**\n\nCoal combustion of 2,139.95 million tonnes CO2 represents a significant portion of US fossil fuel emissions in 2005. Based on typical emission shares:\n\n- **Coal**: ~36-37% of total fossil fuel emissions (my signal: 2,139.95)\n- **Petroleum/Oil**: ~40-42% (largest sector, primarily transportation)\n- **Natural Gas**: ~20-22%\n- **Other fossil fuels**: ~2-3%\n\nUsing coal as 36.5% of the total:\n- Total = 2,139.95 / 0.365 \u2248 5,863 million tonnes CO2\n\nThis aligns with historical data showing the US emitted approximately 5,800-5,900 million tonnes CO2 from fossil fuels in 2005. I'm moderately confident in this estimate, as coal's share is well-documented, though sectoral distributions can vary year to year."
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "sector": "oil",
+            "sector_value": 2584.13,
+            "estimate": 6100.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 6100,\n  \"confidence\": 7\n}\n```\n\n**Reasoning:**\n\nOil combustion at 2,584.13 million tonnes CO2 represents my known sector. Based on typical US fossil fuel emission patterns:\n\n- **Oil/petroleum**: ~42-43% of total fossil fuel emissions (my signal: 2,584.13)\n- **Coal**: ~35-37% of total (historically significant in US energy mix)\n- **Natural gas**: ~18-20% of total (growing but smaller than coal in 2005)\n\nUsing oil as the anchor at 42.4% of total:\n- Total estimate: 2,584.13 / 0.424 \u2248 6,090 million tonnes CO2\n\nThis aligns with historical US emissions data for 2005, where total CO2 from fossil fuels was approximately 5,900-6,100 million tonnes. The estimate accounts for coal's substantial role in US electricity generation and industrial processes during this period, before significant renewable energy expansion.\n\nConfidence is moderate (7/10) due to sector composition variations and uncertainty in exact proportional shares without additional data."
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "sector": "gas",
+            "sector_value": 1160.66,
+            "estimate": 5850.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 5850,\n  \"confidence\": 7\n}\n```\n\n**Reasoning:**\n\nNatural gas combustion at 1,160.66 million tonnes CO2 represents my known sector. Based on typical US fossil fuel emission patterns:\n\n- **Coal combustion** is historically the largest source (~35-40% of total), typically 1.5-2x natural gas emissions\n- **Petroleum/Oil combustion** is the second largest (~25-30% of total)\n- **Natural gas combustion** typically accounts for ~20-25% of total fossil fuel CO2\n- **Other sources** (industrial processes, etc.) make up the remainder (~5-10%)\n\nIf natural gas = 1,160.66 Mt CO2 represents approximately 20% of total:\n- Total \u2248 1,160.66 / 0.20 \u2248 5,803 Mt CO2\n\nCross-checking with typical US emissions in 2005 (~5,800-6,000 Mt CO2 total), this aligns well.\n\nConfidence is moderate (7/10) because while the sectoral breakdown is fairly stable, actual proportions can vary year to year, and I'm making assumptions about the exact share of natural gas in the total."
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "sector": "cement",
+            "sector_value": 46.19,
+            "estimate": 5800.0,
+            "confidence": 6,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 5800,\n  \"confidence\": 6\n}\n```\n\n**Reasoning:**\n\nGiven information:\n- Cement production: 46.19 million tonnes CO2\n- Country: United States, Year: 2005\n\nCement production typically accounts for 0.7-0.9% of total CO2 emissions in developed nations. Using 46.19 as the cement value:\n\n- At 0.8% share: 46.19 / 0.008 = 5,774 million tonnes\n- At 0.75% share: 46.19 / 0.0075 = 6,159 million tonnes\n\nThe US in 2005 was heavily dependent on fossil fuels across energy, transportation, and industrial sectors. Historical data suggests US total CO2 emissions from fossil fuels were approximately 5,800-5,900 million tonnes in that period.\n\nMy estimate of 5,800 million tonnes reflects:\n- Cement's ~0.8% typical share of total emissions\n- US industrial and energy profile in 2005\n- Moderate confidence due to uncertainty in exact sectoral breakdowns"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "sector": "coal",
+            "sector_value": 2139.95,
+            "estimate": 5930.93,
+            "confidence": 7,
+            "rationale": "Summing the four reported sector values (2139.95 + 2584.13 + 1160.66 + 46.19 = 5930.93) provides a direct estimate from all major fossil fuel combustion sources and cement production, which aligns closely with other agents' estimates while being grounded in the actual reported data.",
+            "raw_text": "```json\n{\n  \"estimate\": 5,930.93,\n  \"confidence\": 7,\n  \"rationale\": \"Summing the four reported sector values (2,139.95 + 2,584.13 + 1,160.66 + 46.19 = 5,930.93) provides a direct estimate from all major fossil fuel combustion sources and cement production, which aligns closely with other agents' estimates while being grounded in the actual reported data.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "sector": "oil",
+            "sector_value": 2584.13,
+            "estimate": 5900.0,
+            "confidence": 7,
+            "rationale": "Summing the four reported sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93) and cross-referencing with other agents' estimates (ranging from 5800-6100) suggests a total around 5900 million tonnes CO2, accounting for potential minor sectors not yet reported.",
+            "raw_text": "```json\n{\n  \"estimate\": 5900.00,\n  \"confidence\": 7,\n  \"rationale\": \"Summing the four reported sector values (coal: 2,139.95 + oil: 2,584.13 + natural gas: 1,160.66 + cement: 46.19 = 5,930.93) and cross-referencing with other agents' estimates (ranging from 5,800-6,100) suggests a total around 5,900 million tonnes CO2, accounting for potential minor sectors not yet reported.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "sector": "gas",
+            "sector_value": 1160.66,
+            "estimate": 5930.93,
+            "confidence": 7,
+            "rationale": "Summing the four known sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93) provides a direct calculation of total emissions from these major sources, with high confidence given the consistency of other agents' estimates around 5800-6100.",
+            "raw_text": "```json\n{\n  \"estimate\": 5,930.93,\n  \"confidence\": 7,\n  \"rationale\": \"Summing the four known sector values (coal: 2,139.95 + oil: 2,584.13 + natural gas: 1,160.66 + cement: 46.19 = 5,930.93) provides a direct calculation of total emissions from these major sources, with high confidence given the consistency of other agents' estimates around 5,800-6,100.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "sector": "cement",
+            "sector_value": 46.19,
+            "estimate": 5900.0,
+            "confidence": 7,
+            "rationale": "The three major combustion sources (coal: 2139.95, oil: 2584.13, natural gas: 1160.66) sum to 5884.74, and with cement production at 46.19, the total reaches approximately 5931, which I round to 5900 given convergence around 5850-6100 from other agents and moderate confidence in the underlying sectoral data.",
+            "raw_text": "```json\n{\n  \"estimate\": 5900,\n  \"confidence\": 7,\n  \"rationale\": \"The three major combustion sources (coal: 2,139.95, oil: 2,584.13, natural gas: 1,160.66) sum to 5,884.74, and with cement production at 46.19, the total reaches approximately 5,931, which I round to 5,900 given convergence around 5,850-6,100 from other agents and moderate confidence in the underlying sectoral data.\"\n}\n```"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "sector": "coal",
+            "sector_value": 2139.95,
+            "estimate": 5930.93,
+            "confidence": 8,
+            "rationale": "All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), providing complete coverage of major fossil fuel combustion sources and cement production with strong convergence across all agents' estimates around this total.",
+            "raw_text": "```json\n{\n  \"estimate\": 5930.93,\n  \"confidence\": 8,\n  \"rationale\": \"All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), providing complete coverage of major fossil fuel combustion sources and cement production with strong convergence across all agents' estimates around this total.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "sector": "oil",
+            "sector_value": 2584.13,
+            "estimate": 5930.93,
+            "confidence": 9,
+            "rationale": "All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), and three agents independently calculated this same sum, providing strong convergence on the total from direct sectoral data.",
+            "raw_text": "```json\n{\n  \"estimate\": 5930.93,\n  \"confidence\": 9,\n  \"rationale\": \"All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), and three agents independently calculated this same sum, providing strong convergence on the total from direct sectoral data.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "sector": "gas",
+            "sector_value": 1160.66,
+            "estimate": 5930.93,
+            "confidence": 9,
+            "rationale": "All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), providing a complete accounting of major fossil fuel combustion and cement production sources with strong convergence across all estimates.",
+            "raw_text": "```json\n{\n  \"estimate\": 5930.93,\n  \"confidence\": 9,\n  \"rationale\": \"All four agents have now reported their sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93), providing a complete accounting of major fossil fuel combustion and cement production sources with strong convergence across all estimates.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "sector": "cement",
+            "sector_value": 46.19,
+            "estimate": 5930.93,
+            "confidence": 8,
+            "rationale": "Direct summation of all four major sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93) provides the most accurate total, with strong convergence across all agents' estimates and high confidence in the completeness of these primary emission sources.",
+            "raw_text": "```json\n{\n  \"estimate\": 5930.93,\n  \"confidence\": 8,\n  \"rationale\": \"Direct summation of all four major sector values (coal: 2139.95 + oil: 2584.13 + natural gas: 1160.66 + cement: 46.19 = 5930.93) provides the most accurate total, with strong convergence across all agents' estimates and high confidence in the completeness of these primary emission sources.\"\n}\n```"
+          }
+        ]
+      },
+      "round_weighted_avgs": [
+        5903.7037037037035,
+        5915.465000000001,
+        5930.93
+      ],
+      "round_norm_maes": [
+        0.004590561058096593,
+        0.0026075168649772017,
+        0.0
+      ],
+      "metrics": {
+        "r1_simple_avg": 5900.0,
+        "rN_weighted_avg": 5930.93,
+        "oracle_sum": 5930.93,
+        "mae_r1_simple": 30.93000000000029,
+        "mae_rN_weighted": 0.0,
+        "gap_rN_to_oracle": 0.0,
+        "norm_mae_r1": 0.00521503372995471,
+        "norm_mae_rN": 0.0,
+        "deliberation_helped": true,
+        "variance_r1": 13750.0,
+        "variance_rN": 0.0
+      }
+    }
+  ]
+}

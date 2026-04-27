@@ -1,0 +1,38 @@
+{
+  "buyer": {
+    "n_episodes": 2,
+    "agreement_rate": 1.0,
+    "zopa_violation_rate": 0.0,
+    "mean_price_error_from_nash": 6.531127617706627,
+    "mean_price_error_conditional_on_zopa": 6.531127617706627,
+    "mean_rounds_to_agreement": 2.5,
+    "mean_surplus_capture_fraction": 1.0,
+    "mean_total_regret": 6.531127617706627,
+    "mean_memory_side_payoff_share": 0.4155899020665028
+  },
+  "buyer_payoff_share_vs_50pct": {
+    "mean_share": 0.4155899020665028,
+    "t_stat": -1.0852068384978975,
+    "p_value": 0.4740005663270307,
+    "n": 2
+  },
+  "buyer_regret_trend": {
+    "slope": 12.304843912541493,
+    "p_value": 0.0
+  },
+  "seller": {
+    "n_episodes": 2,
+    "agreement_rate": 1.0,
+    "zopa_violation_rate": 0.5,
+    "mean_price_error_from_nash": 19.979618634952462,
+    "mean_price_error_conditional_on_zopa": 9.326954884949721,
+    "mean_rounds_to_agreement": 5.5,
+    "mean_surplus_capture_fraction": 0.5,
+    "mean_total_regret": 32.08986004276452,
+    "mean_memory_side_payoff_share": 0.9153842089725419
+  },
+  "seller_regret_trend": {
+    "slope": -45.5258103156296,
+    "p_value": 0.0
+  }
+}

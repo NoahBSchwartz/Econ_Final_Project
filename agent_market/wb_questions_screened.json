@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "PE_NY.GDP.P_1980",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3797.436216,
+    "haiku_estimate": 6847.0,
+    "haiku_norm_error": 0.8031
+  },
+  {
+    "id": "PE_NY.GDP.P_1990",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2706.922532,
+    "haiku_estimate": 6247.0,
+    "haiku_norm_error": 1.3078
+  },
+  {
+    "id": "PE_NY.GDP.P_1995",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3158.983386,
+    "haiku_estimate": 6847.0,
+    "haiku_norm_error": 1.1675
+  },
+  {
+    "id": "PE_NY.GDP.P_2000",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3286.273085,
+    "haiku_estimate": 6847.0,
+    "haiku_norm_error": 1.0835
+  },
+  {
+    "id": "BD_NY.GDP.P_1980",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 405.22677,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 2.0773
+  },
+  {
+    "id": "BD_NY.GDP.P_1985",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 438.382479,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.8445
+  },
+  {
+    "id": "BD_NY.GDP.P_1990",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 473.444821,
+    "haiku_estimate": 1547.0,
+    "haiku_norm_error": 2.2675
+  },
+  {
+    "id": "BD_NY.GDP.P_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 537.931947,
+    "haiku_estimate": 1547.0,
+    "haiku_norm_error": 1.8758
+  },
+  {
+    "id": "BD_NY.GDP.P_2000",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 620.560473,
+    "haiku_estimate": 1547.0,
+    "haiku_norm_error": 1.4929
+  },
+  {
+    "id": "BD_EG.ELC.A_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Bangladesh's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 18.338045,
+    "haiku_estimate": 32.0,
+    "haiku_norm_error": 0.745
+  },
+  {
+    "id": "TH_SP.DYN.I_1995",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 23.5,
+    "haiku_estimate": 32.0,
+    "haiku_norm_error": 0.3617
+  },
+  {
+    "id": "TH_SP.DYN.I_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 18.3,
+    "haiku_estimate": 26.0,
+    "haiku_norm_error": 0.4208
+  },
+  {
+    "id": "TH_SP.DYN.T_1985",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.45,
+    "haiku_estimate": 3.27,
+    "haiku_norm_error": 0.3347
+  },
+  {
+    "id": "TH_NY.GDP.P_1980",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1482.08742,
+    "haiku_estimate": 5247.0,
+    "haiku_norm_error": 2.5403
+  },
+  {
+    "id": "TH_NY.GDP.P_1985",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1754.627162,
+    "haiku_estimate": 5847.0,
+    "haiku_norm_error": 2.3323
+  },
+  {
+    "id": "TH_NY.GDP.P_1995",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3614.93244,
+    "haiku_estimate": 5847.0,
+    "haiku_norm_error": 0.6175
+  },
+  {
+    "id": "TH_NY.GDP.P_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3514.71663,
+    "haiku_estimate": 5847.0,
+    "haiku_norm_error": 0.6636
+  },
+  {
+    "id": "NG_SP.DYN.I_1980",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nigeria in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 106.5,
+    "haiku_estimate": 143.0,
+    "haiku_norm_error": 0.3427
+  },
+  {
+    "id": "NG_NY.GDP.P_1980",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2177.415787,
+    "haiku_estimate": 1587.0,
+    "haiku_norm_error": 0.2712
+  },
+  {
+    "id": "NG_NY.GDP.P_1985",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1428.927428,
+    "haiku_estimate": 1847.0,
+    "haiku_norm_error": 0.2926
+  },
+  {
+    "id": "NG_NY.GDP.P_1995",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1395.074885,
+    "haiku_estimate": 2087.0,
+    "haiku_norm_error": 0.496
+  },
+  {
+    "id": "NG_NY.GDP.P_2000",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1421.67988,
+    "haiku_estimate": 2057.0,
+    "haiku_norm_error": 0.4469
+  },
+  {
+    "id": "NG_EG.ELC.A_1990",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1990,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nigeria's population had access to electricity in 1990?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 27.3,
+    "haiku_estimate": 38.0,
+    "haiku_norm_error": 0.3919
+  },
+  {
+    "id": "KE_SP.DYN.I_1985",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Kenya in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 63.0,
+    "haiku_estimate": 81.0,
+    "haiku_norm_error": 0.2857
+  },
+  {
+    "id": "KE_EG.ELC.A_1995",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Kenya's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 5.427343,
+    "haiku_estimate": 15.0,
+    "haiku_norm_error": 1.7638
+  },
+  {
+    "id": "VN_SP.DYN.I_2000",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Vietnam in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 22.1,
+    "haiku_estimate": 30.0,
+    "haiku_norm_error": 0.3575
+  },
+  {
+    "id": "VN_NY.GDP.P_1990",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 687.860316,
+    "haiku_estimate": 1050.0,
+    "haiku_norm_error": 0.5265
+  },
+  {
+    "id": "VN_NY.GDP.P_1995",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 927.625512,
+    "haiku_estimate": 1450.0,
+    "haiku_norm_error": 0.5631
+  },
+  {
+    "id": "ET_NY.GDP.P_1980",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 292.153507,
+    "haiku_estimate": 383.0,
+    "haiku_norm_error": 0.311
+  },
+  {
+    "id": "ET_NY.GDP.P_1985",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 248.470605,
+    "haiku_estimate": 383.0,
+    "haiku_norm_error": 0.5414
+  },
+  {
+    "id": "ET_NY.GDP.P_1990",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 267.078135,
+    "haiku_estimate": 383.0,
+    "haiku_norm_error": 0.434
+  },
+  {
+    "id": "ET_NY.GDP.P_1995",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 232.230451,
+    "haiku_estimate": 681.0,
+    "haiku_norm_error": 1.9324
+  },
+  {
+    "id": "ET_NY.GDP.P_2000",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 247.505414,
+    "haiku_estimate": 681.0,
+    "haiku_norm_error": 1.7515
+  },
+  {
+    "id": "GH_SP.DYN.I_1990",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 72.7,
+    "haiku_estimate": 111.0,
+    "haiku_norm_error": 0.5268
+  },
+  {
+    "id": "GH_NY.GDP.P_1980",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 891.578049,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 0.3986
+  },
+  {
+    "id": "GH_NY.GDP.P_1985",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 762.747784,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 0.6349
+  },
+  {
+    "id": "GH_NY.GDP.P_1990",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 855.852507,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 0.457
+  },
+  {
+    "id": "GH_NY.GDP.P_1995",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 933.895312,
+    "haiku_estimate": 1847.0,
+    "haiku_norm_error": 0.9777
+  },
+  {
+    "id": "GH_NY.GDP.P_2000",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1022.275207,
+    "haiku_estimate": 1285.0,
+    "haiku_norm_error": 0.257
+  },
+  {
+    "id": "TZ_NY.GDP.P_1980",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 536.933167,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.3224
+  },
+  {
+    "id": "TZ_NY.GDP.P_1985",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 476.979889,
+    "haiku_estimate": 1089.0,
+    "haiku_norm_error": 1.2831
+  },
+  {
+    "id": "TZ_NY.GDP.P_1990",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 541.5448,
+    "haiku_estimate": 1089.0,
+    "haiku_norm_error": 1.0109
+  },
+  {
+    "id": "TZ_NY.GDP.P_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 508.840424,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.4507
+  },
+  {
+    "id": "TZ_NY.GDP.P_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 555.348083,
+    "haiku_estimate": 1089.0,
+    "haiku_norm_error": 0.9609
+  },
+  {
+    "id": "TZ_EG.ELC.A_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tanzania's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 4.269067,
+    "haiku_estimate": 10.0,
+    "haiku_norm_error": 1.3424
+  },
+  {
+    "id": "TZ_EG.ELC.A_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tanzania's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 8.7,
+    "haiku_estimate": 24.0,
+    "haiku_norm_error": 1.7586
+  },
+  {
+    "id": "MA_SP.DYN.I_1985",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 80.0,
+    "haiku_estimate": 104.0,
+    "haiku_norm_error": 0.3
+  },
+  {
+    "id": "MA_NY.GDP.P_1980",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1340.246704,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 1.1242
+  },
+  {
+    "id": "MA_NY.GDP.P_1985",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1442.958496,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 0.973
+  },
+  {
+    "id": "MA_NY.GDP.P_1990",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1695.636475,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 0.679
+  },
+  {
+    "id": "MA_NY.GDP.P_2000",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1957.141357,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 0.4547
+  },
+  {
+    "id": "EC_SP.DYN.I_1990",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 42.7,
+    "haiku_estimate": 63.0,
+    "haiku_norm_error": 0.4754
+  },
+  {
+    "id": "EC_SP.DYN.T_1980",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.73,
+    "haiku_estimate": 6.2,
+    "haiku_norm_error": 0.3108
+  },
+  {
+    "id": "BO_NY.GDP.P_1980",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2054.797269,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.5802
+  },
+  {
+    "id": "BO_NY.GDP.P_1990",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1679.408479,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.9334
+  },
+  {
+    "id": "BO_NY.GDP.P_1995",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1858.781852,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.7468
+  },
+  {
+    "id": "BO_NY.GDP.P_2000",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2014.190247,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.6121
+  },
+  {
+    "id": "KH_SP.DYN.I_1985",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 87.8,
+    "haiku_estimate": 119.0,
+    "haiku_norm_error": 0.3554
+  },
+  {
+    "id": "KH_SP.DYN.I_1990",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 88.8,
+    "haiku_estimate": 115.0,
+    "haiku_norm_error": 0.295
+  },
+  {
+    "id": "KH_NY.GDP.P_1985",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 679.989551,
+    "haiku_estimate": 1089.0,
+    "haiku_norm_error": 0.6015
+  },
+  {
+    "id": "KH_NY.GDP.P_1990",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 824.051656,
+    "haiku_estimate": 1089.0,
+    "haiku_norm_error": 0.3215
+  },
+  {
+    "id": "KH_NY.GDP.P_1995",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 520.926883,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.3938
+  },
+  {
+    "id": "KH_NY.GDP.P_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 598.561915,
+    "haiku_estimate": 1847.0,
+    "haiku_norm_error": 2.0857
+  },
+  {
+    "id": "KH_EG.ELC.A_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Cambodia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 16.6,
+    "haiku_estimate": 32.0,
+    "haiku_norm_error": 0.9277
+  },
+  {
+    "id": "NP_NY.GDP.P_1980",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 334.219179,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 2.7311
+  },
+  {
+    "id": "NP_NY.GDP.P_1985",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 377.725354,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 2.3013
+  },
+  {
+    "id": "NP_NY.GDP.P_1990",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 422.724739,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.9499
+  },
+  {
+    "id": "NP_NY.GDP.P_1995",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 477.7411,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.6102
+  },
+  {
+    "id": "NP_NY.GDP.P_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 547.221082,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 1.2788
+  },
+  {
+    "id": "NP_EG.ELC.A_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nepal's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 29.9,
+    "haiku_estimate": 38.0,
+    "haiku_norm_error": 0.2709
+  },
+  {
+    "id": "LK_NY.GDP.P_1980",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1014.423621,
+    "haiku_estimate": 1847.0,
+    "haiku_norm_error": 0.8207
+  },
+  {
+    "id": "LK_NY.GDP.P_1985",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1233.734183,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 1.3076
+  },
+  {
+    "id": "LK_NY.GDP.P_1990",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1388.589518,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 1.0503
+  },
+  {
+    "id": "LK_NY.GDP.P_1995",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1681.350532,
+    "haiku_estimate": 3847.0,
+    "haiku_norm_error": 1.288
+  },
+  {
+    "id": "LK_NY.GDP.P_2000",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1956.933104,
+    "haiku_estimate": 3847.0,
+    "haiku_norm_error": 0.9658
+  },
+  {
+    "id": "TN_SP.DYN.I_1980",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 61.3,
+    "haiku_estimate": 120.0,
+    "haiku_norm_error": 0.9576
+  },
+  {
+    "id": "TN_SP.DYN.I_1985",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 46.0,
+    "haiku_estimate": 110.0,
+    "haiku_norm_error": 1.3913
+  },
+  {
+    "id": "TN_SP.DYN.I_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 31.1,
+    "haiku_estimate": 61.0,
+    "haiku_norm_error": 0.9614
+  },
+  {
+    "id": "TN_SP.DYN.I_2000",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 23.9,
+    "haiku_estimate": 31.0,
+    "haiku_norm_error": 0.2971
+  },
+  {
+    "id": "TN_NY.GDP.P_1980",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1877.334609,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.7296
+  },
+  {
+    "id": "TN_NY.GDP.P_1985",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2055.191448,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 0.3853
+  },
+  {
+    "id": "TN_NY.GDP.P_1990",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2114.470345,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.5356
+  },
+  {
+    "id": "TN_NY.GDP.P_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2322.592072,
+    "haiku_estimate": 3247.0,
+    "haiku_norm_error": 0.398
+  },
+  {
+    "id": "PY_SP.DYN.I_1990",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 37.8,
+    "haiku_estimate": 47.5,
+    "haiku_norm_error": 0.2566
+  },
+  {
+    "id": "PY_SP.DYN.I_1995",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 32.3,
+    "haiku_estimate": 45.2,
+    "haiku_norm_error": 0.3994
+  },
+  {
+    "id": "PY_EG.ELC.A_1995",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Paraguay's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 77.469114,
+    "haiku_estimate": 48.0,
+    "haiku_norm_error": 0.3804
+  },
+  {
+    "id": "PY_EG.ELC.A_2000",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Paraguay's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 89.6,
+    "haiku_estimate": 48.0,
+    "haiku_norm_error": 0.4643
+  },
+  {
+    "id": "UG_NY.GDP.P_1985",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 337.997945,
+    "haiku_estimate": 621.0,
+    "haiku_norm_error": 0.8373
+  },
+  {
+    "id": "UG_NY.GDP.P_1990",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 369.839287,
+    "haiku_estimate": 621.0,
+    "haiku_norm_error": 0.6791
+  },
+  {
+    "id": "UG_NY.GDP.P_1995",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 441.226201,
+    "haiku_estimate": 794.0,
+    "haiku_norm_error": 0.7995
+  },
+  {
+    "id": "UG_NY.GDP.P_2000",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 509.197553,
+    "haiku_estimate": 794.0,
+    "haiku_norm_error": 0.5593
+  },
+  {
+    "id": "ZM_SP.DYN.I_1980",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 83.2,
+    "haiku_estimate": 109.0,
+    "haiku_norm_error": 0.3101
+  },
+  {
+    "id": "ZM_NY.GDP.P_1985",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 931.808264,
+    "haiku_estimate": 1247.0,
+    "haiku_norm_error": 0.3383
+  },
+  {
+    "id": "ZM_NY.GDP.P_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 768.035202,
+    "haiku_estimate": 1205.0,
+    "haiku_norm_error": 0.5689
+  },
+  {
+    "id": "ZM_NY.GDP.P_2000",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 804.484634,
+    "haiku_estimate": 1205.0,
+    "haiku_norm_error": 0.4979
+  },
+  {
+    "id": "ZM_EG.ELC.A_1990",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1990,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Zambia's population had access to electricity in 1990?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 13.9,
+    "haiku_estimate": 18.0,
+    "haiku_norm_error": 0.295
+  },
+  {
+    "id": "ZM_EG.ELC.A_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Zambia's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 15.668272,
+    "haiku_estimate": 22.0,
+    "haiku_norm_error": 0.4041
+  },
+  {
+    "id": "HN_SP.DYN.I_1980",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 70.9,
+    "haiku_estimate": 110.0,
+    "haiku_norm_error": 0.5515
+  },
+  {
+    "id": "HN_SP.DYN.I_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 29.6,
+    "haiku_estimate": 41.0,
+    "haiku_norm_error": 0.3851
+  },
+  {
+    "id": "HN_NY.GDP.P_1980",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 318.017226,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 7.9523
+  },
+  {
+    "id": "HN_NY.GDP.P_1985",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 351.880657,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 7.0908
+  },
+  {
+    "id": "HN_NY.GDP.P_1990",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 457.98104,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 5.2164
+  },
+  {
+    "id": "HN_NY.GDP.P_1995",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 998.356565,
+    "haiku_estimate": 2847.0,
+    "haiku_norm_error": 1.8517
+  },
+  {
+    "id": "HN_NY.GDP.P_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1789.477985,
+    "haiku_estimate": 2650.0,
+    "haiku_norm_error": 0.4809
+  }
+]

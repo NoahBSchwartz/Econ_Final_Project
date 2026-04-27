@@ -1,0 +1,26 @@
+{
+  "memory": {
+    "agreement_rate": 1.0,
+    "mean_price_error_from_nash": 17.097873126329546,
+    "mean_rounds_to_agreement": 9.0,
+    "mean_surplus_capture_fraction": 0.5,
+    "mean_total_regret": 25.44508050312268
+  },
+  "memoryless": {
+    "agreement_rate": 1.0,
+    "mean_price_error_from_nash": 12.781175150930451,
+    "mean_rounds_to_agreement": 6.25,
+    "mean_surplus_capture_fraction": 1.0,
+    "mean_total_regret": 12.781175150930451
+  },
+  "memory_regret_trend": {
+    "slope": -10.998192386547583,
+    "p_value": 0.3526126082667279
+  },
+  "last30_surplus_capture_ttest": {
+    "memory_mean": 0.5,
+    "memoryless_mean": 1.0,
+    "t_stat": -1.7320508075688774,
+    "p_value": 0.18169011381620923
+  }
+}

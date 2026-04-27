@@ -1,0 +1,27 @@
+{
+  "memory": {
+    "agreement_rate": 1.0,
+    "mean_price_error_from_nash": 24.716127617706626,
+    "mean_rounds_to_agreement": 9.0,
+    "mean_surplus_capture_fraction": 0.5,
+    "mean_total_regret": 37.097118690082695
+  },
+  "memoryless": {
+    "agreement_rate": 1.0,
+    "mean_price_error_from_nash": 24.632282384955204,
+    "mean_rounds_to_agreement": 6.0,
+    "mean_surplus_capture_fraction": 1.0,
+    "mean_total_regret": 24.632282384955204
+  },
+  "memory_regret_trend": {
+    "slope": -40.08713823221064,
+    "p_value": 0.0
+  },
+  "last30_surplus_capture_ttest": {
+    "memory_mean": 0.5,
+    "memoryless_mean": 1.0,
+    "t_stat": null,
+    "p_value": null,
+    "note": "Not enough observations for a t-test."
+  }
+}

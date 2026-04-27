@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-04-01T02:56:58.817875+00:00",
+  "model_requested": "auto-cheapest",
+  "model_used": "claude-haiku-4-5-20251001",
+  "seed": 7,
+  "memory_episodes": 10,
+  "memoryless_episodes": 10,
+  "judge_checkpoints": [
+    5,
+    10
+  ],
+  "max_turns": 10,
+  "moving_average_window": 10,
+  "min_delay_seconds": 0.5,
+  "output_files": {
+    "csv_path": "run_10x10/episode_results.csv",
+    "summary_path": "run_10x10/summary.json",
+    "judge_path": "run_10x10/judge_results.json",
+    "plot_path": "run_10x10/surplus_capture_moving_average.png"
+  }
+}

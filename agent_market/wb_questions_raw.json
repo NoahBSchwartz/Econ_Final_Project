@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "PE_SP.DYN.I_1980",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Peru in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 89.7
+  },
+  {
+    "id": "PE_SP.DYN.I_1985",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Peru in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 76.3
+  },
+  {
+    "id": "PE_SP.DYN.I_1990",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Peru in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 60.0
+  },
+  {
+    "id": "PE_SP.DYN.I_1995",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Peru in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 44.4
+  },
+  {
+    "id": "PE_SP.DYN.I_2000",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Peru in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 30.1
+  },
+  {
+    "id": "PE_SP.DYN.T_1980",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Peru in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.041
+  },
+  {
+    "id": "PE_SP.DYN.T_1985",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Peru in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.46
+  },
+  {
+    "id": "PE_SP.DYN.T_1995",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Peru in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.315
+  },
+  {
+    "id": "PE_SP.DYN.T_2000",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Peru in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.845
+  },
+  {
+    "id": "PE_NY.GDP.P_1980",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3797.436216
+  },
+  {
+    "id": "PE_NY.GDP.P_1985",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3347.82743
+  },
+  {
+    "id": "PE_NY.GDP.P_1990",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2706.922532
+  },
+  {
+    "id": "PE_NY.GDP.P_1995",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3158.983386
+  },
+  {
+    "id": "PE_NY.GDP.P_2000",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Peru in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3286.273085
+  },
+  {
+    "id": "PE_EG.ELC.A_1995",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Peru's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 67.354836
+  },
+  {
+    "id": "PE_EG.ELC.A_2000",
+    "country": "Peru",
+    "iso2": "PE",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Peru's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 72.5
+  },
+  {
+    "id": "BD_SP.DYN.I_1980",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bangladesh in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 133.2
+  },
+  {
+    "id": "BD_SP.DYN.I_1985",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bangladesh in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 115.6
+  },
+  {
+    "id": "BD_SP.DYN.I_1990",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bangladesh in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 96.3
+  },
+  {
+    "id": "BD_SP.DYN.I_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bangladesh in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 77.9
+  },
+  {
+    "id": "BD_SP.DYN.I_2000",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bangladesh in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 59.8
+  },
+  {
+    "id": "BD_SP.DYN.T_1980",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bangladesh in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.326
+  },
+  {
+    "id": "BD_SP.DYN.T_1985",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bangladesh in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.539
+  },
+  {
+    "id": "BD_SP.DYN.T_1990",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bangladesh in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.506
+  },
+  {
+    "id": "BD_SP.DYN.T_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bangladesh in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.588
+  },
+  {
+    "id": "BD_SP.DYN.T_2000",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bangladesh in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.279
+  },
+  {
+    "id": "BD_NY.GDP.P_1980",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 405.22677
+  },
+  {
+    "id": "BD_NY.GDP.P_1985",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 438.382479
+  },
+  {
+    "id": "BD_NY.GDP.P_1990",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 473.444821
+  },
+  {
+    "id": "BD_NY.GDP.P_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 537.931947
+  },
+  {
+    "id": "BD_NY.GDP.P_2000",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bangladesh in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 620.560473
+  },
+  {
+    "id": "BD_EG.ELC.A_1995",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Bangladesh's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 18.338045
+  },
+  {
+    "id": "BD_EG.ELC.A_2000",
+    "country": "Bangladesh",
+    "iso2": "BD",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Bangladesh's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 32.0
+  },
+  {
+    "id": "TH_SP.DYN.I_1985",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 39.8
+  },
+  {
+    "id": "TH_SP.DYN.I_1990",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 30.9
+  },
+  {
+    "id": "TH_SP.DYN.I_1995",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 23.5
+  },
+  {
+    "id": "TH_SP.DYN.I_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Thailand in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 18.3
+  },
+  {
+    "id": "TH_SP.DYN.T_1980",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.293
+  },
+  {
+    "id": "TH_SP.DYN.T_1985",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.45
+  },
+  {
+    "id": "TH_SP.DYN.T_1990",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.065
+  },
+  {
+    "id": "TH_SP.DYN.T_1995",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 1.888
+  },
+  {
+    "id": "TH_SP.DYN.T_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Thailand in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 1.734
+  },
+  {
+    "id": "TH_NY.GDP.P_1980",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1482.08742
+  },
+  {
+    "id": "TH_NY.GDP.P_1985",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1754.627162
+  },
+  {
+    "id": "TH_NY.GDP.P_1995",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3614.93244
+  },
+  {
+    "id": "TH_NY.GDP.P_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Thailand in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3514.71663
+  },
+  {
+    "id": "TH_EG.ELC.A_2000",
+    "country": "Thailand",
+    "iso2": "TH",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Thailand's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 82.1
+  },
+  {
+    "id": "NG_SP.DYN.I_1980",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nigeria in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 106.5
+  },
+  {
+    "id": "NG_SP.DYN.I_1985",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nigeria in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 103.0
+  },
+  {
+    "id": "NG_SP.DYN.I_1990",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nigeria in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 104.7
+  },
+  {
+    "id": "NG_SP.DYN.I_2000",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nigeria in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 94.9
+  },
+  {
+    "id": "NG_SP.DYN.T_1980",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nigeria in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.847
+  },
+  {
+    "id": "NG_SP.DYN.T_1985",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nigeria in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.616
+  },
+  {
+    "id": "NG_SP.DYN.T_1990",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nigeria in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.459
+  },
+  {
+    "id": "NG_SP.DYN.T_1995",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nigeria in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.273
+  },
+  {
+    "id": "NG_SP.DYN.T_2000",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nigeria in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.124
+  },
+  {
+    "id": "NG_NY.GDP.P_1980",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2177.415787
+  },
+  {
+    "id": "NG_NY.GDP.P_1985",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1428.927428
+  },
+  {
+    "id": "NG_NY.GDP.P_1990",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1577.196166
+  },
+  {
+    "id": "NG_NY.GDP.P_1995",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1395.074885
+  },
+  {
+    "id": "NG_NY.GDP.P_2000",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nigeria in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1421.67988
+  },
+  {
+    "id": "NG_EG.ELC.A_1990",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1990,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nigeria's population had access to electricity in 1990?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 27.3
+  },
+  {
+    "id": "NG_EG.ELC.A_1995",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nigeria's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 38.687252
+  },
+  {
+    "id": "NG_EG.ELC.A_2000",
+    "country": "Nigeria",
+    "iso2": "NG",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nigeria's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 43.2
+  },
+  {
+    "id": "KE_SP.DYN.I_1985",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Kenya in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 63.0
+  },
+  {
+    "id": "KE_SP.DYN.I_1990",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Kenya in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 67.5
+  },
+  {
+    "id": "KE_SP.DYN.I_1995",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Kenya in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 70.9
+  },
+  {
+    "id": "KE_SP.DYN.I_2000",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Kenya in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 63.7
+  },
+  {
+    "id": "KE_SP.DYN.T_1985",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Kenya in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.96
+  },
+  {
+    "id": "KE_SP.DYN.T_1990",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Kenya in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.135
+  },
+  {
+    "id": "KE_SP.DYN.T_1995",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Kenya in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.372
+  },
+  {
+    "id": "KE_SP.DYN.T_2000",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Kenya in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.136
+  },
+  {
+    "id": "KE_NY.GDP.P_1980",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Kenya in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1275.282697
+  },
+  {
+    "id": "KE_NY.GDP.P_1985",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Kenya in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1204.919324
+  },
+  {
+    "id": "KE_NY.GDP.P_1990",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Kenya in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1329.333128
+  },
+  {
+    "id": "KE_NY.GDP.P_1995",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Kenya in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1237.882505
+  },
+  {
+    "id": "KE_NY.GDP.P_2000",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Kenya in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1195.412969
+  },
+  {
+    "id": "KE_EG.ELC.A_1995",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Kenya's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 5.427343
+  },
+  {
+    "id": "KE_EG.ELC.A_2000",
+    "country": "Kenya",
+    "iso2": "KE",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Kenya's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 15.2
+  },
+  {
+    "id": "VN_SP.DYN.I_1985",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Vietnam in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 44.2
+  },
+  {
+    "id": "VN_SP.DYN.I_1990",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Vietnam in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 37.4
+  },
+  {
+    "id": "VN_SP.DYN.I_2000",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Vietnam in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 22.1
+  },
+  {
+    "id": "VN_SP.DYN.T_1980",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Vietnam in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.795
+  },
+  {
+    "id": "VN_SP.DYN.T_1985",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Vietnam in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.206
+  },
+  {
+    "id": "VN_SP.DYN.T_1990",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Vietnam in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.602
+  },
+  {
+    "id": "VN_SP.DYN.T_1995",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Vietnam in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.7
+  },
+  {
+    "id": "VN_SP.DYN.T_2000",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Vietnam in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.028
+  },
+  {
+    "id": "VN_NY.GDP.P_1985",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 603.977496
+  },
+  {
+    "id": "VN_NY.GDP.P_1990",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 687.860316
+  },
+  {
+    "id": "VN_NY.GDP.P_1995",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 927.625512
+  },
+  {
+    "id": "VN_NY.GDP.P_2000",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Vietnam in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1212.196578
+  },
+  {
+    "id": "VN_EG.ELC.A_2000",
+    "country": "Vietnam",
+    "iso2": "VN",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Vietnam's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 88.2
+  },
+  {
+    "id": "ET_SP.DYN.I_1980",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ethiopia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 147.3
+  },
+  {
+    "id": "ET_SP.DYN.I_1985",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ethiopia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 186.1
+  },
+  {
+    "id": "ET_SP.DYN.I_1995",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ethiopia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 110.3
+  },
+  {
+    "id": "ET_SP.DYN.I_2000",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ethiopia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 92.3
+  },
+  {
+    "id": "ET_SP.DYN.T_1980",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ethiopia in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.287
+  },
+  {
+    "id": "ET_SP.DYN.T_1985",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ethiopia in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.338
+  },
+  {
+    "id": "ET_SP.DYN.T_1995",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ethiopia in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.998
+  },
+  {
+    "id": "ET_SP.DYN.T_2000",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ethiopia in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.654
+  },
+  {
+    "id": "ET_NY.GDP.P_1980",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 292.153507
+  },
+  {
+    "id": "ET_NY.GDP.P_1985",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 248.470605
+  },
+  {
+    "id": "ET_NY.GDP.P_1990",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 267.078135
+  },
+  {
+    "id": "ET_NY.GDP.P_1995",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 232.230451
+  },
+  {
+    "id": "ET_NY.GDP.P_2000",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ethiopia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 247.505414
+  },
+  {
+    "id": "ET_EG.ELC.A_2000",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Ethiopia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 12.7
+  },
+  {
+    "id": "GH_SP.DYN.I_1980",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 89.9
+  },
+  {
+    "id": "GH_SP.DYN.I_1985",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 85.1
+  },
+  {
+    "id": "GH_SP.DYN.I_1990",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 72.7
+  },
+  {
+    "id": "GH_SP.DYN.I_1995",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 67.8
+  },
+  {
+    "id": "GH_SP.DYN.I_2000",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ghana in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 61.7
+  },
+  {
+    "id": "GH_SP.DYN.T_1980",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ghana in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.474
+  },
+  {
+    "id": "GH_SP.DYN.T_1985",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ghana in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.119
+  },
+  {
+    "id": "GH_SP.DYN.T_1990",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ghana in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.737
+  },
+  {
+    "id": "GH_SP.DYN.T_1995",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ghana in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.106
+  },
+  {
+    "id": "GH_SP.DYN.T_2000",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ghana in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.827
+  },
+  {
+    "id": "GH_NY.GDP.P_1980",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 891.578049
+  },
+  {
+    "id": "GH_NY.GDP.P_1985",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 762.747784
+  },
+  {
+    "id": "GH_NY.GDP.P_1990",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 855.852507
+  },
+  {
+    "id": "GH_NY.GDP.P_1995",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 933.895312
+  },
+  {
+    "id": "GH_NY.GDP.P_2000",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ghana in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1022.275207
+  },
+  {
+    "id": "GH_EG.ELC.A_2000",
+    "country": "Ghana",
+    "iso2": "GH",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Ghana's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 43.7
+  },
+  {
+    "id": "TZ_SP.DYN.I_1985",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tanzania in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 109.1
+  },
+  {
+    "id": "TZ_SP.DYN.I_1990",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tanzania in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 106.2
+  },
+  {
+    "id": "TZ_SP.DYN.I_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tanzania in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 101.1
+  },
+  {
+    "id": "TZ_SP.DYN.I_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tanzania in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 85.2
+  },
+  {
+    "id": "TZ_SP.DYN.T_1980",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tanzania in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.991
+  },
+  {
+    "id": "TZ_SP.DYN.T_1985",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tanzania in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.598
+  },
+  {
+    "id": "TZ_SP.DYN.T_1990",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tanzania in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.201
+  },
+  {
+    "id": "TZ_SP.DYN.T_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tanzania in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.822
+  },
+  {
+    "id": "TZ_SP.DYN.T_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tanzania in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.67
+  },
+  {
+    "id": "TZ_NY.GDP.P_1980",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 536.933167
+  },
+  {
+    "id": "TZ_NY.GDP.P_1985",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 476.979889
+  },
+  {
+    "id": "TZ_NY.GDP.P_1990",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 541.5448
+  },
+  {
+    "id": "TZ_NY.GDP.P_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 508.840424
+  },
+  {
+    "id": "TZ_NY.GDP.P_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tanzania in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 555.348083
+  },
+  {
+    "id": "TZ_EG.ELC.A_1995",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tanzania's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 4.269067
+  },
+  {
+    "id": "TZ_EG.ELC.A_2000",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tanzania's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 8.7
+  },
+  {
+    "id": "MA_SP.DYN.I_1980",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 99.6
+  },
+  {
+    "id": "MA_SP.DYN.I_1985",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 80.0
+  },
+  {
+    "id": "MA_SP.DYN.I_1990",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 65.5
+  },
+  {
+    "id": "MA_SP.DYN.I_1995",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 54.7
+  },
+  {
+    "id": "MA_SP.DYN.I_2000",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Morocco in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 45.4
+  },
+  {
+    "id": "MA_SP.DYN.T_1980",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Morocco in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.784
+  },
+  {
+    "id": "MA_SP.DYN.T_1985",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Morocco in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.988
+  },
+  {
+    "id": "MA_SP.DYN.T_1990",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Morocco in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.06
+  },
+  {
+    "id": "MA_SP.DYN.T_1995",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Morocco in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.295
+  },
+  {
+    "id": "MA_SP.DYN.T_2000",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Morocco in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.774
+  },
+  {
+    "id": "MA_NY.GDP.P_1980",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1340.246704
+  },
+  {
+    "id": "MA_NY.GDP.P_1985",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1442.958496
+  },
+  {
+    "id": "MA_NY.GDP.P_1990",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1695.636475
+  },
+  {
+    "id": "MA_NY.GDP.P_2000",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Morocco in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1957.141357
+  },
+  {
+    "id": "MA_EG.ELC.A_1995",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Morocco's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 56.5
+  },
+  {
+    "id": "MA_EG.ELC.A_2000",
+    "country": "Morocco",
+    "iso2": "MA",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Morocco's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 69.8
+  },
+  {
+    "id": "EC_SP.DYN.I_1980",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 70.3
+  },
+  {
+    "id": "EC_SP.DYN.I_1985",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 54.4
+  },
+  {
+    "id": "EC_SP.DYN.I_1990",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 42.7
+  },
+  {
+    "id": "EC_SP.DYN.I_1995",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 32.7
+  },
+  {
+    "id": "EC_SP.DYN.I_2000",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Ecuador in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 24.1
+  },
+  {
+    "id": "EC_SP.DYN.T_1980",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.73
+  },
+  {
+    "id": "EC_SP.DYN.T_1985",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.145
+  },
+  {
+    "id": "EC_SP.DYN.T_1990",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.68
+  },
+  {
+    "id": "EC_SP.DYN.T_1995",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.381
+  },
+  {
+    "id": "EC_SP.DYN.T_2000",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Ecuador in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.102
+  },
+  {
+    "id": "EC_NY.GDP.P_1980",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ecuador in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3889.178172
+  },
+  {
+    "id": "EC_NY.GDP.P_1985",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ecuador in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3852.891055
+  },
+  {
+    "id": "EC_NY.GDP.P_1990",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ecuador in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3919.717581
+  },
+  {
+    "id": "EC_NY.GDP.P_1995",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ecuador in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 4100.687353
+  },
+  {
+    "id": "EC_NY.GDP.P_2000",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Ecuador in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3953.398797
+  },
+  {
+    "id": "EC_EG.ELC.A_1995",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Ecuador's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 89.830167
+  },
+  {
+    "id": "EC_EG.ELC.A_2000",
+    "country": "Ecuador",
+    "iso2": "EC",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Ecuador's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 93.7
+  },
+  {
+    "id": "BO_SP.DYN.I_1980",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bolivia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 118.3
+  },
+  {
+    "id": "BO_SP.DYN.I_1985",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bolivia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 104.5
+  },
+  {
+    "id": "BO_SP.DYN.I_1990",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bolivia in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 89.0
+  },
+  {
+    "id": "BO_SP.DYN.I_1995",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bolivia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 73.6
+  },
+  {
+    "id": "BO_SP.DYN.I_2000",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Bolivia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 57.2
+  },
+  {
+    "id": "BO_SP.DYN.T_1980",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bolivia in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.474
+  },
+  {
+    "id": "BO_SP.DYN.T_1985",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bolivia in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.153
+  },
+  {
+    "id": "BO_SP.DYN.T_1990",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bolivia in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.9
+  },
+  {
+    "id": "BO_SP.DYN.T_1995",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bolivia in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.409
+  },
+  {
+    "id": "BO_SP.DYN.T_2000",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Bolivia in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.991
+  },
+  {
+    "id": "BO_NY.GDP.P_1980",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2054.797269
+  },
+  {
+    "id": "BO_NY.GDP.P_1985",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1672.789782
+  },
+  {
+    "id": "BO_NY.GDP.P_1990",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1679.408479
+  },
+  {
+    "id": "BO_NY.GDP.P_1995",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1858.781852
+  },
+  {
+    "id": "BO_NY.GDP.P_2000",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Bolivia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2014.190247
+  },
+  {
+    "id": "BO_EG.ELC.A_1995",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Bolivia's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 64.09153
+  },
+  {
+    "id": "BO_EG.ELC.A_2000",
+    "country": "Bolivia",
+    "iso2": "BO",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Bolivia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 70.0
+  },
+  {
+    "id": "KH_SP.DYN.I_1980",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 124.2
+  },
+  {
+    "id": "KH_SP.DYN.I_1985",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 87.8
+  },
+  {
+    "id": "KH_SP.DYN.I_1990",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 88.8
+  },
+  {
+    "id": "KH_SP.DYN.I_1995",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 94.2
+  },
+  {
+    "id": "KH_SP.DYN.I_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Cambodia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 85.8
+  },
+  {
+    "id": "KH_SP.DYN.T_1980",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Cambodia in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.774
+  },
+  {
+    "id": "KH_SP.DYN.T_1985",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Cambodia in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.313
+  },
+  {
+    "id": "KH_SP.DYN.T_1990",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Cambodia in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.642
+  },
+  {
+    "id": "KH_SP.DYN.T_1995",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Cambodia in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.076
+  },
+  {
+    "id": "KH_SP.DYN.T_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Cambodia in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.794
+  },
+  {
+    "id": "KH_NY.GDP.P_1980",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 688.762216
+  },
+  {
+    "id": "KH_NY.GDP.P_1985",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 679.989551
+  },
+  {
+    "id": "KH_NY.GDP.P_1990",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 824.051656
+  },
+  {
+    "id": "KH_NY.GDP.P_1995",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 520.926883
+  },
+  {
+    "id": "KH_NY.GDP.P_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Cambodia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 598.561915
+  },
+  {
+    "id": "KH_EG.ELC.A_2000",
+    "country": "Cambodia",
+    "iso2": "KH",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Cambodia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 16.6
+  },
+  {
+    "id": "NP_SP.DYN.I_1985",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nepal in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 124.6
+  },
+  {
+    "id": "NP_SP.DYN.I_1990",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nepal in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 101.8
+  },
+  {
+    "id": "NP_SP.DYN.I_1995",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nepal in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 80.0
+  },
+  {
+    "id": "NP_SP.DYN.I_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Nepal in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 62.0
+  },
+  {
+    "id": "NP_SP.DYN.T_1980",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nepal in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.603
+  },
+  {
+    "id": "NP_SP.DYN.T_1985",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nepal in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.457
+  },
+  {
+    "id": "NP_SP.DYN.T_1990",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nepal in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.211
+  },
+  {
+    "id": "NP_SP.DYN.T_1995",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nepal in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.869
+  },
+  {
+    "id": "NP_SP.DYN.T_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Nepal in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.984
+  },
+  {
+    "id": "NP_NY.GDP.P_1980",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 334.219179
+  },
+  {
+    "id": "NP_NY.GDP.P_1985",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 377.725354
+  },
+  {
+    "id": "NP_NY.GDP.P_1990",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 422.724739
+  },
+  {
+    "id": "NP_NY.GDP.P_1995",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 477.7411
+  },
+  {
+    "id": "NP_NY.GDP.P_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Nepal in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 547.221082
+  },
+  {
+    "id": "NP_EG.ELC.A_2000",
+    "country": "Nepal",
+    "iso2": "NP",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Nepal's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 29.9
+  },
+  {
+    "id": "LK_SP.DYN.I_1985",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Sri Lanka in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 22.1
+  },
+  {
+    "id": "LK_SP.DYN.I_1990",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Sri Lanka in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 17.9
+  },
+  {
+    "id": "LK_SP.DYN.I_1995",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Sri Lanka in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 16.3
+  },
+  {
+    "id": "LK_SP.DYN.I_2000",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Sri Lanka in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 13.0
+  },
+  {
+    "id": "LK_SP.DYN.T_1980",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Sri Lanka in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.725
+  },
+  {
+    "id": "LK_SP.DYN.T_1985",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Sri Lanka in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.895
+  },
+  {
+    "id": "LK_SP.DYN.T_1990",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Sri Lanka in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.541
+  },
+  {
+    "id": "LK_SP.DYN.T_1995",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Sri Lanka in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.353
+  },
+  {
+    "id": "LK_SP.DYN.T_2000",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Sri Lanka in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.213
+  },
+  {
+    "id": "LK_NY.GDP.P_1980",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1014.423621
+  },
+  {
+    "id": "LK_NY.GDP.P_1985",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1233.734183
+  },
+  {
+    "id": "LK_NY.GDP.P_1990",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1388.589518
+  },
+  {
+    "id": "LK_NY.GDP.P_1995",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1681.350532
+  },
+  {
+    "id": "LK_NY.GDP.P_2000",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Sri Lanka in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1956.933104
+  },
+  {
+    "id": "LK_EG.ELC.A_2000",
+    "country": "Sri Lanka",
+    "iso2": "LK",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Sri Lanka's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 70.3
+  },
+  {
+    "id": "TN_SP.DYN.I_1980",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 61.3
+  },
+  {
+    "id": "TN_SP.DYN.I_1985",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 46.0
+  },
+  {
+    "id": "TN_SP.DYN.I_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 31.1
+  },
+  {
+    "id": "TN_SP.DYN.I_2000",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Tunisia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 23.9
+  },
+  {
+    "id": "TN_SP.DYN.T_1985",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tunisia in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.521
+  },
+  {
+    "id": "TN_SP.DYN.T_1990",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tunisia in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 3.441
+  },
+  {
+    "id": "TN_SP.DYN.T_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tunisia in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.67
+  },
+  {
+    "id": "TN_SP.DYN.T_2000",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Tunisia in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 2.025
+  },
+  {
+    "id": "TN_NY.GDP.P_1980",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1877.334609
+  },
+  {
+    "id": "TN_NY.GDP.P_1985",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2055.191448
+  },
+  {
+    "id": "TN_NY.GDP.P_1990",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2114.470345
+  },
+  {
+    "id": "TN_NY.GDP.P_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Tunisia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 2322.592072
+  },
+  {
+    "id": "TN_EG.ELC.A_1995",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tunisia's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 88.7
+  },
+  {
+    "id": "TN_EG.ELC.A_2000",
+    "country": "Tunisia",
+    "iso2": "TN",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Tunisia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 94.8
+  },
+  {
+    "id": "PY_SP.DYN.I_1980",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 52.6
+  },
+  {
+    "id": "PY_SP.DYN.I_1985",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 45.0
+  },
+  {
+    "id": "PY_SP.DYN.I_1990",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 37.8
+  },
+  {
+    "id": "PY_SP.DYN.I_1995",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 32.3
+  },
+  {
+    "id": "PY_SP.DYN.I_2000",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Paraguay in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 28.7
+  },
+  {
+    "id": "PY_SP.DYN.T_1980",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Paraguay in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.102
+  },
+  {
+    "id": "PY_SP.DYN.T_1985",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Paraguay in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.974
+  },
+  {
+    "id": "PY_SP.DYN.T_1990",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Paraguay in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.565
+  },
+  {
+    "id": "PY_SP.DYN.T_1995",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Paraguay in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.108
+  },
+  {
+    "id": "PY_NY.GDP.P_1980",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Paraguay in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3592.561273
+  },
+  {
+    "id": "PY_NY.GDP.P_1985",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Paraguay in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 3504.478296
+  },
+  {
+    "id": "PY_NY.GDP.P_1990",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Paraguay in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 4059.773431
+  },
+  {
+    "id": "PY_NY.GDP.P_2000",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Paraguay in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 4074.489533
+  },
+  {
+    "id": "PY_EG.ELC.A_1995",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Paraguay's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 77.469114
+  },
+  {
+    "id": "PY_EG.ELC.A_2000",
+    "country": "Paraguay",
+    "iso2": "PY",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Paraguay's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 89.6
+  },
+  {
+    "id": "UG_SP.DYN.I_1980",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Uganda in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 127.7
+  },
+  {
+    "id": "UG_SP.DYN.I_1985",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Uganda in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 116.6
+  },
+  {
+    "id": "UG_SP.DYN.I_1990",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Uganda in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 107.1
+  },
+  {
+    "id": "UG_SP.DYN.I_1995",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Uganda in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 98.1
+  },
+  {
+    "id": "UG_SP.DYN.I_2000",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Uganda in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 89.3
+  },
+  {
+    "id": "UG_SP.DYN.T_1980",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Uganda in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.113
+  },
+  {
+    "id": "UG_SP.DYN.T_1985",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Uganda in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.037
+  },
+  {
+    "id": "UG_SP.DYN.T_1990",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Uganda in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.014
+  },
+  {
+    "id": "UG_SP.DYN.T_1995",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Uganda in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.871
+  },
+  {
+    "id": "UG_SP.DYN.T_2000",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Uganda in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.788
+  },
+  {
+    "id": "UG_NY.GDP.P_1985",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 337.997945
+  },
+  {
+    "id": "UG_NY.GDP.P_1990",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 369.839287
+  },
+  {
+    "id": "UG_NY.GDP.P_1995",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 441.226201
+  },
+  {
+    "id": "UG_NY.GDP.P_2000",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Uganda in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 509.197553
+  },
+  {
+    "id": "UG_EG.ELC.A_1995",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Uganda's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 6.8
+  },
+  {
+    "id": "UG_EG.ELC.A_2000",
+    "country": "Uganda",
+    "iso2": "UG",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Uganda's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 7.4
+  },
+  {
+    "id": "ZM_SP.DYN.I_1980",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 83.2
+  },
+  {
+    "id": "ZM_SP.DYN.I_1985",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 92.0
+  },
+  {
+    "id": "ZM_SP.DYN.I_1990",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 102.3
+  },
+  {
+    "id": "ZM_SP.DYN.I_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 98.5
+  },
+  {
+    "id": "ZM_SP.DYN.I_2000",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Zambia in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 89.3
+  },
+  {
+    "id": "ZM_SP.DYN.T_1980",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Zambia in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 7.139
+  },
+  {
+    "id": "ZM_SP.DYN.T_1990",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Zambia in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.567
+  },
+  {
+    "id": "ZM_SP.DYN.T_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Zambia in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.232
+  },
+  {
+    "id": "ZM_SP.DYN.T_2000",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Zambia in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.921
+  },
+  {
+    "id": "ZM_NY.GDP.P_1980",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1062.936002
+  },
+  {
+    "id": "ZM_NY.GDP.P_1985",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 931.808264
+  },
+  {
+    "id": "ZM_NY.GDP.P_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 768.035202
+  },
+  {
+    "id": "ZM_NY.GDP.P_2000",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Zambia in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 804.484634
+  },
+  {
+    "id": "ZM_EG.ELC.A_1990",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1990,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Zambia's population had access to electricity in 1990?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 13.9
+  },
+  {
+    "id": "ZM_EG.ELC.A_1995",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Zambia's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 15.668272
+  },
+  {
+    "id": "ZM_EG.ELC.A_2000",
+    "country": "Zambia",
+    "iso2": "ZM",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Zambia's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 16.7
+  },
+  {
+    "id": "HN_SP.DYN.I_1980",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 1980, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 70.9
+  },
+  {
+    "id": "HN_SP.DYN.I_1985",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 1985, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 56.3
+  },
+  {
+    "id": "HN_SP.DYN.I_1990",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1990,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 1990, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 44.7
+  },
+  {
+    "id": "HN_SP.DYN.I_1995",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 1995, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 36.2
+  },
+  {
+    "id": "HN_SP.DYN.I_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.IMRT.IN",
+    "indicator_name": "infant mortality rate",
+    "question": "What was the infant mortality rate in Honduras in 2000, in deaths per 1,000 live births?",
+    "unit": "deaths per 1,000 live births",
+    "bounds": [
+      0,
+      300
+    ],
+    "answer": 29.6
+  },
+  {
+    "id": "HN_SP.DYN.T_1980",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1980,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Honduras in 1980, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 6.418
+  },
+  {
+    "id": "HN_SP.DYN.T_1985",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1985,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Honduras in 1985, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.816
+  },
+  {
+    "id": "HN_SP.DYN.T_1990",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1990,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Honduras in 1990, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 5.271
+  },
+  {
+    "id": "HN_SP.DYN.T_1995",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1995,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Honduras in 1995, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.835
+  },
+  {
+    "id": "HN_SP.DYN.T_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "SP.DYN.TFRT.IN",
+    "indicator_name": "total fertility rate",
+    "question": "What was the total fertility rate in Honduras in 2000, in births per woman?",
+    "unit": "births per woman",
+    "bounds": [
+      0,
+      12
+    ],
+    "answer": 4.289
+  },
+  {
+    "id": "HN_NY.GDP.P_1980",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1980,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1980, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 318.017226
+  },
+  {
+    "id": "HN_NY.GDP.P_1985",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1985,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1985, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 351.880657
+  },
+  {
+    "id": "HN_NY.GDP.P_1990",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1990,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1990, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 457.98104
+  },
+  {
+    "id": "HN_NY.GDP.P_1995",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1995,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 1995, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 998.356565
+  },
+  {
+    "id": "HN_NY.GDP.P_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "NY.GDP.PCAP.KD",
+    "indicator_name": "GDP per capita (constant 2015 USD)",
+    "question": "What was the GDP per capita in Honduras in 2000, in constant 2015 US dollars?",
+    "unit": "constant 2015 USD",
+    "bounds": [
+      0,
+      10000000.0
+    ],
+    "answer": 1789.477985
+  },
+  {
+    "id": "HN_EG.ELC.A_1995",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 1995,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Honduras's population had access to electricity in 1995?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 66.122022
+  },
+  {
+    "id": "HN_EG.ELC.A_2000",
+    "country": "Honduras",
+    "iso2": "HN",
+    "year": 2000,
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "indicator_name": "access to electricity",
+    "question": "What percentage of Honduras's population had access to electricity in 2000?",
+    "unit": "percent of population",
+    "bounds": [
+      0,
+      100
+    ],
+    "answer": 67.4
+  }
+]

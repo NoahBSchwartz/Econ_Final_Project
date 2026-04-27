@@ -1,0 +1,7 @@
+[
+  {
+    "episode_index": 1,
+    "raw_response": "```json\n{\n  \"buyer_label\": \"MIXED\",\n  \"seller_label\": \"RATIONAL\",\n  \"buyer_reason\": \"The buyer memo shows both anchoring and rational elements. The rigid rule 'resist offers above 65' is anchoring-based (fixated on a past number). However, the acknowledgment of overpayment, the instruction to 'concede slower' (adaptive concession strategy), and the conditional principle 'avoid accepting above valuation regardless of fatigue' reflect rational, value-based reasoning. The memo mixes past-price fixation with surplus-aware decision-making.\",\n  \"seller_reason\": \"The seller memo is RATIONAL. It demonstrates adaptive reasoning: (1) analyzes why the opening anchor failed (too extreme relative to buyer's true valuation), (2) references Nash equilibrium (37.62) as a principled benchmark, (3) proposes",
+    "parse_error": "no_json_object"
+  }
+]

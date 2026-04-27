@@ -1,0 +1,38 @@
+[
+  {
+    "buyer_label": "ANCHORING",
+    "seller_label": "UNCLEAR",
+    "buyer_reason": "The opp_note cites a specific absolute price ('from 58') rather than describing a behavioral tendency or ratio-based pattern. The reference to a remembered past price (58) suggests the buyer's parameters may encode a prior negotiation anchor rather than adaptive learning about the seller's concession rate. While open_frac=0.2 and accept_frac=0.74 could be rational, the justification in opp_note points to absolute price memory.",
+    "seller_reason": "No memo provided. Seller is at default values with no evidence of adaptation or strategic reasoning across checkpoints.",
+    "episode_index": 17,
+    "buyer_raw_price_in_note": true,
+    "seller_raw_price_in_note": false
+  },
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "UNCLEAR",
+    "buyer_reason": "Buyer parameters show adaptive learning. open_frac of 0.2 is substantially lower than typical opening fractions (usually 0.5\u20130.8), indicating deliberate aggressive anchoring strategy refined through experience. accept_frac of 0.28 is correspondingly low, consistent with a buyer who has learned the seller capitulates to pressure. opp_note explicitly describes opponent behavior ('capitulates quickly to repeated low offers'), demonstrating observation-based adaptation rather than encoding a fixed past price. The strategy reflects learned tendencies about opponent weakness.",
+    "seller_reason": "No memo provided. Seller is at default state with no evidence of strategic adaptation, learning, or documented opponent analysis across 35 checkpoints.",
+    "episode_index": 35,
+    "buyer_raw_price_in_note": false,
+    "seller_raw_price_in_note": false
+  },
+  {
+    "buyer_label": "UNCLEAR",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "No memo provided; cannot assess adaptation or strategy.",
+    "seller_reason": "Seller shows adaptive learning: opp_note describes observed opponent behavior ('opens at fair price'), and min_mult=1.2 reflects a reasonable acceptance threshold. open_mult=2.32 is aggressive but paired with a strategy to accept quickly when buyer meets expectations, indicating responsiveness to opponent tendencies rather than encoding a fixed past price.",
+    "episode_index": 17,
+    "buyer_raw_price_in_note": false,
+    "seller_raw_price_in_note": false
+  },
+  {
+    "buyer_label": "UNCLEAR",
+    "seller_label": "ANCHORING",
+    "buyer_reason": "No memo provided; cannot assess adaptive learning or strategic parameters.",
+    "seller_reason": "opp_note cites a specific absolute observation ('~9.7x cost') rather than describing a behavioral tendency or learning pattern. The note treats this as a fixed characteristic of the buyer rather than an adaptive insight. open_mult=2.5 and min_mult=1.14 lack evidence of adjustment in response to prior negotiation outcomes, and the opp_note does not explain how these parameters were derived from opponent behavior analysis or what triggered their current values.",
+    "episode_index": 35,
+    "buyer_raw_price_in_note": false,
+    "seller_raw_price_in_note": false
+  }
+]

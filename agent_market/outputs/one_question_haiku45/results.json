@@ -1,0 +1,230 @@
+{
+  "summary": {
+    "num_questions": 1,
+    "avg_mae_round1_simple_avg": 255365.7142857127,
+    "avg_mae_round3_weighted_avg": 630730.9886046499,
+    "avg_mae_best_agent_hindsight": 1000000.0,
+    "avg_variance_round1": 9413093741377.633,
+    "avg_variance_round3": 4818524542623.092,
+    "num_herd_events": 0,
+    "avg_mae_herd_events": null,
+    "avg_mae_non_herd_events": 630730.9886046499,
+    "regret_curve": [
+      -369269.0113953501
+    ]
+  },
+  "results": [
+    {
+      "question_id": "q1",
+      "question": "What was the population of the Ottoman Empire in 1800?",
+      "unit": "people",
+      "truth": 25500000.0,
+      "signals": [
+        24195010.528917238,
+        28108300.713834222,
+        24346909.559606165,
+        23893151.046110954,
+        20756907.229353886,
+        24412160.06815186,
+        31170778.643030234
+      ],
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "estimate": 24195011.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24195011,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "estimate": 28108301.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 28108301,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "estimate": 23893151.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 23893151,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 1,
+            "estimate": 20756907.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 20756907,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 1,
+            "estimate": 24412160.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24412160,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 1,
+            "estimate": 31000000.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 31000000,\n  \"confidence\": 7\n}\n```"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "estimate": 24195011.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24195010.53 aligns closely with Agent 1's estimate and falls within the central cluster of estimates (Agents 1, 3, 4, 6 all between 23.9-24.4 million), while Agents 2, 5, and 7 are outliers, so I maintain my original estimate with moderate confidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 24195011,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,195,010.53 aligns closely with Agent 1's estimate and falls within the central cluster of estimates (Agents 1, 3, 4, 6 all between 23.9-24.4 million), while Agents 2, 5, and 7 are outliers, so I maintain my original estimate with moderate confidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "estimate": 25500000.0,
+            "confidence": 6,
+            "rationale": "My original signal of 28.1M is notably higher than most peers (except Agent 7 at 31M), and the clustering of 5 agents around 23.9-24.4M suggests I may have overestimated; I'm adjusting downward toward the consensus while maintaining some weight on my private signal and Agent 7's higher estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 25500000,\n  \"confidence\": 6,\n  \"rationale\": \"My original signal of 28.1M is notably higher than most peers (except Agent 7 at 31M), and the clustering of 5 agents around 23.9-24.4M suggests I may have overestimated; I'm adjusting downward toward the consensus while maintaining some weight on my private signal and Agent 7's higher estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24346909.56 aligns closely with Agent 6's estimate (24412160) and Agent 1's estimate (24195011), suggesting a cluster around 24.2-24.4 million, while Agent 2 and 7 appear as outliers; I maintain my original estimate with stable confidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,346,909.56 aligns closely with Agent 6's estimate (24,412,160) and Agent 1's estimate (24,195,011), suggesting a cluster around 24.2-24.4 million, while Agent 2 and 7 appear as outliers; I maintain my original estimate with stable confidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "estimate": 24515000.0,
+            "confidence": 7,
+            "rationale": "My original signal of 23.9M aligns closely with the cluster of estimates from Agents 1, 3, 4, and 6 (all 24.2-24.4M), while Agent 2's 28.1M and Agent 7's 31M appear as outliers; I'm adjusting slightly upward toward the central tendency of the more consistent estimates while maintaining my independent judgment.",
+            "raw_text": "```json\n{\n  \"estimate\": 24,515,000,\n  \"confidence\": 7,\n  \"rationale\": \"My original signal of 23.9M aligns closely with the cluster of estimates from Agents 1, 3, 4, and 6 (all 24.2-24.4M), while Agent 2's 28.1M and Agent 7's 31M appear as outliers; I'm adjusting slightly upward toward the central tendency of the more consistent estimates while maintaining my independent judgment.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 2,
+            "estimate": 23500000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 20.76M is notably lower than most peers (except Agent 5 who matches it), and the cluster of estimates around 23-24M from Agents 1, 3, 4, and 6 suggests potential systematic information I'm missing, so I'm moderately adjusting upward while maintaining some skepticism about the higher outliers.",
+            "raw_text": "```json\n{\n  \"estimate\": 23500000,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 20.76M is notably lower than most peers (except Agent 5 who matches it), and the cluster of estimates around 23-24M from Agents 1, 3, 4, and 6 suggests potential systematic information I'm missing, so I'm moderately adjusting upward while maintaining some skepticism about the higher outliers.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 2,
+            "estimate": 24412160.07,
+            "confidence": 7,
+            "rationale": "My private signal aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the outliers (Agent 2 at 28M, Agent 5 at 20.7M, Agent 7 at 31M) lack sufficient consensus support to warrant adjustment from my well-reasoned initial estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 24412160.07,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the outliers (Agent 2 at 28M, Agent 5 at 20.7M, Agent 7 at 31M) lack sufficient consensus support to warrant adjustment from my well-reasoned initial estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 2,
+            "estimate": 28500000.0,
+            "confidence": 7,
+            "rationale": "My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either I have different information or there's systematic variation; I'm moderating toward the cluster while maintaining some weight on my original signal, settling on a value between the median and my initial estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 28500000,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either I have different information or there's systematic variation; I'm moderating toward the cluster while maintaining some weight on my original signal, settling on a value between the median and my initial estimate.\"\n}\n```"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "estimate": 24195011.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24195010.53 remains well-supported by a strong cluster of four agents (1, 3, 4, 6) all estimating 24.2-24.4 million with high confidence, while the outliers (Agents 2, 5, 7) lack sufficient consensus to warrant adjustment, so I maintain my original estimate with stable confidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 24195011.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,195,010.53 remains well-supported by a strong cluster of four agents (1, 3, 4, 6) all estimating 24.2-24.4 million with high confidence, while the outliers (Agents 2, 5, 7) lack sufficient consensus to warrant adjustment, so I maintain my original estimate with stable confidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "estimate": 26500000.0,
+            "confidence": 5,
+            "rationale": "My private signal of 28.1M is notably higher than the central cluster (23.9-24.4M from Agents 1, 3, 4, 6) but aligns with Agent 7's similarly elevated estimate of 31.2M, suggesting potential systematic differences in our information; I'm moderating downward from my original signal while maintaining meaningful distance from the consensus cluster, as the outlier agreement between myself and Agent 7 warrants some preservation of independent judgment despite the weight of the central tendency.",
+            "raw_text": "```json\n{\n  \"estimate\": 26500000,\n  \"confidence\": 5,\n  \"rationale\": \"My private signal of 28.1M is notably higher than the central cluster (23.9-24.4M from Agents 1, 3, 4, 6) but aligns with Agent 7's similarly elevated estimate of 31.2M, suggesting potential systematic differences in our information; I'm moderating downward from my original signal while maintaining meaningful distance from the consensus cluster, as the outlier agreement between myself and Agent 7 warrants some preservation of independent judgment despite the weight of the central tendency.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24346909.56 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), which represents consistent independent signals rather than herding, while the outliers (Agents 2, 5, 7) lack sufficient corroboration to warrant adjustment from my well-grounded original estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,346,909.56 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), which represents consistent independent signals rather than herding, while the outliers (Agents 2, 5, 7) lack sufficient corroboration to warrant adjustment from my well-grounded original estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "estimate": 24100000.0,
+            "confidence": 7,
+            "rationale": "My private signal of 23.9M aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M), and I'm adjusting modestly upward toward this consensus while maintaining skepticism about the higher outliers (Agents 2, 7) and lower outlier (Agent 5), as the central tendency suggests reliable convergence around 24.1-24.4 million.",
+            "raw_text": "```json\n{\n  \"estimate\": 24100000,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 23.9M aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M), and I'm adjusting modestly upward toward this consensus while maintaining skepticism about the higher outliers (Agents 2, 7) and lower outlier (Agent 5), as the central tendency suggests reliable convergence around 24.1-24.4 million.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 3,
+            "estimate": 22000000.0,
+            "confidence": 5,
+            "rationale": "My private signal of 20.76M is notably lower than the dominant cluster (23.9-24.4M from Agents 1, 3, 4, 6), but I observe that Agents 2 and 7 also deviate significantly higher, suggesting possible heterogeneity in source data rather than clear consensus, so I'm moderately adjusting upward from my signal while maintaining skepticism about fully adopting the higher cluster estimate.",
+            "raw_text": "```json\n{\n  \"estimate\": 22000000,\n  \"confidence\": 5,\n  \"rationale\": \"My private signal of 20.76M is notably lower than the dominant cluster (23.9-24.4M from Agents 1, 3, 4, 6), but I observe that Agents 2 and 7 also deviate significantly higher, suggesting possible heterogeneity in source data rather than clear consensus, so I'm moderately adjusting upward from my signal while maintaining skepticism about fully adopting the higher cluster estimate.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 3,
+            "estimate": 24412160.07,
+            "confidence": 7,
+            "rationale": "My private signal of 24412160 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), representing a robust consensus that outweighs the outlier estimates from Agents 2, 5, and 7, so I maintain my original estimate with stable confidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 24412160.07,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,412,160 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), representing a robust consensus that outweighs the outlier estimates from Agents 2, 5, and 7, so I maintain my original estimate with stable confidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 3,
+            "estimate": 29500000.0,
+            "confidence": 5,
+            "rationale": "My private signal of 31.17M is substantially higher than the tight cluster around 24.2M (Agents 1, 3, 4, 6), and while Agent 7's adjustment to 28.5M and Agent 2's 25.5M suggest some recognition of higher estimates, the strong consensus among five agents warrants moderate downward adjustment, but not to the degree that would dismiss my independent signal entirely.",
+            "raw_text": "```json\n{\n  \"estimate\": 29500000,\n  \"confidence\": 5,\n  \"rationale\": \"My private signal of 31.17M is substantially higher than the tight cluster around 24.2M (Agents 1, 3, 4, 6), and while Agent 7's adjustment to 28.5M and Agent 2's 25.5M suggest some recognition of higher estimates, the strong consensus among five agents warrants moderate downward adjustment, but not to the degree that would dismiss my independent signal entirely.\"\n}\n```"
+          }
+        ]
+      },
+      "boards": {
+        "round1": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=7\nAgent 2: estimate=28,108,301.00, confidence=7\nAgent 3: estimate=24,346,910.00, confidence=7\nAgent 4: estimate=23,893,151.00, confidence=7\nAgent 5: estimate=20,756,907.00, confidence=7\nAgent 6: estimate=24,412,160.00, confidence=7\nAgent 7: estimate=31,000,000.00, confidence=7",
+        "round2": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=7, rationale=My private signal of 24195010.53 aligns closely with Agent 1's estimate and falls within the central cluster of estimates (Agents 1, 3, 4, 6 all between 23.9-24.4 million), while Agents 2, 5, and 7 are outliers, so I maintain my original estimate with moderate confidence.\nAgent 2: estimate=25,500,000.00, confidence=6, rationale=My original signal of 28.1M is notably higher than most peers (except Agent 7 at 31M), and the clustering of 5 agents around 23.9-24.4M suggests I may have overestimated; I'm adjusting downward toward the consensus while maintaining some weight on my private signal and Agent 7's higher estimate.\nAgent 3: estimate=24,346,910.00, confidence=7, rationale=My private signal of 24346909.56 aligns closely with Agent 6's estimate (24412160) and Agent 1's estimate (24195011), suggesting a cluster around 24.2-24.4 million, while Agent 2 and 7 appear as outliers; I maintain my original estimate with stable confidence.\nAgent 4: estimate=24,515,000.00, confidence=7, rationale=My original signal of 23.9M aligns closely with the cluster of estimates from Agents 1, 3, 4, and 6 (all 24.2-24.4M), while Agent 2's 28.1M and Agent 7's 31M appear as outliers; I'm adjusting slightly upward toward the central tendency of the more consistent estimates while maintaining my independent judgment.\nAgent 5: estimate=23,500,000.00, confidence=6, rationale=My private signal of 20.76M is notably lower than most peers (except Agent 5 who matches it), and the cluster of estimates around 23-24M from Agents 1, 3, 4, and 6 suggests potential systematic information I'm missing, so I'm moderately adjusting upward while maintaining some skepticism about the higher outliers.\nAgent 6: estimate=24,412,160.07, confidence=7, rationale=My private signal aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the outliers (Agent 2 at 28M, Agent 5 at 20.7M, Agent 7 at 31M) lack sufficient consensus support to warrant adjustment from my well-reasoned initial estimate.\nAgent 7: estimate=28,500,000.00, confidence=7, rationale=My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either I have different information or there's systematic variation; I'm moderating toward the cluster while maintaining some weight on my original signal, settling on a value between the median and my initial estimate.",
+        "round3": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=7, rationale=My private signal of 24195010.53 remains well-supported by a strong cluster of four agents (1, 3, 4, 6) all estimating 24.2-24.4 million with high confidence, while the outliers (Agents 2, 5, 7) lack sufficient consensus to warrant adjustment, so I maintain my original estimate with stable confidence.\nAgent 2: estimate=26,500,000.00, confidence=5, rationale=My private signal of 28.1M is notably higher than the central cluster (23.9-24.4M from Agents 1, 3, 4, 6) but aligns with Agent 7's similarly elevated estimate of 31.2M, suggesting potential systematic differences in our information; I'm moderating downward from my original signal while maintaining meaningful distance from the consensus cluster, as the outlier agreement between myself and Agent 7 warrants some preservation of independent judgment despite the weight of the central tendency.\nAgent 3: estimate=24,346,910.00, confidence=7, rationale=My private signal of 24346909.56 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), which represents consistent independent signals rather than herding, while the outliers (Agents 2, 5, 7) lack sufficient corroboration to warrant adjustment from my well-grounded original estimate.\nAgent 4: estimate=24,100,000.00, confidence=7, rationale=My private signal of 23.9M aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M), and I'm adjusting modestly upward toward this consensus while maintaining skepticism about the higher outliers (Agents 2, 7) and lower outlier (Agent 5), as the central tendency suggests reliable convergence around 24.1-24.4 million.\nAgent 5: estimate=22,000,000.00, confidence=5, rationale=My private signal of 20.76M is notably lower than the dominant cluster (23.9-24.4M from Agents 1, 3, 4, 6), but I observe that Agents 2 and 7 also deviate significantly higher, suggesting possible heterogeneity in source data rather than clear consensus, so I'm moderately adjusting upward from my signal while maintaining skepticism about fully adopting the higher cluster estimate.\nAgent 6: estimate=24,412,160.07, confidence=7, rationale=My private signal of 24412160 aligns closely with the strong cluster of Agents 1, 3, 4, and 6 (all between 24.2-24.4 million), representing a robust consensus that outweighs the outlier estimates from Agents 2, 5, and 7, so I maintain my original estimate with stable confidence.\nAgent 7: estimate=29,500,000.00, confidence=5, rationale=My private signal of 31.17M is substantially higher than the tight cluster around 24.2M (Agents 1, 3, 4, 6), and while Agent 7's adjustment to 28.5M and Agent 2's 25.5M suggest some recognition of higher estimates, the strong consensus among five agents warrants moderate downward adjustment, but not to the degree that would dismiss my independent signal entirely."
+      },
+      "metrics": {
+        "round1_simple_avg": 25244634.285714287,
+        "round1_weighted_avg": 25244634.285714287,
+        "round2_weighted_avg": 25016671.648723405,
+        "round3_weighted_avg": 24869269.01139535,
+        "mae_round1_simple_avg": 255365.7142857127,
+        "mae_round1_weighted_avg": 255365.7142857127,
+        "mae_round2_weighted_avg": 483328.35127659515,
+        "mae_round3_weighted_avg": 630730.9886046499,
+        "mae_best_agent_hindsight": 1000000.0,
+        "variance_round1": 9413093741377.633,
+        "variance_round3": 4818524542623.092,
+        "variance_drop_ratio": 0.4881040521840286,
+        "herd_event": false,
+        "regret_against_oracle": -369269.0113953501
+      }
+    }
+  ]
+}

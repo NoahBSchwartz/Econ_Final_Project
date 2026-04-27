@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "num_questions": 2,
+    "avg_mae_round1_simple_avg": 116140.6428571426,
+    "avg_mae_round3_weighted_avg": 233018.14231883982,
+    "avg_mae_best_agent_hindsight": 543919.9649999999,
+    "avg_variance_round1": 4845383475878.938,
+    "avg_variance_round3": 860911183311.7043,
+    "num_herd_events": 2,
+    "avg_mae_herd_events": 233018.14231883982,
+    "avg_mae_non_herd_events": null,
+    "regret_curve": [
+      -621828.8536956534,
+      -621803.64536232
+    ]
+  },
+  "results": [
+    {
+      "question_id": "q1",
+      "question": "What was the population of the Ottoman Empire in 1800?",
+      "unit": "people",
+      "truth": 25500000.0,
+      "signals": [
+        24195010.528917238,
+        28108300.713834222,
+        24346909.559606165,
+        23893151.046110954,
+        20756907.229353886,
+        24412160.06815186,
+        31170778.643030234
+      ],
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "estimate": 24195011.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24195011,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "estimate": 28100000.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 28100000,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "estimate": 23893151.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 23893151,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 1,
+            "estimate": 20756907.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 20756907,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 1,
+            "estimate": 24412160.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 24412160,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 1,
+            "estimate": 31170779.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 31170779,\n  \"confidence\": 7\n}\n```"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "estimate": 24300000.0,
+            "confidence": 7,
+            "rationale": "My original signal of 24.2 million aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) suggest uncertainty, so I'm adjusting slightly upward to 24.3 million as a reasonable central estimate within the tight cluster.",
+            "raw_text": "```json\n{\n  \"estimate\": 24,300,000,\n  \"confidence\": 7,\n  \"rationale\": \"My original signal of 24.2 million aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) suggest uncertainty, so I'm adjusting slightly upward to 24.3 million as a reasonable central estimate within the tight cluster.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "estimate": 26500000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 28.1M is higher than most peers (except Agent 7 at 31.2M), but the median of shared estimates around 24.2M suggests I should moderate downward while maintaining some independence, settling on a value between my signal and the consensus.",
+            "raw_text": "```json\n{\n  \"estimate\": 26500000,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 28.1M is higher than most peers (except Agent 7 at 31.2M), but the median of shared estimates around 24.2M suggests I should moderate downward while maintaining some independence, settling on a value between my signal and the consensus.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24346909.56 aligns closely with Agent 6's estimate (24412160) and Agent 1's estimate (24195011), while Agent 4 is also nearby at 23893151, suggesting a cluster around 24 million that I will maintain with slight rounding to match the board precision.",
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,346,909.56 aligns closely with Agent 6's estimate (24,412,160) and Agent 1's estimate (24,195,011), while Agent 4 is also nearby at 23,893,151, suggesting a cluster around 24 million that I will maintain with slight rounding to match the board precision.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "estimate": 24324845.0,
+            "confidence": 7,
+            "rationale": "My original signal of 23.9M is close to the cluster of estimates (Agents 1, 3, 4, 6 range 24.2-24.4M), while Agents 2 and 7 are notably higher outliers and Agent 5 is lower; I'm adjusting slightly upward toward the consensus center while maintaining my independent judgment.",
+            "raw_text": "```json\n{\n  \"estimate\": 24,324,845.00,\n  \"confidence\": 7,\n  \"rationale\": \"My original signal of 23.9M is close to the cluster of estimates (Agents 1, 3, 4, 6 range 24.2-24.4M), while Agents 2 and 7 are notably higher outliers and Agent 5 is lower; I'm adjusting slightly upward toward the consensus center while maintaining my independent judgment.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 2,
+            "estimate": 23500000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 20.76M is notably lower than most peers (range 23.9M-31.2M), suggesting I may have underestimated; I'm adjusting upward toward the cluster around 24M while maintaining some skepticism about the higher outliers.",
+            "raw_text": "```json\n{\n  \"estimate\": 23500000,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 20.76M is notably lower than most peers (range 23.9M-31.2M), suggesting I may have underestimated; I'm adjusting upward toward the cluster around 24M while maintaining some skepticism about the higher outliers.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 2,
+            "estimate": 24412160.07,
+            "confidence": 7,
+            "rationale": "My original signal of 24.4 million aligns closely with Agents 1, 3, 4, and 6 (all within 24-24.4 million range), while Agents 2 and 7 are notably higher outliers; I maintain my estimate as it represents a reasonable central tendency among the more clustered responses.",
+            "raw_text": "```json\n{\n  \"estimate\": 24412160.07,\n  \"confidence\": 7,\n  \"rationale\": \"My original signal of 24.4 million aligns closely with Agents 1, 3, 4, and 6 (all within 24-24.4 million range), while Agents 2 and 7 are notably higher outliers; I maintain my estimate as it represents a reasonable central tendency among the more clustered responses.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 2,
+            "estimate": 28500000.0,
+            "confidence": 7,
+            "rationale": "My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either my signal contains unique information or I may be overestimating; I'm adjusting downward toward the cluster while maintaining some independence given the consistency of other estimates around 24-28M.",
+            "raw_text": "```json\n{\n  \"estimate\": 28500000,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either my signal contains unique information or I may be overestimating; I'm adjusting downward toward the cluster while maintaining some independence given the consistency of other estimates around 24-28M.\"\n}\n```"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "estimate": 24250000.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24.2M remains well-anchored within the tight cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M range), and I'm maintaining this central estimate with minimal adjustment while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the consensus.",
+            "raw_text": "```json\n{\n  \"estimate\": 24250000,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24.2M remains well-anchored within the tight cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M range), and I'm maintaining this central estimate with minimal adjustment while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the consensus.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "estimate": 26800000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 28.1M remains notably higher than the tight cluster around 24M (Agents 1, 3, 4, 6), but Agent 7's similar high estimate (28.5M) and Agent 2's moderate adjustment to 26.5M suggest the true value may lie between the consensus cluster and my signal, so I'm adjusting slightly downward while preserving my independent judgment that the consensus may be underestimating.",
+            "raw_text": "```json\n{\n  \"estimate\": 26800000.00,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 28.1M remains notably higher than the tight cluster around 24M (Agents 1, 3, 4, 6), but Agent 7's similar high estimate (28.5M) and Agent 2's moderate adjustment to 26.5M suggest the true value may lie between the consensus cluster and my signal, so I'm adjusting slightly downward while preserving my independent judgment that the consensus may be underestimating.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "estimate": 24346910.0,
+            "confidence": 7,
+            "rationale": "My private signal of 24346909.56 remains well-supported by the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) appear less reliable, so I maintain my estimate with high confidence in this consensus range.",
+            "raw_text": "```json\n{\n  \"estimate\": 24346910,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24,346,909.56 remains well-supported by the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) appear less reliable, so I maintain my estimate with high confidence in this consensus range.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "estimate": 24300000.0,
+            "confidence": 7,
+            "rationale": "My original signal of 23.89M is very close to the tight cluster of Agents 1, 3, 4, and 6 (all 23.9-24.4M), and adjusting slightly upward to 24.3M reflects this consensus while maintaining fidelity to my private signal and independent judgment against the higher outliers.",
+            "raw_text": "```json\n{\n  \"estimate\": 24300000,\n  \"confidence\": 7,\n  \"rationale\": \"My original signal of 23.89M is very close to the tight cluster of Agents 1, 3, 4, and 6 (all 23.9-24.4M), and adjusting slightly upward to 24.3M reflects this consensus while maintaining fidelity to my private signal and independent judgment against the higher outliers.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 3,
+            "estimate": 24100000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 20.76M is notably lower than the tight cluster of Agents 1, 3, 4, 6 around 24.2-24.4M, suggesting I may have underestimated; I'm adjusting upward toward the consensus center while maintaining some caution given the consistency of the cluster and the outlier status of my original signal.",
+            "raw_text": "```json\n{\n  \"estimate\": 24100000,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 20.76M is notably lower than the tight cluster of Agents 1, 3, 4, 6 around 24.2-24.4M, suggesting I may have underestimated; I'm adjusting upward toward the consensus center while maintaining some caution given the consistency of the cluster and the outlier status of my original signal.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 3,
+            "estimate": 24412160.07,
+            "confidence": 7,
+            "rationale": "My private signal of 24.4 million aligns closely with the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), which represents the consensus center and suggests this range is well-supported, so I maintain my original estimate while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the main cluster.",
+            "raw_text": "```json\n{\n  \"estimate\": 24412160.07,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 24.4 million aligns closely with the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), which represents the consensus center and suggests this range is well-supported, so I maintain my original estimate while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the main cluster.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 3,
+            "estimate": 27500000.0,
+            "confidence": 6,
+            "rationale": "My private signal of 31.2M is substantially higher than the tight 24-24.4M cluster (Agents 1, 3, 4, 6), but Agent 2 at 26.5M and Agent 7's recent adjustment to 28.5M suggest the true value may lie between my signal and the consensus, so I'm moderating downward to 27.5M while preserving my independent judgment that the consensus cluster may be underestimating.",
+            "raw_text": "```json\n{\n  \"estimate\": 27500000.00,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 31.2M is substantially higher than the tight 24-24.4M cluster (Agents 1, 3, 4, 6), but Agent 2 at 26.5M and Agent 7's recent adjustment to 28.5M suggest the true value may lie between my signal and the consensus, so I'm moderating downward to 27.5M while preserving my independent judgment that the consensus cluster may be underestimating.\"\n}\n```"
+          }
+        ]
+      },
+      "boards": {
+        "round1": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=7\nAgent 2: estimate=28,100,000.00, confidence=7\nAgent 3: estimate=24,346,910.00, confidence=7\nAgent 4: estimate=23,893,151.00, confidence=7\nAgent 5: estimate=20,756,907.00, confidence=7\nAgent 6: estimate=24,412,160.00, confidence=7\nAgent 7: estimate=31,170,779.00, confidence=7",
+        "round2": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,300,000.00, confidence=7, rationale=My original signal of 24.2 million aligns closely with the median of reported estimates (Agents 1, 3, 4, 6 cluster around 24-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) suggest uncertainty, so I'm adjusting slightly upward to 24.3 million as a reasonable central estimate within the tight cluster.\nAgent 2: estimate=26,500,000.00, confidence=6, rationale=My private signal of 28.1M is higher than most peers (except Agent 7 at 31.2M), but the median of shared estimates around 24.2M suggests I should moderate downward while maintaining some independence, settling on a value between my signal and the consensus.\nAgent 3: estimate=24,346,910.00, confidence=7, rationale=My private signal of 24346909.56 aligns closely with Agent 6's estimate (24412160) and Agent 1's estimate (24195011), while Agent 4 is also nearby at 23893151, suggesting a cluster around 24 million that I will maintain with slight rounding to match the board precision.\nAgent 4: estimate=24,324,845.00, confidence=7, rationale=My original signal of 23.9M is close to the cluster of estimates (Agents 1, 3, 4, 6 range 24.2-24.4M), while Agents 2 and 7 are notably higher outliers and Agent 5 is lower; I'm adjusting slightly upward toward the consensus center while maintaining my independent judgment.\nAgent 5: estimate=23,500,000.00, confidence=6, rationale=My private signal of 20.76M is notably lower than most peers (range 23.9M-31.2M), suggesting I may have underestimated; I'm adjusting upward toward the cluster around 24M while maintaining some skepticism about the higher outliers.\nAgent 6: estimate=24,412,160.07, confidence=7, rationale=My original signal of 24.4 million aligns closely with Agents 1, 3, 4, and 6 (all within 24-24.4 million range), while Agents 2 and 7 are notably higher outliers; I maintain my estimate as it represents a reasonable central tendency among the more clustered responses.\nAgent 7: estimate=28,500,000.00, confidence=7, rationale=My private signal of 31.2M is notably higher than most peers (range 20.8M-28.1M), suggesting either my signal contains unique information or I may be overestimating; I'm adjusting downward toward the cluster while maintaining some independence given the consistency of other estimates around 24-28M.",
+        "round3": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,250,000.00, confidence=7, rationale=My private signal of 24.2M remains well-anchored within the tight cluster of Agents 1, 3, 4, and 6 (all 24.2-24.4M range), and I'm maintaining this central estimate with minimal adjustment while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the consensus.\nAgent 2: estimate=26,800,000.00, confidence=6, rationale=My private signal of 28.1M remains notably higher than the tight cluster around 24M (Agents 1, 3, 4, 6), but Agent 7's similar high estimate (28.5M) and Agent 2's moderate adjustment to 26.5M suggest the true value may lie between the consensus cluster and my signal, so I'm adjusting slightly downward while preserving my independent judgment that the consensus may be underestimating.\nAgent 3: estimate=24,346,910.00, confidence=7, rationale=My private signal of 24346909.56 remains well-supported by the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), while the higher outliers (Agents 2, 7) and lower outlier (Agent 5) appear less reliable, so I maintain my estimate with high confidence in this consensus range.\nAgent 4: estimate=24,300,000.00, confidence=7, rationale=My original signal of 23.89M is very close to the tight cluster of Agents 1, 3, 4, and 6 (all 23.9-24.4M), and adjusting slightly upward to 24.3M reflects this consensus while maintaining fidelity to my private signal and independent judgment against the higher outliers.\nAgent 5: estimate=24,100,000.00, confidence=6, rationale=My private signal of 20.76M is notably lower than the tight cluster of Agents 1, 3, 4, 6 around 24.2-24.4M, suggesting I may have underestimated; I'm adjusting upward toward the consensus center while maintaining some caution given the consistency of the cluster and the outlier status of my original signal.\nAgent 6: estimate=24,412,160.07, confidence=7, rationale=My private signal of 24.4 million aligns closely with the tight cluster of Agents 1, 3, 4, and 6 (all within 24.2-24.4 million), which represents the consensus center and suggests this range is well-supported, so I maintain my original estimate while acknowledging the higher outliers (Agents 2, 7) as less reliable given their isolation from the main cluster.\nAgent 7: estimate=27,500,000.00, confidence=6, rationale=My private signal of 31.2M is substantially higher than the tight 24-24.4M cluster (Agents 1, 3, 4, 6), but Agent 2 at 26.5M and Agent 7's recent adjustment to 28.5M suggest the true value may lie between my signal and the consensus, so I'm moderating downward to 27.5M while preserving my independent judgment that the consensus cluster may be underestimating."
+      },
+      "metrics": {
+        "round1_simple_avg": 25267845.42857143,
+        "round1_weighted_avg": 25267845.42857143,
+        "round2_weighted_avg": 25131646.92531915,
+        "round3_weighted_avg": 25033988.923695654,
+        "mae_round1_simple_avg": 232154.5714285709,
+        "mae_round1_weighted_avg": 232154.5714285709,
+        "mae_round2_weighted_avg": 368353.0746808499,
+        "mae_round3_weighted_avg": 466011.0763043463,
+        "mae_best_agent_hindsight": 1087839.9299999997,
+        "variance_round1": 9690766838695.102,
+        "variance_round3": 1721822366441.7761,
+        "variance_drop_ratio": 0.8223234141217223,
+        "herd_event": true,
+        "regret_against_oracle": -621828.8536956534
+      }
+    },
+    {
+      "question_id": "q2",
+      "question": "How many kilometers long is the Danube River?",
+      "unit": "kilometers",
+      "truth": 2850.0,
+      "signals": [
+        3091.7636099517836,
+        3441.02107496711,
+        2991.874554769102,
+        3075.018691729842,
+        2955.636196444187,
+        1900.3443605721923,
+        3337.4930521959004
+      ],
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2875,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "estimate": 2857.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2857,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "estimate": 2850.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2850,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2875,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 1,
+            "estimate": 2856.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2856,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 1,
+            "estimate": 1900.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 1900,\n  \"confidence\": 7\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 1,
+            "estimate": 2850.0,
+            "confidence": 7,
+            "rationale": null,
+            "raw_text": "```json\n{\n  \"estimate\": 2850,\n  \"confidence\": 7\n}\n```"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3091.76 km is notably higher than the consensus cluster around 2850-2875 km from six agents, suggesting either my signal contains measurement error or the consensus reflects a more reliable aggregate; I'm adjusting toward the strong consensus while maintaining some confidence in my original information.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3,091.76 km is notably higher than the consensus cluster around 2,850-2,875 km from six agents, suggesting either my signal contains measurement error or the consensus reflects a more reliable aggregate; I'm adjusting toward the strong consensus while maintaining some confidence in my original information.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3441 km appears to be an outlier compared to the strong consensus around 2850-2875 km from six other agents, suggesting I may have misinterpreted my signal or it contains an error; I'm moving toward the consensus while maintaining moderate confidence given the clear agreement among peers.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3,441 km appears to be an outlier compared to the strong consensus around 2,850-2,875 km from six other agents, suggesting I may have misinterpreted my signal or it contains an error; I'm moving toward the consensus while maintaining moderate confidence given the clear agreement among peers.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "estimate": 2880.0,
+            "confidence": 7,
+            "rationale": "My private signal of 2991.87 is notably higher than the cluster of estimates (2850-2875), suggesting either my signal contains useful information or I should moderate toward the consensus; I'm adjusting downward from my signal while maintaining some independence, as the tight clustering of six agents around 2850-2875 provides meaningful evidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 2,880.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 2,991.87 is notably higher than the cluster of estimates (2,850-2,875), suggesting either my signal contains useful information or I should moderate toward the consensus; I'm adjusting downward from my signal while maintaining some independence, as the tight clustering of six agents around 2,850-2,875 provides meaningful evidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3075.02 km is notably higher than the consensus cluster (2850-2875 km from six agents), suggesting possible overestimation on my part; I'm adjusting toward the strong consensus while maintaining some weight on my original signal, as the convergence of multiple independent estimates provides meaningful evidence.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3,075.02 km is notably higher than the consensus cluster (2,850-2,875 km from six agents), suggesting possible overestimation on my part; I'm adjusting toward the strong consensus while maintaining some weight on my original signal, as the convergence of multiple independent estimates provides meaningful evidence.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 2,
+            "estimate": 2880.0,
+            "confidence": 7,
+            "rationale": "My private signal of 2955.64 km is notably higher than the cluster of estimates (2850-2875 km) from agents 1-5 and 7, suggesting I may have overestimated; I'm adjusting toward the consensus while maintaining some weight on my original signal, and Agent 6's outlier estimate of 1900 km appears unreliable.",
+            "raw_text": "```json\n{\n  \"estimate\": 2,880.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 2,955.64 km is notably higher than the cluster of estimates (2,850-2,875 km) from agents 1-5 and 7, suggesting I may have overestimated; I'm adjusting toward the consensus while maintaining some weight on my original signal, and Agent 6's outlier estimate of 1,900 km appears unreliable.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 2,
+            "estimate": 2860.0,
+            "confidence": 7,
+            "rationale": "My private signal of 1900 km appears to be a significant outlier compared to six other agents clustering around 2850-2875 km; while I maintain some skepticism about fully abandoning my signal, the strong consensus and my moderate confidence suggest the true value likely lies near the group estimate of approximately 2860 km.",
+            "raw_text": "```json\n{\n  \"estimate\": 2,860.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 1,900 km appears to be a significant outlier compared to six other agents clustering around 2,850-2,875 km; while I maintain some skepticism about fully abandoning my signal, the strong consensus and my moderate confidence suggest the true value likely lies near the group estimate of approximately 2,860 km.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 2,
+            "estimate": 2900.0,
+            "confidence": 6,
+            "rationale": "My private signal of 3337.49 km is notably higher than the consensus cluster around 2850-2875 km from agents 1-5 and 7, but I'm moderating my estimate downward toward the group while maintaining some weight on my original signal, as the consensus appears more reliable than my outlier value.",
+            "raw_text": "```json\n{\n  \"estimate\": 2,900.00,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 3,337.49 km is notably higher than the consensus cluster around 2,850-2,875 km from agents 1-5 and 7, but I'm moderating my estimate downward toward the group while maintaining some weight on my original signal, as the consensus appears more reliable than my outlier value.\"\n}\n```"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3091.76 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, and after observing consistent convergence across rounds, I'm adjusting toward the consensus while acknowledging that the tight agreement among multiple independent estimates provides meaningful evidence that outweighs my individual signal.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3091.76 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, and after observing consistent convergence across rounds, I'm adjusting toward the consensus while acknowledging that the tight agreement among multiple independent estimates provides meaningful evidence that outweighs my individual signal.\"\n}\n```"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3441.02 km is a clear outlier compared to the strong consensus cluster of 2850-2880 km from six agents, suggesting measurement error in my signal; I'm adjusting toward the consensus while maintaining moderate confidence given the consistent agreement across independent estimates.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3441.02 km is a clear outlier compared to the strong consensus cluster of 2850-2880 km from six agents, suggesting measurement error in my signal; I'm adjusting toward the consensus while maintaining moderate confidence given the consistent agreement across independent estimates.\"\n}\n```"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "estimate": 2880.0,
+            "confidence": 7,
+            "rationale": "My private signal of 2991.87 km remains moderately above the tight consensus cluster of 2850-2875 km from most agents, but the strong convergence of six independent estimates and the pattern of other agents with higher signals adjusting downward suggests the consensus reflects reliable information; I'm maintaining my previous estimate of 2880 as a balanced position that preserves some weight on my original signal while acknowledging the meaningful evidence from peer convergence.",
+            "raw_text": "```json\n{\n  \"estimate\": 2880.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 2991.87 km remains moderately above the tight consensus cluster of 2850-2875 km from most agents, but the strong convergence of six independent estimates and the pattern of other agents with higher signals adjusting downward suggests the consensus reflects reliable information; I'm maintaining my previous estimate of 2880 as a balanced position that preserves some weight on my original signal while acknowledging the meaningful evidence from peer convergence.\"\n}\n```"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 3075.02 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, suggesting either measurement error in my signal or that the consensus reflects more reliable aggregate information; I'm adjusting toward the consensus while maintaining moderate confidence given the clear convergence of independent estimates.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 3075.02 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, suggesting either measurement error in my signal or that the consensus reflects more reliable aggregate information; I'm adjusting toward the consensus while maintaining moderate confidence given the clear convergence of independent estimates.\"\n}\n```"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 3,
+            "estimate": 2875.0,
+            "confidence": 7,
+            "rationale": "My private signal of 2955.64 km is moderately above the strong consensus cluster of 2850-2875 km from six agents; the tight convergence of independent estimates around this range provides compelling evidence that I should adjust toward the consensus while acknowledging my signal contains some useful information above the mean.",
+            "raw_text": "```json\n{\n  \"estimate\": 2875.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 2955.64 km is moderately above the strong consensus cluster of 2850-2875 km from six agents; the tight convergence of independent estimates around this range provides compelling evidence that I should adjust toward the consensus while acknowledging my signal contains some useful information above the mean.\"\n}\n```"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 3,
+            "estimate": 2850.0,
+            "confidence": 7,
+            "rationale": "My private signal of 1900.34 km is a clear outlier compared to six agents clustering tightly around 2850-2875 km, suggesting my signal contains measurement error; I'm adjusting substantially toward the strong consensus while acknowledging the possibility of systematic bias in my original information.",
+            "raw_text": "```json\n{\n  \"estimate\": 2850.00,\n  \"confidence\": 7,\n  \"rationale\": \"My private signal of 1900.34 km is a clear outlier compared to six agents clustering tightly around 2850-2875 km, suggesting my signal contains measurement error; I'm adjusting substantially toward the strong consensus while acknowledging the possibility of systematic bias in my original information.\"\n}\n```"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 3,
+            "estimate": 2900.0,
+            "confidence": 6,
+            "rationale": "My private signal of 3337.49 km remains notably higher than the strong consensus cluster around 2850-2875 km from six agents, but the tight convergence of independent estimates and the pattern of other high-signal agents moderating downward suggests the consensus reflects a more reliable aggregate; I'm maintaining my current estimate while preserving some weight on my original signal given the uncertainty.",
+            "raw_text": "```json\n{\n  \"estimate\": 2900.00,\n  \"confidence\": 6,\n  \"rationale\": \"My private signal of 3,337.49 km remains notably higher than the strong consensus cluster around 2,850-2,875 km from six agents, but the tight convergence of independent estimates and the pattern of other high-signal agents moderating downward suggests the consensus reflects a more reliable aggregate; I'm maintaining my current estimate while preserving some weight on my original signal given the uncertainty.\"\n}\n```"
+          }
+        ]
+      },
+      "boards": {
+        "round1": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=2,875.00, confidence=7\nAgent 2: estimate=2,857.00, confidence=7\nAgent 3: estimate=2,850.00, confidence=7\nAgent 4: estimate=2,875.00, confidence=7\nAgent 5: estimate=2,856.00, confidence=7\nAgent 6: estimate=1,900.00, confidence=7\nAgent 7: estimate=2,850.00, confidence=7",
+        "round2": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=2,875.00, confidence=7, rationale=My private signal of 3091.76 km is notably higher than the consensus cluster around 2850-2875 km from six agents, suggesting either my signal contains measurement error or the consensus reflects a more reliable aggregate; I'm adjusting toward the strong consensus while maintaining some confidence in my original information.\nAgent 2: estimate=2,875.00, confidence=7, rationale=My private signal of 3441 km appears to be an outlier compared to the strong consensus around 2850-2875 km from six other agents, suggesting I may have misinterpreted my signal or it contains an error; I'm moving toward the consensus while maintaining moderate confidence given the clear agreement among peers.\nAgent 3: estimate=2,880.00, confidence=7, rationale=My private signal of 2991.87 is notably higher than the cluster of estimates (2850-2875), suggesting either my signal contains useful information or I should moderate toward the consensus; I'm adjusting downward from my signal while maintaining some independence, as the tight clustering of six agents around 2850-2875 provides meaningful evidence.\nAgent 4: estimate=2,875.00, confidence=7, rationale=My private signal of 3075.02 km is notably higher than the consensus cluster (2850-2875 km from six agents), suggesting possible overestimation on my part; I'm adjusting toward the strong consensus while maintaining some weight on my original signal, as the convergence of multiple independent estimates provides meaningful evidence.\nAgent 5: estimate=2,880.00, confidence=7, rationale=My private signal of 2955.64 km is notably higher than the cluster of estimates (2850-2875 km) from agents 1-5 and 7, suggesting I may have overestimated; I'm adjusting toward the consensus while maintaining some weight on my original signal, and Agent 6's outlier estimate of 1900 km appears unreliable.\nAgent 6: estimate=2,860.00, confidence=7, rationale=My private signal of 1900 km appears to be a significant outlier compared to six other agents clustering around 2850-2875 km; while I maintain some skepticism about fully abandoning my signal, the strong consensus and my moderate confidence suggest the true value likely lies near the group estimate of approximately 2860 km.\nAgent 7: estimate=2,900.00, confidence=6, rationale=My private signal of 3337.49 km is notably higher than the consensus cluster around 2850-2875 km from agents 1-5 and 7, but I'm moderating my estimate downward toward the group while maintaining some weight on my original signal, as the consensus appears more reliable than my outlier value.",
+        "round3": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=2,875.00, confidence=7, rationale=My private signal of 3091.76 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, and after observing consistent convergence across rounds, I'm adjusting toward the consensus while acknowledging that the tight agreement among multiple independent estimates provides meaningful evidence that outweighs my individual signal.\nAgent 2: estimate=2,875.00, confidence=7, rationale=My private signal of 3441.02 km is a clear outlier compared to the strong consensus cluster of 2850-2880 km from six agents, suggesting measurement error in my signal; I'm adjusting toward the consensus while maintaining moderate confidence given the consistent agreement across independent estimates.\nAgent 3: estimate=2,880.00, confidence=7, rationale=My private signal of 2991.87 km remains moderately above the tight consensus cluster of 2850-2875 km from most agents, but the strong convergence of six independent estimates and the pattern of other agents with higher signals adjusting downward suggests the consensus reflects reliable information; I'm maintaining my previous estimate of 2880 as a balanced position that preserves some weight on my original signal while acknowledging the meaningful evidence from peer convergence.\nAgent 4: estimate=2,875.00, confidence=7, rationale=My private signal of 3075.02 km is notably higher than the strong consensus cluster around 2850-2875 km from six agents, suggesting either measurement error in my signal or that the consensus reflects more reliable aggregate information; I'm adjusting toward the consensus while maintaining moderate confidence given the clear convergence of independent estimates.\nAgent 5: estimate=2,875.00, confidence=7, rationale=My private signal of 2955.64 km is moderately above the strong consensus cluster of 2850-2875 km from six agents; the tight convergence of independent estimates around this range provides compelling evidence that I should adjust toward the consensus while acknowledging my signal contains some useful information above the mean.\nAgent 6: estimate=2,850.00, confidence=7, rationale=My private signal of 1900.34 km is a clear outlier compared to six agents clustering tightly around 2850-2875 km, suggesting my signal contains measurement error; I'm adjusting substantially toward the strong consensus while acknowledging the possibility of systematic bias in my original information.\nAgent 7: estimate=2,900.00, confidence=6, rationale=My private signal of 3337.49 km remains notably higher than the strong consensus cluster around 2850-2875 km from six agents, but the tight convergence of independent estimates and the pattern of other high-signal agents moderating downward suggests the consensus reflects a more reliable aggregate; I'm maintaining my current estimate while preserving some weight on my original signal given the uncertainty."
+      },
+      "metrics": {
+        "round1_simple_avg": 2723.285714285714,
+        "round1_weighted_avg": 2723.285714285714,
+        "round2_weighted_avg": 2877.3958333333335,
+        "round3_weighted_avg": 2875.2083333333335,
+        "mae_round1_simple_avg": 126.71428571428578,
+        "mae_round1_weighted_avg": 126.71428571428578,
+        "mae_round2_weighted_avg": 27.395833333333485,
+        "mae_round3_weighted_avg": 25.208333333333485,
+        "mae_best_agent_hindsight": 0.0,
+        "variance_round1": 113062.77551020408,
+        "variance_round3": 181.6326530612245,
+        "variance_drop_ratio": 0.9983935238433552,
+        "herd_event": true,
+        "regret_against_oracle": 25.208333333333485
+      }
+    }
+  ]
+}

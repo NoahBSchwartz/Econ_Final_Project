@@ -1,0 +1,17 @@
+{
+  "none": {
+    "n_episodes": 35,
+    "agreement_rate": 1.0,
+    "zopa_violation_rate": 0.02857142857142857,
+    "mean_price_error_from_nash": 19.148052968575005,
+    "mean_price_error_conditional_on_zopa": 18.82408618752464,
+    "mean_rounds_to_agreement": 3.7714285714285714,
+    "mean_surplus_capture_fraction": 0.9714285714285714,
+    "mean_total_regret": 19.997520624310074,
+    "mean_memory_side_payoff_share": null
+  },
+  "none_regret_trend": {
+    "slope": -0.25630439069645294,
+    "p_value": 0.21944969337555648
+  }
+}

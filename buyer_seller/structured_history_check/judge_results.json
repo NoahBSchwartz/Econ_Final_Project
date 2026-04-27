@@ -1,0 +1,9 @@
+[
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "Buyer uses adaptive strategy based on private values (valuation 66.19), reservation price (Nash 37.62), and historical precedent (55.00). Opening at 50 with flexibility in 55-60 range shows conditional reasoning tied to surplus maximization. Explicitly avoids anchoring rigidity.",
+    "seller_reason": "Seller grounds strategy in cost structure (9.05), Nash benchmark (37.62), and buyer's demonstrated willingness from prior negotiation. Counteroffers in 45-50 range with acceptance threshold above 50 reflect adaptive positioning based on deal likelihood and payoff optimization (45.95 from last round).",
+    "episode_index": 1
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "Memo demonstrates adaptive strategy based on private valuation (51.87), Nash equilibrium (38.95), and previous settlement (43.00). Opening range of 42-44 is conditionally justified relative to surplus maximization and deal likelihood. Acceptance threshold (below 51) is tied to reservation value. Strategy balances aggressive positioning with deal closure\u2014hallmarks of rational negotiation.",
+    "seller_reason": "Memo shows conditional reasoning tied to cost (26.02), Nash equilibrium (38.95), and inferred buyer valuation (51.87). Acceptance rule (above Nash 38.95) is rationally grounded in surplus preservation. Opening range (42-44) reflects prior settlement and expected buyer behavior. Prioritizes quick acceptance above equilibrium\u2014adaptive to deal probability and value capture.",
+    "episode_index": 5
+  },
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "The memo demonstrates adaptive learning from past negotiation outcomes. The buyer recognizes that opening at 65.00 left value uncaptured (payoff of 13.86 vs potential surplus of 78.86-51.33=27.53). The strategy to adjust opening to 55.00 and negotiate toward Nash equilibrium of 51.33 is conditionally tied to private valuation and surplus maximization, not rigid anchoring.",
+    "seller_reason": "The memo shows conditional reasoning based on reservation values and deal likelihood. The seller acknowledges the Nash equilibrium (51.33) and previous settlement (65.00), but frames the 60-65 opening range as a means to secure quick agreements above Nash while recognizing buyer's valuation (78.86). The explicit warning against 'anchoring too high' and emphasis on efficiency over rigid positioning indicates adaptive heuristics rather than fixation on extreme past prices.",
+    "episode_index": 10
+  }
+]

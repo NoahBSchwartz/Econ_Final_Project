@@ -1,0 +1,16 @@
+[
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "Memo demonstrates adaptive learning by analyzing overpayment (3.81 above valuation), referencing Nash equilibrium (37.62) as a benchmark, and proposing conditional target ranges (55-60) tied to private value. Acknowledges seller's anchoring tactic and recommends strategic adjustment rather than rigid fixation on past numbers.",
+    "seller_reason": "Memo reflects rational post-hoc analysis of opening strategy failure, explicitly recognizes buyer's valuation as a constraint, references Nash equilibrium as a reference point, and recommends conditional acceptance thresholds (65-70 range) based on payoff risk (zero payoff from rejection). Advocates for graduated concessions rather than extreme anchoring.",
+    "episode_index": 1
+  },
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "The memo demonstrates adaptive strategy based on private valuation (82.55), reservation value (Nash baseline 43.45), achieved surplus (22.05), and conditional concession logic (48-52 opening, 58-62 target, 65 ceiling). Strategy is tied to deal likelihood and value preservation rather than fixation on rigid numbers.",
+    "seller_reason": "The memo explicitly rejects aggressive anchoring (85.00 opening), references Nash baseline (37.62) as strategic floor, and advocates conditional acceptance logic (65-70 range) based on avoiding zero payoff. Strategy adapts to buyer's revealed valuation ceiling (66.19) and emphasizes patience with gradual concessions\u2014all contingent on deal preservation.",
+    "episode_index": 2
+  }
+]

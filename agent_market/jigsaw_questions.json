@@ -1,0 +1,170 @@
+[
+  {
+    "id": "q1",
+    "country": "China",
+    "year": 2010,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in China in 2010?",
+    "unit": "million tonnes CO2",
+    "answer": 8489.97,
+    "sectors": {
+      "coal": 6569.15,
+      "oil": 1092.57,
+      "gas": 199.59,
+      "cement": 628.66
+    }
+  },
+  {
+    "id": "q2",
+    "country": "United States",
+    "year": 2005,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in United States in 2005?",
+    "unit": "million tonnes CO2",
+    "answer": 5930.93,
+    "sectors": {
+      "coal": 2139.95,
+      "oil": 2584.13,
+      "gas": 1160.66,
+      "cement": 46.19
+    }
+  },
+  {
+    "id": "q3",
+    "country": "India",
+    "year": 2015,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in India in 2015?",
+    "unit": "million tonnes CO2",
+    "answer": 2227.68,
+    "sectors": {
+      "coal": 1449.59,
+      "oil": 557.52,
+      "gas": 103.06,
+      "cement": 117.51
+    }
+  },
+  {
+    "id": "q4",
+    "country": "Russia",
+    "year": 2000,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Russia in 2000?",
+    "unit": "million tonnes CO2",
+    "answer": 1441.16,
+    "sectors": {
+      "coal": 425.71,
+      "oil": 318.26,
+      "gas": 682.08,
+      "cement": 15.11
+    }
+  },
+  {
+    "id": "q5",
+    "country": "Germany",
+    "year": 2010,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Germany in 2010?",
+    "unit": "million tonnes CO2",
+    "answer": 815.77,
+    "sectors": {
+      "coal": 341.31,
+      "oil": 277.15,
+      "gas": 184.88,
+      "cement": 12.43
+    }
+  },
+  {
+    "id": "q6",
+    "country": "Japan",
+    "year": 2005,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Japan in 2005?",
+    "unit": "million tonnes CO2",
+    "answer": 1269.92,
+    "sectors": {
+      "coal": 424.19,
+      "oil": 637.8,
+      "gas": 175.65,
+      "cement": 32.28
+    }
+  },
+  {
+    "id": "q7",
+    "country": "South Korea",
+    "year": 2015,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in South Korea in 2015?",
+    "unit": "million tonnes CO2",
+    "answer": 624.37,
+    "sectors": {
+      "coal": 335.41,
+      "oil": 170.59,
+      "gas": 92.59,
+      "cement": 25.78
+    }
+  },
+  {
+    "id": "q8",
+    "country": "South Africa",
+    "year": 2010,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in South Africa in 2010?",
+    "unit": "million tonnes CO2",
+    "answer": 467.15,
+    "sectors": {
+      "coal": 406.92,
+      "oil": 46.32,
+      "gas": 8.87,
+      "cement": 5.04
+    }
+  },
+  {
+    "id": "q9",
+    "country": "Brazil",
+    "year": 2010,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Brazil in 2010?",
+    "unit": "million tonnes CO2",
+    "answer": 419.11,
+    "sectors": {
+      "coal": 56.69,
+      "oil": 286.08,
+      "gas": 55.05,
+      "cement": 21.29
+    }
+  },
+  {
+    "id": "q10",
+    "country": "Iran",
+    "year": 2005,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Iran in 2005?",
+    "unit": "million tonnes CO2",
+    "answer": 444.87,
+    "sectors": {
+      "coal": 6.09,
+      "oil": 222.5,
+      "gas": 200.16,
+      "cement": 16.12
+    }
+  },
+  {
+    "id": "q11",
+    "country": "Poland",
+    "year": 2000,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Poland in 2000?",
+    "unit": "million tonnes CO2",
+    "answer": 309.2,
+    "sectors": {
+      "coal": 228.83,
+      "oil": 52.42,
+      "gas": 21.84,
+      "cement": 6.11
+    }
+  },
+  {
+    "id": "q12",
+    "country": "Turkey",
+    "year": 2015,
+    "question": "What were the total CO2 emissions from coal, oil, natural gas, and cement production in Turkey in 2015?",
+    "unit": "million tonnes CO2",
+    "answer": 381.68,
+    "sectors": {
+      "coal": 139.51,
+      "oil": 109.35,
+      "gas": 97.27,
+      "cement": 35.55
+    }
+  }
+]

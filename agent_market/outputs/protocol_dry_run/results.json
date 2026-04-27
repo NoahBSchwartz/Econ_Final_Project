@@ -1,0 +1,2149 @@
+{
+  "summary": {
+    "num_questions": 3,
+    "silent_norm_mae": 0.07495427466651101,
+    "estimate_first_norm_mae": 0.06082201148239156,
+    "reason_first_norm_mae": 0.05684099492542061,
+    "silent_ci_calibration": 0.39999999999999997,
+    "estimate_first_ci_calibration": 0.6666666666666666,
+    "reason_first_ci_calibration": 1.0,
+    "estimate_first_beats_silent": "1/3",
+    "reason_first_beats_silent": "1/3",
+    "reason_first_beats_estimate_first": "2/3"
+  },
+  "results": [
+    {
+      "question_id": "PE_NY.GDP.P_1980",
+      "country": "Peru",
+      "year": 1980,
+      "indicator": "GDP per capita (constant 2015 USD)",
+      "question": "What was the GDP per capita in Peru in 1980, in constant 2015 US dollars?",
+      "unit": "constant 2015 USD",
+      "truth": 3797.436216,
+      "signals": [
+        3633.2840652256195,
+        3600.4590978672895,
+        3670.621750760315,
+        4597.157742219903,
+        3652.083705127674
+      ],
+      "haiku_estimate": 6847.0,
+      "haiku_norm_error": 0.8031,
+      "conditions": {
+        "silent": {
+          "norm_mae_private": 0.0029639145879052997,
+          "norm_mae_final": 0.0029639145879052997,
+          "ci_calibration_private": 0.6,
+          "ci_calibration_final": 0.6,
+          "avg_ci_width_private": 0.103332874518517,
+          "avg_ci_width_final": 0.103332874518517,
+          "norm_mae_by_round": [
+            0.0029639145879052997
+          ],
+          "ci_calibration_by_round": [
+            0.6
+          ]
+        },
+        "estimate_first": {
+          "norm_mae_private": 0.0029639145879052997,
+          "norm_mae_final": 0.029275595926928008,
+          "ci_calibration_private": 0.6,
+          "ci_calibration_final": 1.0,
+          "avg_ci_width_private": 0.103332874518517,
+          "avg_ci_width_final": 0.10691423816136059,
+          "norm_mae_by_round": [
+            0.0029639145879052997,
+            0.030323979171670585,
+            0.03534732500400988,
+            0.03501313475678124,
+            0.029275595926928008
+          ],
+          "ci_calibration_by_round": [
+            0.6,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "reason_first": {
+          "norm_mae_private": 0.0029493052352617156,
+          "norm_mae_final": 0.035901636638226375,
+          "ci_calibration_private": 0.6,
+          "ci_calibration_final": 1.0,
+          "avg_ci_width_private": 0.10338554163091176,
+          "avg_ci_width_final": 0.16326804842375264,
+          "norm_mae_by_round": [
+            0.0029493052352617156,
+            0.008169850074247195,
+            0.03336548453387722,
+            0.035901636638226375
+          ],
+          "ci_calibration_by_round": [
+            0.6,
+            0.8,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "raw": {
+        "silent": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3633.2840652256195,
+              "estimate": 3633.28,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3633.28,\n  \"ci_lower\": 3450,\n  \"ci_upper\": 3820\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 3600.4590978672895,
+              "estimate": 3600.46,
+              "ci_lower": 3420.0,
+              "ci_upper": 3780.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3600.46,\n  \"ci_lower\": 3420,\n  \"ci_upper\": 3780\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3670.621750760315,
+              "estimate": 3670.62,
+              "ci_lower": 3470.0,
+              "ci_upper": 3870.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3670.62,\n  \"ci_lower\": 3470,\n  \"ci_upper\": 3870\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 4597.157742219903,
+              "estimate": 4597.16,
+              "ci_lower": 4350.0,
+              "ci_upper": 4850.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4597.16,\n  \"ci_lower\": 4350,\n  \"ci_upper\": 4850\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 3652.083705127674,
+              "estimate": 3652.08,
+              "ci_lower": 3486.0,
+              "ci_upper": 3818.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3652.08,\n  \"ci_lower\": 3486,\n  \"ci_upper\": 3818\n}\n```"
+            }
+          ]
+        ],
+        "estimate_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3633.2840652256195,
+              "estimate": 3633.28,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3633.28,\n  \"ci_lower\": 3450,\n  \"ci_upper\": 3820\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 3600.4590978672895,
+              "estimate": 3600.46,
+              "ci_lower": 3420.0,
+              "ci_upper": 3780.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3600.46,\n  \"ci_lower\": 3420,\n  \"ci_upper\": 3780\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3670.621750760315,
+              "estimate": 3670.62,
+              "ci_lower": 3470.0,
+              "ci_upper": 3870.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3670.62,\n  \"ci_lower\": 3470,\n  \"ci_upper\": 3870\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 4597.157742219903,
+              "estimate": 4597.16,
+              "ci_lower": 4350.0,
+              "ci_upper": 4850.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4597.16,\n  \"ci_lower\": 4350,\n  \"ci_upper\": 4850\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 3652.083705127674,
+              "estimate": 3652.08,
+              "ci_lower": 3486.0,
+              "ci_upper": 3818.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3652.08,\n  \"ci_lower\": 3486,\n  \"ci_upper\": 3818\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 3633.2840652256195,
+              "estimate": 3651.92,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3633.28 aligns closely with the consensus of agents 1-3 and 5 (range 3600-3671), while agent 4's estimate of 4597 appears to be an outlier; I'm updating slightly upward to 3651.92 based on the mean of the four consistent estimates, maintaining my original confidence interval which encompasses the tight clustering of reliable estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.92,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3,633.28 aligns closely with the consensus of agents 1-3 and 5 (range 3,600-3,671), while agent 4's estimate of 4,597 appears to be an outlier; I'm updating slightly upward to 3,651.92 based on the mean of the four consistent estimates, maintaining my original confidence interval which encompasses the tight clustering of reliable estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 3600.4590978672895,
+              "estimate": 3640.92,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3600.46 aligns closely with the cluster of estimates from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's estimate of 4597 appears to be an outlier; I updated slightly upward to 3640.92 as a weighted average of the reliable estimates, maintaining a conservative confidence interval that encompasses the consensus range.",
+              "raw_text": "```json\n{\n  \"estimate\": 3640.92,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3,600.46 aligns closely with the cluster of estimates from agents 1, 2, 3, and 5 (range 3,600-3,671), while agent 4's estimate of 4,597 appears to be an outlier; I updated slightly upward to 3,640.92 as a weighted average of the reliable estimates, maintaining a conservative confidence interval that encompasses the consensus range.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 3670.621750760315,
+              "estimate": 3650.92,
+              "ci_lower": 3470.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3670.62 aligns closely with Agents 1, 2, 3, and 5 (range 3600-3671), while Agent 4's estimate of 4597 appears to be an outlier; I'm updating slightly downward toward the consensus of the four aligned estimates while maintaining a confidence interval that reflects the tight clustering around 3650.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.92,\n  \"ci_lower\": 3470.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3,670.62 aligns closely with Agents 1, 2, 3, and 5 (range 3,600-3,671), while Agent 4's estimate of 4,597 appears to be an outlier; I'm updating slightly downward toward the consensus of the four aligned estimates while maintaining a confidence interval that reflects the tight clustering around 3,650.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 4597.157742219903,
+              "estimate": 3851.52,
+              "ci_lower": 3620.0,
+              "ci_upper": 4083.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4597.16 is notably higher than four other analysts' estimates (3600-3670 range), suggesting either my signal contains unique information or there's measurement error; I'm moderately updating toward the consensus while maintaining some weight on my private signal, resulting in a blended estimate between the two clusters.",
+              "raw_text": "```json\n{\n  \"estimate\": 3,851.52,\n  \"ci_lower\": 3,620.00,\n  \"ci_upper\": 4,083.00,\n  \"rationale\": \"My private signal of 4,597.16 is notably higher than four other analysts' estimates (3,600-3,670 range), suggesting either my signal contains unique information or there's measurement error; I'm moderately updating toward the consensus while maintaining some weight on my private signal, resulting in a blended estimate between the two clusters.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 3652.083705127674,
+              "estimate": 3651.92,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3652.08 aligns closely with Agents 1, 2, 3, and 5 (range 3600-3671), while Agent 4's estimate of 4597 appears to be an outlier; I'm updating slightly downward to the median of the consensus cluster and widening my confidence interval to reflect the broader range of credible estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.92,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3,652.08 aligns closely with Agents 1, 2, 3, and 5 (range 3,600-3,671), while Agent 4's estimate of 4,597 appears to be an outlier; I'm updating slightly downward to the median of the consensus cluster and widening my confidence interval to reflect the broader range of credible estimates.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 3633.2840652256195,
+              "estimate": 3645.64,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3633.28 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3640-3652), while agent 4's estimate of 3851.52 represents a moderate outlier; I'm updating to the mean of the five estimates (3645.64) while maintaining the conservative confidence interval that reflects the tight clustering of the reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3645.64,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3633.28 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3640-3652), while agent 4's estimate of 3851.52 represents a moderate outlier; I'm updating to the mean of the five estimates (3645.64) while maintaining the conservative confidence interval that reflects the tight clustering of the reliable consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 3600.4590978672895,
+              "estimate": 3645.84,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3600.46 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's estimate of 3851.52 appears moderately elevated; I'm updating to the mean of the five current estimates (3645.84) while maintaining a conservative confidence interval that encompasses the reliable consensus range.",
+              "raw_text": "```json\n{\n  \"estimate\": 3645.84,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3600.46 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's estimate of 3851.52 appears moderately elevated; I'm updating to the mean of the five current estimates (3645.84) while maintaining a conservative confidence interval that encompasses the reliable consensus range.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 3670.621750760315,
+              "estimate": 3651.04,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3670.62 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's estimate of 3851.52 appears moderately elevated; I'm updating slightly downward to the mean of the consensus cluster at 3651.04, maintaining the conservative confidence interval that reflects the tight clustering of reliable estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.04,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3670.62 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's estimate of 3851.52 appears moderately elevated; I'm updating slightly downward to the mean of the consensus cluster at 3651.04, maintaining the conservative confidence interval that reflects the tight clustering of reliable estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 4597.157742219903,
+              "estimate": 3750.0,
+              "ci_lower": 3550.0,
+              "ci_upper": 4100.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4597.16 is substantially higher than the consensus cluster (3600-3671), suggesting either unique information or measurement error; I'm updating toward a midpoint between my signal and the four-agent consensus while maintaining a wider confidence interval that reflects genuine uncertainty about which estimate is more reliable.",
+              "raw_text": "```json\n{\n  \"estimate\": 3750.00,\n  \"ci_lower\": 3550.00,\n  \"ci_upper\": 4100.00,\n  \"rationale\": \"My private signal of 4597.16 is substantially higher than the consensus cluster (3600-3671), suggesting either unique information or measurement error; I'm updating toward a midpoint between my signal and the four-agent consensus while maintaining a wider confidence interval that reflects genuine uncertainty about which estimate is more reliable.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 3652.083705127674,
+              "estimate": 3651.92,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3652.08 aligns closely with the strong consensus cluster from Agents 1, 2, 3, and 5 (range 3600-3671), while Agent 4's estimate of 3851.52 appears moderately elevated; I'm maintaining my signal value rounded to the consensus median of 3651.92 with a confidence interval that encompasses the reliable cluster.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.92,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3652.08 aligns closely with the strong consensus cluster from Agents 1, 2, 3, and 5 (range 3600-3671), while Agent 4's estimate of 3851.52 appears moderately elevated; I'm maintaining my signal value rounded to the consensus median of 3651.92 with a confidence interval that encompasses the reliable cluster.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 3633.2840652256195,
+              "estimate": 3648.69,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3633.28 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3645-3652), while agent 4's substantially higher estimate of 3750.00 appears to be an outlier; I'm updating to the mean of the five current estimates (3648.69) while maintaining the conservative confidence interval that reflects the tight clustering of the reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3648.69,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3633.28 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3645-3652), while agent 4's substantially higher estimate of 3750.00 appears to be an outlier; I'm updating to the mean of the five current estimates (3648.69) while maintaining the conservative confidence interval that reflects the tight clustering of the reliable consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 3600.4590978672895,
+              "estimate": 3648.95,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3600.46 aligns with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671); I'm updating to the mean of all five current estimates (3648.95) while maintaining the conservative confidence interval that reflects the tight clustering around this consensus, treating agent 4's substantially higher estimate as an outlier likely due to measurement error.",
+              "raw_text": "```json\n{\n  \"estimate\": 3648.95,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3600.46 aligns with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671); I'm updating to the mean of all five current estimates (3648.95) while maintaining the conservative confidence interval that reflects the tight clustering around this consensus, treating agent 4's substantially higher estimate as an outlier likely due to measurement error.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 3670.621750760315,
+              "estimate": 3651.04,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3670.62 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's substantially higher estimate appears to be an outlier; I'm updating to the mean of the four-agent consensus at 3651.04 with a conservative confidence interval reflecting the tight clustering of reliable estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.04,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3670.62 aligns closely with the strong consensus cluster from agents 1, 2, 3, and 5 (range 3600-3671), while agent 4's substantially higher estimate appears to be an outlier; I'm updating to the mean of the four-agent consensus at 3651.04 with a conservative confidence interval reflecting the tight clustering of reliable estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 4597.157742219903,
+              "estimate": 3750.0,
+              "ci_lower": 3550.0,
+              "ci_upper": 4100.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4597.16 is substantially higher than the four-agent consensus cluster (3600-3671), suggesting either unique information or data source differences; I'm maintaining a position between my signal and consensus at 3750 with a wider confidence interval reflecting genuine uncertainty about the true value.",
+              "raw_text": "```json\n{\n  \"estimate\": 3750.00,\n  \"ci_lower\": 3550.00,\n  \"ci_upper\": 4100.00,\n  \"rationale\": \"My private signal of 4,597.16 is substantially higher than the four-agent consensus cluster (3,600-3,671), suggesting either unique information or data source differences; I'm maintaining a position between my signal and consensus at 3,750 with a wider confidence interval reflecting genuine uncertainty about the true value.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 3652.083705127674,
+              "estimate": 3651.69,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3652.08 aligns very closely with the strong consensus cluster from agents 1-3 and 5 (range 3645-3652), while agent 4's substantially higher estimate appears to reflect an outlier signal; I'm updating to the mean of the five current estimates (3651.69) while maintaining the tight confidence interval that reflects the reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.69,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3652.08 aligns very closely with the strong consensus cluster from agents 1-3 and 5 (range 3645-3652), while agent 4's substantially higher estimate appears to reflect an outlier signal; I'm updating to the mean of the five current estimates (3651.69) while maintaining the tight confidence interval that reflects the reliable consensus.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 3633.2840652256195,
+              "estimate": 3650.27,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3633.28 aligns closely with the strong four-agent consensus cluster (agents 1, 2, 3, 5 range 3645-3652), and I'm updating to the mean of all five current estimates (3650.27) while treating agent 4's substantially higher estimate as an outlier likely reflecting data source differences, maintaining the tight confidence interval that reflects reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.27,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3633.28 aligns closely with the strong four-agent consensus cluster (agents 1, 2, 3, 5 range 3645-3652), and I'm updating to the mean of all five current estimates (3650.27) while treating agent 4's substantially higher estimate as an outlier likely reflecting data source differences, maintaining the tight confidence interval that reflects reliable consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 3600.4590978672895,
+              "estimate": 3650.27,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3600.46 aligns with the strong four-agent consensus cluster (3645-3671), and I'm updating to the mean of all five estimates (3650.27) while treating agent 4's outlier signal as measurement error and maintaining the tight confidence interval reflecting reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.27,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3600.46 aligns with the strong four-agent consensus cluster (3645-3671), and I'm updating to the mean of all five estimates (3650.27) while treating agent 4's outlier signal as measurement error and maintaining the tight confidence interval reflecting reliable consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 3670.621750760315,
+              "estimate": 3650.46,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3670.62 aligns closely with the strong four-agent consensus cluster (3645-3671), and I'm updating to the mean of all five estimates (3650.46) while treating agent 4's outlier signal as likely reflecting a data source discrepancy rather than true information.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.46,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3670.62 aligns closely with the strong four-agent consensus cluster (3645-3671), and I'm updating to the mean of all five estimates (3650.46) while treating agent 4's outlier signal as likely reflecting a data source discrepancy rather than true information.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 4597.157742219903,
+              "estimate": 3900.0,
+              "ci_lower": 3650.0,
+              "ci_upper": 4200.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4597.16 is substantially higher than the four-agent consensus cluster (3600-3671), suggesting potential data source differences or measurement methodology variations; I'm positioning my estimate between my signal and the consensus at 3900 with a wider confidence interval to reflect genuine uncertainty about whether the consensus represents measurement error or my signal reflects an outlier data source.",
+              "raw_text": "```json\n{\n  \"estimate\": 3900.00,\n  \"ci_lower\": 3650.00,\n  \"ci_upper\": 4200.00,\n  \"rationale\": \"My private signal of 4597.16 is substantially higher than the four-agent consensus cluster (3600-3671), suggesting potential data source differences or measurement methodology variations; I'm positioning my estimate between my signal and the consensus at 3900 with a wider confidence interval to reflect genuine uncertainty about whether the consensus represents measurement error or my signal reflects an outlier data source.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 3652.083705127674,
+              "estimate": 3650.27,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3652.08 aligns very closely with the strong four-agent consensus cluster (agents 1, 2, 3, 5 range 3648-3652), and I'm updating to the mean of all five estimates (3650.27) while treating agent 4's substantially higher estimate as an outlier likely due to data source differences, maintaining the tight confidence interval reflecting reliable consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.27,\n  \"ci_lower\": 3450.00,\n  \"ci_upper\": 3820.00,\n  \"rationale\": \"My private signal of 3652.08 aligns very closely with the strong four-agent consensus cluster (agents 1, 2, 3, 5 range 3648-3652), and I'm updating to the mean of all five estimates (3650.27) while treating agent 4's substantially higher estimate as an outlier likely due to data source differences, maintaining the tight confidence interval reflecting reliable consensus.\"\n}\n```"
+            }
+          ]
+        ],
+        "reason_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3633.2840652256195,
+              "estimate": 3633.28,
+              "ci_lower": 3450.0,
+              "ci_upper": 3820.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3633.28,\n  \"ci_lower\": 3450,\n  \"ci_upper\": 3820\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 3600.4590978672895,
+              "estimate": 3600.46,
+              "ci_lower": 3420.0,
+              "ci_upper": 3780.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3600.46,\n  \"ci_lower\": 3420,\n  \"ci_upper\": 3780\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3670.621750760315,
+              "estimate": 3670.62,
+              "ci_lower": 3470.0,
+              "ci_upper": 3871.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3670.62,\n  \"ci_lower\": 3470,\n  \"ci_upper\": 3871\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 4597.157742219903,
+              "estimate": 4597.16,
+              "ci_lower": 4350.0,
+              "ci_upper": 4850.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4597.16,\n  \"ci_lower\": 4350,\n  \"ci_upper\": 4850\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 3652.083705127674,
+              "estimate": 3652.08,
+              "ci_lower": 3486.0,
+              "ci_upper": 3818.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3652.08,\n  \"ci_lower\": 3486,\n  \"ci_upper\": 3818\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 3633.2840652256195,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1980 was in a period of economic transition. The country had experienced growth in the 1970s driven by commodity exports and external borrowing, but was entering a more challenging period. By 1980, Peru was dealing with inflation pressures and the beginning of fiscal imbalances that would characterize the 1980s debt crisis across Latin America. The country's development level in 1980 would place it in the lower-middle income category. Regional context: Latin American countries in 1980 had GDP per capita ranging from roughly $2000-$5000 in constant dollars, with variation based on resource wealth and development stage. Peru, while having some mineral wealth, was less developed than Southern Cone countries like Chile or Argentina, but comparable to other Andean nations. The figure provided (approximately $3633) falls within a plausible range for Peru at this time - it's consistent with a lower-middle income country in the region during this period. The 2015 constant dollar adjustment is appropriate for historical comparison. This signal appears reasonably reliable as it aligns with known regional economic patterns and Peru's development trajectory during this era.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1980 was in a period of economic transition. The country had experienced growth in the 1970s driven by commodity exports and external borrowing, but was entering a more challenging period. By 1980, Peru was dealing with inflation pressures and the beginning of fiscal imbalances that would characterize the 1980s debt crisis across Latin America. The country's development level in 1980 would place it in the lower-middle income category. Regional context: Latin American countries in 1980 had GDP per capita ranging from roughly $2,000-$5,000 in constant dollars, with variation based on resource wealth and development stage. Peru, while having some mineral wealth, was less developed than Southern Cone countries like Chile or Argentina, but comparable to other Andean nations. The figure provided (approximately $3,633) falls within a plausible range for Peru at this time - it's consistent with a lower-middle income country in the region during this period. The 2015 constant dollar adjustment is appropriate for historical comparison. This signal appears reasonably reliable as it aligns with known regional economic patterns and Peru's development trajectory during this era.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 3600.4590978672895,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1980 was in a challenging economic period. The country was experiencing political instability with the transition from military rule (Fujimori's predecessor) and faced significant macroeconomic headwinds. The late 1970s and early 1980s saw Peru grappling with inflation, external debt issues, and economic stagnation that would characterize much of the 1980s 'lost decade' in Latin America. Regionally, Latin American economies were entering a period of crisis following the second oil shock and rising interest rates. Peru's development trajectory shows it was a lower-middle income country at this time, with GDP per capita well below developed nations but above the poorest countries. The signal provided (3600.46 constant 2015 USD) seems plausible for a lower-middle income Latin American country in 1980 - it's in a reasonable range that reflects Peru's development level relative to both more developed and less developed nations of that era. This figure aligns with Peru being more developed than many African and Asian countries but less developed than Chile or Argentina. The specificity of the figure and the fact that it comes from what appears to be a structured data source suggests reasonable reliability, though historical GDP estimates for developing countries in this period can have measurement uncertainty.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1980 was in a challenging economic period. The country was experiencing political instability with the transition from military rule (Fujimori's predecessor) and faced significant macroeconomic headwinds. The late 1970s and early 1980s saw Peru grappling with inflation, external debt issues, and economic stagnation that would characterize much of the 1980s 'lost decade' in Latin America. Regionally, Latin American economies were entering a period of crisis following the second oil shock and rising interest rates. Peru's development trajectory shows it was a lower-middle income country at this time, with GDP per capita well below developed nations but above the poorest countries. The signal provided (3,600.46 constant 2015 USD) seems plausible for a lower-middle income Latin American country in 1980 - it's in a reasonable range that reflects Peru's development level relative to both more developed and less developed nations of that era. This figure aligns with Peru being more developed than many African and Asian countries but less developed than Chile or Argentina. The specificity of the figure and the fact that it comes from what appears to be a structured data source suggests reasonable reliability, though historical GDP estimates for developing countries in this period can have measurement uncertainty.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 3670.621750760315,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1980 was in a period of economic transition. The country had experienced growth in the 1970s driven by commodity exports (particularly copper and fish meal) and external borrowing, but was entering a more challenging period. By 1980, Peru was beginning to face macroeconomic pressures that would intensify in the early 1980s, including inflation, external debt concerns, and political instability. The country was middle-income by regional standards but faced structural economic challenges. In terms of regional context, Peru's GDP per capita would have been lower than Chile or Argentina, but comparable to or slightly higher than some other Andean nations. The 1980-1990 period is often characterized as a 'lost decade' for Latin America due to debt crises, so 1980 represents a point just before significant economic deterioration. A GDP per capita in the range of $3500-$4000 constant 2015 USD seems plausible for a middle-income country in this period, though this requires careful consideration of Peru's specific development trajectory and the reliability of historical national accounts data from this era, which can be subject to revisions and methodological questions.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1980 was in a period of economic transition. The country had experienced growth in the 1970s driven by commodity exports (particularly copper and fish meal) and external borrowing, but was entering a more challenging period. By 1980, Peru was beginning to face macroeconomic pressures that would intensify in the early 1980s, including inflation, external debt concerns, and political instability. The country was middle-income by regional standards but faced structural economic challenges. In terms of regional context, Peru's GDP per capita would have been lower than Chile or Argentina, but comparable to or slightly higher than some other Andean nations. The 1980-1990 period is often characterized as a 'lost decade' for Latin America due to debt crises, so 1980 represents a point just before significant economic deterioration. A GDP per capita in the range of $3,500-$4,000 constant 2015 USD seems plausible for a middle-income country in this period, though this requires careful consideration of Peru's specific development trajectory and the reliability of historical national accounts data from this era, which can be subject to revisions and methodological questions.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 4597.157742219903,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1980 was in a middle-income country category for Latin America, but faced significant economic challenges. The late 1970s and early 1980s were marked by global economic headwinds including the second oil crisis, rising interest rates, and debt accumulation across Latin America. Peru specifically experienced political instability and economic mismanagement during this period. The country was transitioning from military to civilian rule (1980 was the year of democratic elections). Regional context: Latin American GDP per capita in this era ranged from roughly $3000-$6000 in constant 2015 dollars for middle-income countries, with variation based on resource wealth and policy. Peru, with its mineral resources but also structural economic challenges, would likely fall in the lower-to-middle range of this spectrum. The signal provided (~$4597) places Peru in a reasonable position relative to regional peers and reflects a developing economy with moderate income levels. This figure seems plausible given Peru's economic status at the time - not as wealthy as Argentina or Chile, but ahead of the poorest regional economies. The reliability of this estimate depends on data source quality, but the magnitude appears consistent with Peru's known development trajectory and regional positioning in 1980.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1980 was in a middle-income country category for Latin America, but faced significant economic challenges. The late 1970s and early 1980s were marked by global economic headwinds including the second oil crisis, rising interest rates, and debt accumulation across Latin America. Peru specifically experienced political instability and economic mismanagement during this period. The country was transitioning from military to civilian rule (1980 was the year of democratic elections). Regional context: Latin American GDP per capita in this era ranged from roughly $3,000-$6,000 in constant 2015 dollars for middle-income countries, with variation based on resource wealth and policy. Peru, with its mineral resources but also structural economic challenges, would likely fall in the lower-to-middle range of this spectrum. The signal provided (~$4,597) places Peru in a reasonable position relative to regional peers and reflects a developing economy with moderate income levels. This figure seems plausible given Peru's economic status at the time - not as wealthy as Argentina or Chile, but ahead of the poorest regional economies. The reliability of this estimate depends on data source quality, but the magnitude appears consistent with Peru's known development trajectory and regional positioning in 1980.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 3652.083705127674,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1980 was in a challenging economic period. The country was experiencing political instability with the transition from military rule (Fujimori's predecessor) and faced significant macroeconomic headwinds including inflation and external debt pressures that would intensify throughout the 1980s (the 'Lost Decade' for Latin America). Peru's economy was heavily dependent on primary exports (minerals, fish) and vulnerable to commodity price fluctuations. In 1980, Peru was classified as a lower-middle-income country with a per capita income well below developed nations but not among the poorest. The regional context shows Latin American GDP per capita in this period ranged from roughly $2000-$5000 in constant dollars for middle-income countries, with Peru typically positioned in the lower-middle range. The 1980s would see Peru's real per capita income decline significantly due to the debt crisis and economic mismanagement. A figure in the $3500-$3700 range for 1980 seems plausible as a baseline before the deterioration of the decade, positioning Peru appropriately relative to regional peers and its development status. The signal appears moderately reliable given it aligns with known regional patterns and Peru's economic trajectory, though historical GDP data from this era can have measurement uncertainty.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1980 was in a challenging economic period. The country was experiencing political instability with the transition from military rule (Fujimori's predecessor) and faced significant macroeconomic headwinds including inflation and external debt pressures that would intensify throughout the 1980s (the 'Lost Decade' for Latin America). Peru's economy was heavily dependent on primary exports (minerals, fish) and vulnerable to commodity price fluctuations. In 1980, Peru was classified as a lower-middle-income country with a per capita income well below developed nations but not among the poorest. The regional context shows Latin American GDP per capita in this period ranged from roughly $2,000-$5,000 in constant dollars for middle-income countries, with Peru typically positioned in the lower-middle range. The 1980s would see Peru's real per capita income decline significantly due to the debt crisis and economic mismanagement. A figure in the $3,500-$3,700 range for 1980 seems plausible as a baseline before the deterioration of the decade, positioning Peru appropriately relative to regional peers and its development status. The signal appears moderately reliable given it aligns with known regional patterns and Peru's economic trajectory, though historical GDP data from this era can have measurement uncertainty.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 3633.2840652256195,
+              "estimate": 3633.0,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3633.28 aligns well with the consensus reasoning from all agents that Peru's 1980 GDP per capita fell in the $3500-$4000 range for a lower-middle-income Latin American country entering economic crisis, with confidence interval reflecting measurement uncertainty in historical developing-country data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3633,\n  \"ci_lower\": 3400,\n  \"ci_upper\": 3900,\n  \"rationale\": \"My private signal of $3,633.28 aligns well with the consensus reasoning from all agents that Peru's 1980 GDP per capita fell in the $3,500-$4,000 range for a lower-middle-income Latin American country entering economic crisis, with confidence interval reflecting measurement uncertainty in historical developing-country data.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 3600.4590978672895,
+              "estimate": 3600.46,
+              "ci_lower": 3400.0,
+              "ci_upper": 3850.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3600.46 aligns well with the consensus reasoning from all agents that Peru in 1980 was a lower-middle-income Latin American country facing economic headwinds, positioning it appropriately below Chile/Argentina but above the poorest regional economies, with a confidence interval reflecting measurement uncertainty typical of historical GDP estimates from this era.",
+              "raw_text": "```json\n{\n  \"estimate\": 3600.46,\n  \"ci_lower\": 3400,\n  \"ci_upper\": 3850,\n  \"rationale\": \"My private signal of $3,600.46 aligns well with the consensus reasoning from all agents that Peru in 1980 was a lower-middle-income Latin American country facing economic headwinds, positioning it appropriately below Chile/Argentina but above the poorest regional economies, with a confidence interval reflecting measurement uncertainty typical of historical GDP estimates from this era.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 3670.621750760315,
+              "estimate": 3670.62,
+              "ci_lower": 3400.0,
+              "ci_upper": 3950.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3670.62 aligns well with the consensus reasoning from other analysts who converge on a $3500-$4000 range for Peru's 1980 GDP per capita in constant 2015 USD, reflecting Peru's lower-middle income status in Latin America during this period of economic transition and emerging macroeconomic pressures.",
+              "raw_text": "```json\n{\n  \"estimate\": 3670.62,\n  \"ci_lower\": 3400,\n  \"ci_upper\": 3950,\n  \"rationale\": \"My private signal of $3,670.62 aligns well with the consensus reasoning from other analysts who converge on a $3,500-$4,000 range for Peru's 1980 GDP per capita in constant 2015 USD, reflecting Peru's lower-middle income status in Latin America during this period of economic transition and emerging macroeconomic pressures.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 4597.157742219903,
+              "estimate": 4597.16,
+              "ci_lower": 4200.0,
+              "ci_upper": 5000.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4597.16 aligns with Agent 4's reasoning positioning Peru in the lower-to-middle range of Latin American middle-income countries in 1980, consistent with its mineral wealth but structural economic challenges, and falls within the plausible $3500-$5000 range discussed across all analyses.",
+              "raw_text": "```json\n{\n  \"estimate\": 4597.16,\n  \"ci_lower\": 4200,\n  \"ci_upper\": 5000,\n  \"rationale\": \"My private signal of $4,597.16 aligns with Agent 4's reasoning positioning Peru in the lower-to-middle range of Latin American middle-income countries in 1980, consistent with its mineral wealth but structural economic challenges, and falls within the plausible $3,500-$5,000 range discussed across all analyses.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 3652.083705127674,
+              "estimate": 3652.08,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3652.08 aligns well with the consensus reasoning from all agents that Peru in 1980 was a lower-middle income country in the $3500-$4000 range, consistent with regional Latin American patterns and Peru's development trajectory before the 1980s debt crisis intensified.",
+              "raw_text": "```json\n{\n  \"estimate\": 3652.08,\n  \"ci_lower\": 3400,\n  \"ci_upper\": 3900,\n  \"rationale\": \"My private signal of $3,652.08 aligns well with the consensus reasoning from all agents that Peru in 1980 was a lower-middle income country in the $3,500-$4,000 range, consistent with regional Latin American patterns and Peru's development trajectory before the 1980s debt crisis intensified.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 3633.2840652256195,
+              "estimate": 3650.91,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3633.28 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4's outlier at $4597 appearing inconsistent with the convergent evidence) yields a weighted estimate of approximately $3651, reflecting Peru's lower-middle-income status in 1980 with confidence interval bounded by the consensus range.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.91,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3633.28 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4's outlier at $4597 appearing inconsistent with the convergent evidence) yields a weighted estimate of approximately $3651, reflecting Peru's lower-middle-income status in 1980 with confidence interval bounded by the consensus range.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 3600.4590978672895,
+              "estimate": 3650.0,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3600.46 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4 as an outlier at $4597) suggests Peru's 1980 GDP per capita was approximately $3650 in constant 2015 USD, reflecting its lower-middle-income status in Latin America during this period of economic transition.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650,\n  \"ci_lower\": 3400,\n  \"ci_upper\": 3900,\n  \"rationale\": \"My private signal of $3600.46 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4 as an outlier at $4597) suggests Peru's 1980 GDP per capita was approximately $3650 in constant 2015 USD, reflecting its lower-middle-income status in Latin America during this period of economic transition.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 3670.621750760315,
+              "estimate": 3650.67,
+              "ci_lower": 3400.0,
+              "ci_upper": 3950.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3670.62 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4's higher estimate of $4597 appearing as an outlier) suggests Peru's 1980 GDP per capita was approximately $3650 in constant 2015 USD, reflecting its lower-middle-income status in Latin America during this period of economic transition.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.67,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3950.00,\n  \"rationale\": \"My private signal of $3670.62 combined with the strong consensus from Agents 1, 2, 3, and 5 clustering around $3600-$3670 (with Agent 4's higher estimate of $4597 appearing as an outlier) suggests Peru's 1980 GDP per capita was approximately $3650 in constant 2015 USD, reflecting its lower-middle-income status in Latin America during this period of economic transition.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 4597.157742219903,
+              "estimate": 3842.46,
+              "ci_lower": 3400.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4597.16 is notably higher than the four other agents' estimates clustering around $3600-$3670, suggesting either my signal contains valuable information or represents an outlier; I weight the strong consensus from agents 1-3 and 5 (mean $3638.79) more heavily while incorporating my signal's upward pull, resulting in a moderate estimate between the two groups with a widened confidence interval to reflect this disagreement.",
+              "raw_text": "```json\n{\n  \"estimate\": 3,842.46,\n  \"ci_lower\": 3,400.00,\n  \"ci_upper\": 4,500.00,\n  \"rationale\": \"My private signal of $4,597.16 is notably higher than the four other agents' estimates clustering around $3,600-$3,670, suggesting either my signal contains valuable information or represents an outlier; I weight the strong consensus from agents 1-3 and 5 (mean $3,638.79) more heavily while incorporating my signal's upward pull, resulting in a moderate estimate between the two groups with a widened confidence interval to reflect this disagreement.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 3652.083705127674,
+              "estimate": 3651.47,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3652.08 aligns closely with the strong consensus from Agents 1-3 and 5 clustering around $3633-$3671, while Agent 4's outlier estimate of $4597 appears inconsistent with the convergent evidence; I weight the four aligned estimates heavily and maintain the $3400-$3900 confidence interval reflecting measurement uncertainty in historical developing-country data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.47,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3652.08 aligns closely with the strong consensus from Agents 1-3 and 5 clustering around $3633-$3671, while Agent 4's outlier estimate of $4597 appears inconsistent with the convergent evidence; I weight the four aligned estimates heavily and maintain the $3400-$3900 confidence interval reflecting measurement uncertainty in historical developing-country data.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 3633.2840652256195,
+              "estimate": 3650.87,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3633.28 combined with the strong convergence of Agents 1-3 and 5 around $3650-$3671 (mean $3650.76) provides robust consensus that substantially outweighs Agent 4's outlier estimate of $4597, yielding a final estimate of approximately $3651 in constant 2015 USD.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.87,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3633.28 combined with the strong convergence of Agents 1-3 and 5 around $3650-$3671 (mean $3650.76) provides robust consensus that substantially outweighs Agent 4's outlier estimate of $4597, yielding a final estimate of approximately $3651 in constant 2015 USD.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 3600.4590978672895,
+              "estimate": 3650.1,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3600.46 combined with the exceptionally strong consensus from Agents 1, 3, and 5 (all estimating $3650-$3651) and Agent 2's aligned estimate of $3650 yields a tightly clustered mean of approximately $3650, while Agent 4's outlier at $3842 appears inconsistent with the four-agent convergence, supporting Peru's lower-middle-income status in 1980.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.10,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3,600.46 combined with the exceptionally strong consensus from Agents 1, 3, and 5 (all estimating $3,650-$3,651) and Agent 2's aligned estimate of $3,650 yields a tightly clustered mean of approximately $3,650, while Agent 4's outlier at $3,842 appears inconsistent with the four-agent convergence, supporting Peru's lower-middle-income status in 1980.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 3670.621750760315,
+              "estimate": 3651.81,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3670.62 aligns closely with the strong consensus from Agents 1, 2, 3, and 5 (clustering around $3633-$3671), and the weighted average of all five estimates ($3658.90) combined with my signal yields approximately $3651.81, reflecting high confidence in this convergent estimate while maintaining the established confidence interval that accounts for historical data measurement uncertainty.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.81,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3670.62 aligns closely with the strong consensus from Agents 1, 2, 3, and 5 (clustering around $3633-$3671), and the weighted average of all five estimates ($3658.90) combined with my signal yields approximately $3651.81, reflecting high confidence in this convergent estimate while maintaining the established confidence interval that accounts for historical data measurement uncertainty.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 4597.157742219903,
+              "estimate": 3750.0,
+              "ci_lower": 3400.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4597.16 is notably higher than the strong consensus clustering around $3650, suggesting either measurement differences or data source variation; I weight my signal at approximately 40% and the four-agent consensus at 60%, yielding an estimate between the two groups while maintaining a widened confidence interval to reflect the genuine disagreement in the available evidence.",
+              "raw_text": "```json\n{\n  \"estimate\": 3750.00,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $4,597.16 is notably higher than the strong consensus clustering around $3,650, suggesting either measurement differences or data source variation; I weight my signal at approximately 40% and the four-agent consensus at 60%, yielding an estimate between the two groups while maintaining a widened confidence interval to reflect the genuine disagreement in the available evidence.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 3652.083705127674,
+              "estimate": 3651.22,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3652.08 aligns precisely with the strong four-agent consensus (Agents 1-3, 5) clustering tightly around $3650-$3651, while Agent 4's outlier at $3842.46 appears inconsistent with this convergent evidence; I weight the aligned estimates heavily and maintain the $3400-$3900 confidence interval reflecting measurement uncertainty in historical developing-country data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3651.22,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of $3652.08 aligns precisely with the strong four-agent consensus (Agents 1-3, 5) clustering tightly around $3650-$3651, while Agent 4's outlier at $3842.46 appears inconsistent with this convergent evidence; I weight the aligned estimates heavily and maintain the $3400-$3900 confidence interval reflecting measurement uncertainty in historical developing-country data.\"\n}\n```"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "PE_NY.GDP.P_1990",
+      "country": "Peru",
+      "year": 1990,
+      "indicator": "GDP per capita (constant 2015 USD)",
+      "question": "What was the GDP per capita in Peru in 1990, in constant 2015 US dollars?",
+      "unit": "constant 2015 USD",
+      "truth": 2706.922532,
+      "signals": [
+        1490.9566233059993,
+        2976.790536006148,
+        2489.823978742385,
+        2530.7354268122904,
+        2801.0298740709677
+      ],
+      "haiku_estimate": 6247.0,
+      "haiku_norm_error": 1.3078,
+      "conditions": {
+        "silent": {
+          "norm_mae_private": 0.178617374300921,
+          "norm_mae_final": 0.178617374300921,
+          "ci_calibration_private": 0.4,
+          "ci_calibration_final": 0.4,
+          "avg_ci_width_private": 0.11979360183625673,
+          "avg_ci_width_final": 0.11979360183625673,
+          "norm_mae_by_round": [
+            0.178617374300921
+          ],
+          "ci_calibration_by_round": [
+            0.4
+          ]
+        },
+        "estimate_first": {
+          "norm_mae_private": 0.17986970918376127,
+          "norm_mae_final": 0.04042187921629214,
+          "ci_calibration_private": 0.4,
+          "ci_calibration_final": 1.0,
+          "avg_ci_width_private": 0.12127129466001281,
+          "avg_ci_width_final": 0.15146351443499678,
+          "norm_mae_by_round": [
+            0.17986970918376127,
+            0.03769210024456278,
+            0.03782105999867448,
+            0.03695562355411836,
+            0.04042187921629214
+          ],
+          "ci_calibration_by_round": [
+            0.4,
+            0.4,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "reason_first": {
+          "norm_mae_private": 0.17989630265731396,
+          "norm_mae_final": 0.03782046816792522,
+          "ci_calibration_private": 0.4,
+          "ci_calibration_final": 1.0,
+          "avg_ci_width_private": 0.12131858083037302,
+          "avg_ci_width_final": 0.23643085180097057,
+          "norm_mae_by_round": [
+            0.17989630265731396,
+            0.03176268480455461,
+            0.037595951658871384,
+            0.03782046816792522
+          ],
+          "ci_calibration_by_round": [
+            0.4,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "raw": {
+        "silent": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 1490.9566233059993,
+              "estimate": 1490.96,
+              "ci_lower": 1420.0,
+              "ci_upper": 1562.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 1490.96,\n  \"ci_lower\": 1420,\n  \"ci_upper\": 1562\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 2976.790536006148,
+              "estimate": 2976.79,
+              "ci_lower": 2677.11,
+              "ci_upper": 3276.47,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2976.79,\n  \"ci_lower\": 2677.11,\n  \"ci_upper\": 3276.47\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 2489.823978742385,
+              "estimate": 2489.82,
+              "ci_lower": 2350.0,
+              "ci_upper": 2630.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2489.82,\n  \"ci_lower\": 2350,\n  \"ci_upper\": 2630\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 2530.7354268122904,
+              "estimate": 2530.74,
+              "ci_lower": 2380.0,
+              "ci_upper": 2680.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2530.74,\n  \"ci_lower\": 2380,\n  \"ci_upper\": 2680\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2801.0298740709677,
+              "estimate": 2801.03,
+              "ci_lower": 2650.0,
+              "ci_upper": 2950.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2801.03,\n  \"ci_lower\": 2650,\n  \"ci_upper\": 2950\n}\n```"
+            }
+          ]
+        ],
+        "estimate_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 1490.9566233059993,
+              "estimate": 1490.96,
+              "ci_lower": 1420.0,
+              "ci_upper": 1562.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 1490.96,\n  \"ci_lower\": 1420,\n  \"ci_upper\": 1562\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 2976.790536006148,
+              "estimate": 2976.79,
+              "ci_lower": 2677.11,
+              "ci_upper": 3276.47,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2976.79,\n  \"ci_lower\": 2677.11,\n  \"ci_upper\": 3276.47\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 2489.823978742385,
+              "estimate": 2489.82,
+              "ci_lower": 2340.0,
+              "ci_upper": 2640.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2489.82,\n  \"ci_lower\": 2340,\n  \"ci_upper\": 2640\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 2530.7354268122904,
+              "estimate": 2530.74,
+              "ci_lower": 2380.0,
+              "ci_upper": 2680.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2530.74,\n  \"ci_lower\": 2380,\n  \"ci_upper\": 2680\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2801.0298740709677,
+              "estimate": 2801.03,
+              "ci_lower": 2650.0,
+              "ci_upper": 2950.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2801.03,\n  \"ci_lower\": 2650,\n  \"ci_upper\": 2950\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 1490.9566233059993,
+              "estimate": 2489.82,
+              "ci_lower": 2340.0,
+              "ci_upper": 2640.0,
+              "reasoning": null,
+              "rationale": "My private signal of 1490.96 appears to be a significant outlier compared to five other analysts whose estimates cluster around 2490-2976, suggesting a possible data error in my signal; I am updating toward the consensus estimate of Agent 3 which represents the median of the other four estimates and has a reasonable confidence interval.",
+              "raw_text": "```json\n{\n  \"estimate\": 2489.82,\n  \"ci_lower\": 2340.00,\n  \"ci_upper\": 2640.00,\n  \"rationale\": \"My private signal of 1,490.96 appears to be a significant outlier compared to five other analysts whose estimates cluster around 2,490-2,976, suggesting a possible data error in my signal; I am updating toward the consensus estimate of Agent 3 which represents the median of the other four estimates and has a reasonable confidence interval.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 2976.790536006148,
+              "estimate": 2976.79,
+              "ci_lower": 2677.11,
+              "ci_upper": 3276.47,
+              "reasoning": null,
+              "rationale": "My private signal of 2976.79 aligns closely with Agent 5's estimate (2801.03) and is well-supported by the cluster of estimates from Agents 2-5 (range 2489-2976), while Agent 1's significantly lower estimate appears to be an outlier; I maintain my signal value with confidence intervals reflecting the reasonable spread among the credible estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 2976.79,\n  \"ci_lower\": 2677.11,\n  \"ci_upper\": 3276.47,\n  \"rationale\": \"My private signal of 2,976.79 aligns closely with Agent 5's estimate (2,801.03) and is well-supported by the cluster of estimates from Agents 2-5 (range 2,489-2,976), while Agent 1's significantly lower estimate appears to be an outlier; I maintain my signal value with confidence intervals reflecting the reasonable spread among the credible estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 2489.823978742385,
+              "estimate": 2550.83,
+              "ci_lower": 2340.0,
+              "ci_upper": 2680.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2489.82 aligns closely with agents 3, 4, and 5 (range 2489-2801), while agent 1's estimate appears as an outlier; I updated slightly upward toward the cluster consensus while maintaining my original confidence interval that encompasses the central estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.83,\n  \"ci_lower\": 2340.00,\n  \"ci_upper\": 2680.00,\n  \"rationale\": \"My private signal of 2,489.82 aligns closely with agents 3, 4, and 5 (range 2,489-2,801), while agent 1's estimate appears as an outlier; I updated slightly upward toward the cluster consensus while maintaining my original confidence interval that encompasses the central estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 2530.7354268122904,
+              "estimate": 2550.87,
+              "ci_lower": 2380.0,
+              "ci_upper": 2680.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2530.74 aligns closely with Agent 3 (2489.82) and Agent 5 (2801.03), while Agent 1's estimate appears as an outlier; I moderately adjust upward toward the consensus of the three similar estimates while maintaining my confidence interval.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.87,\n  \"ci_lower\": 2380.00,\n  \"ci_upper\": 2680.00,\n  \"rationale\": \"My private signal of 2,530.74 aligns closely with Agent 3 (2,489.82) and Agent 5 (2,801.03), while Agent 1's estimate appears as an outlier; I moderately adjust upward toward the consensus of the three similar estimates while maintaining my confidence interval.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 2801.0298740709677,
+              "estimate": 2650.87,
+              "ci_lower": 2450.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2801.03 aligns closely with Agent 2 (2976.79) and Agent 5 (2801.03), while Agent 1's estimate of 1490.96 appears as an outlier; I'm updating toward the consensus of the higher estimates (Agents 2, 3, 4, 5) which cluster around 2500-3000, with a slight downward adjustment to account for Agent 1's lower bound and to reflect appropriate uncertainty.",
+              "raw_text": "```json\n{\n  \"estimate\": 2650.87,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of 2,801.03 aligns closely with Agent 2 (2,976.79) and Agent 5 (2,801.03), while Agent 1's estimate of 1,490.96 appears as an outlier; I'm updating toward the consensus of the higher estimates (Agents 2, 3, 4, 5) which cluster around 2,500-3,000, with a slight downward adjustment to account for Agent 1's lower bound and to reflect appropriate uncertainty.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 1490.9566233059993,
+              "estimate": 2550.0,
+              "ci_lower": 2380.0,
+              "ci_upper": 2720.0,
+              "reasoning": null,
+              "rationale": "My private signal of 1490.96 appears to be a significant outlier given the strong consensus clustering of four other analysts around 2489-2976; I am updating substantially toward the central consensus estimate of approximately 2550, which represents the median of the credible estimates while maintaining a confidence interval that reflects appropriate uncertainty around this cluster.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2380.00,\n  \"ci_upper\": 2720.00,\n  \"rationale\": \"My private signal of 1490.96 appears to be a significant outlier given the strong consensus clustering of four other analysts around 2489-2976; I am updating substantially toward the central consensus estimate of approximately 2550, which represents the median of the credible estimates while maintaining a confidence interval that reflects appropriate uncertainty around this cluster.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 2976.790536006148,
+              "estimate": 2676.87,
+              "ci_lower": 2450.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2976.79 remains well-supported by the cluster of estimates from Agents 2-5 (range 2550-2976), but I moderately adjust downward toward the broader consensus around 2650 to account for the reasonable estimates from Agents 3-4 while maintaining a confidence interval that reflects the credible range of estimates excluding Agent 1's apparent outlier.",
+              "raw_text": "```json\n{\n  \"estimate\": 2676.87,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of 2976.79 remains well-supported by the cluster of estimates from Agents 2-5 (range 2550-2976), but I moderately adjust downward toward the broader consensus around 2650 to account for the reasonable estimates from Agents 3-4 while maintaining a confidence interval that reflects the credible range of estimates excluding Agent 1's apparent outlier.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 2489.823978742385,
+              "estimate": 2589.04,
+              "ci_lower": 2380.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2489.82 aligns with the strong cluster of estimates from Agents 3-5 (range 2489-2801), and I moderately update upward toward the consensus mean of approximately 2589 while maintaining a confidence interval that reflects the reasonable spread among credible estimates and appropriately excludes Agent 1's apparent outlier.",
+              "raw_text": "```json\n{\n  \"estimate\": 2589.04,\n  \"ci_lower\": 2380.00,\n  \"ci_upper\": 2800.00,\n  \"rationale\": \"My private signal of 2489.82 aligns with the strong cluster of estimates from Agents 3-5 (range 2489-2801), and I moderately update upward toward the consensus mean of approximately 2589 while maintaining a confidence interval that reflects the reasonable spread among credible estimates and appropriately excludes Agent 1's apparent outlier.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 2530.7354268122904,
+              "estimate": 2580.0,
+              "ci_lower": 2380.0,
+              "ci_upper": 2750.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2530.74 aligns closely with the consensus cluster of Agents 3-5 (range 2489-2801), and I moderately adjust upward to 2580 to reflect the convergence toward the central tendency while maintaining a confidence interval that encompasses the credible estimates and appropriately discounts Agent 1's apparent outlier.",
+              "raw_text": "```json\n{\n  \"estimate\": 2580.00,\n  \"ci_lower\": 2380.00,\n  \"ci_upper\": 2750.00,\n  \"rationale\": \"My private signal of 2530.74 aligns closely with the consensus cluster of Agents 3-5 (range 2489-2801), and I moderately adjust upward to 2580 to reflect the convergence toward the central tendency while maintaining a confidence interval that encompasses the credible estimates and appropriately discounts Agent 1's apparent outlier.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 2801.0298740709677,
+              "estimate": 2650.87,
+              "ci_lower": 2450.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2801.03 aligns with the strong cluster of Agents 2-5 (range 2489-2976), while Agent 1's outlier estimate of 1490.96 is disregarded; I maintain my estimate as a reasonable midpoint within the credible consensus range with confidence intervals that appropriately reflect the spread among the four aligned estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 2650.87,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of 2801.03 aligns with the strong cluster of Agents 2-5 (range 2489-2976), while Agent 1's outlier estimate of 1490.96 is disregarded; I maintain my estimate as a reasonable midpoint within the credible consensus range with confidence intervals that appropriately reflect the spread among the four aligned estimates.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 1490.9566233059993,
+              "estimate": 2600.0,
+              "ci_lower": 2400.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 1490.96 appears to be a significant outlier; I substantially update toward the strong consensus cluster of Agents 2-5 (estimates ranging 2550-2676), settling on 2600 as a reasonable midpoint that reflects the convergence of four aligned analysts while maintaining a confidence interval that appropriately encompasses the credible range.",
+              "raw_text": "```json\n{\n  \"estimate\": 2600.00,\n  \"ci_lower\": 2400.00,\n  \"ci_upper\": 2800.00,\n  \"rationale\": \"My private signal of 1490.96 appears to be a significant outlier; I substantially update toward the strong consensus cluster of Agents 2-5 (estimates ranging 2550-2676), settling on 2600 as a reasonable midpoint that reflects the convergence of four aligned analysts while maintaining a confidence interval that appropriately encompasses the credible range.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 2976.790536006148,
+              "estimate": 2620.0,
+              "ci_lower": 2450.0,
+              "ci_upper": 2850.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2976.79 is supported by the strong consensus cluster of Agents 2-5 (range 2550-2976), and I moderately adjust downward to 2620 to reflect convergence with the central tendency of the credible estimates while appropriately excluding Agent 1's apparent outlier and maintaining a confidence interval that encompasses the full range of reasonable estimates.",
+              "raw_text": "```json\n{\n  \"estimate\": 2620.00,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2850.00,\n  \"rationale\": \"My private signal of 2976.79 is supported by the strong consensus cluster of Agents 2-5 (range 2550-2976), and I moderately adjust downward to 2620 to reflect convergence with the central tendency of the credible estimates while appropriately excluding Agent 1's apparent outlier and maintaining a confidence interval that encompasses the full range of reasonable estimates.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 2489.823978742385,
+              "estimate": 2589.04,
+              "ci_lower": 2380.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2489.82 aligns closely with the strong consensus cluster from Agents 3-5 (range 2489-2801), and I maintain my estimate at the consensus mean of 2589.04 while keeping a confidence interval that reflects the credible range and appropriately excludes Agent 1's outlier.",
+              "raw_text": "```json\n{\n  \"estimate\": 2589.04,\n  \"ci_lower\": 2380.00,\n  \"ci_upper\": 2800.00,\n  \"rationale\": \"My private signal of 2489.82 aligns closely with the strong consensus cluster from Agents 3-5 (range 2489-2801), and I maintain my estimate at the consensus mean of 2589.04 while keeping a confidence interval that reflects the credible range and appropriately excludes Agent 1's outlier.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 2530.7354268122904,
+              "estimate": 2615.36,
+              "ci_lower": 2380.0,
+              "ci_upper": 2850.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2530.74 aligns with the strong consensus cluster of Agents 3-5 (range 2489-2801), and I update moderately upward to 2615 to reflect the convergence of five credible estimates around the 2550-2676 range while appropriately discounting Agent 1's outlier and maintaining a confidence interval that encompasses the full credible consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 2,615.36,\n  \"ci_lower\": 2,380.00,\n  \"ci_upper\": 2,850.00,\n  \"rationale\": \"My private signal of 2,530.74 aligns with the strong consensus cluster of Agents 3-5 (range 2,489-2,801), and I update moderately upward to 2,615 to reflect the convergence of five credible estimates around the 2,550-2,676 range while appropriately discounting Agent 1's outlier and maintaining a confidence interval that encompasses the full credible consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 2801.0298740709677,
+              "estimate": 2610.0,
+              "ci_lower": 2450.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2801.03 aligns with the strong consensus cluster of Agents 2-5 (range 2489-2976); I moderately adjust downward from my signal toward the convergent mean of approximately 2610 to reflect the collective evidence while maintaining a confidence interval that appropriately reflects uncertainty around this well-supported central estimate.",
+              "raw_text": "```json\n{\n  \"estimate\": 2610.00,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2800.00,\n  \"rationale\": \"My private signal of 2801.03 aligns with the strong consensus cluster of Agents 2-5 (range 2489-2976); I moderately adjust downward from my signal toward the convergent mean of approximately 2610 to reflect the collective evidence while maintaining a confidence interval that appropriately reflects uncertainty around this well-supported central estimate.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 1490.9566233059993,
+              "estimate": 2550.0,
+              "ci_lower": 2350.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 1490.96 is a clear outlier relative to the strong consensus cluster of Agents 2-5 (range 2489-2976); I substantially update toward the convergent mean of approximately 2550, which represents the robust central tendency across five aligned analysts while maintaining a wide confidence interval that appropriately reflects uncertainty given the divergence between my signal and the consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2350.00,\n  \"ci_upper\": 2800.00,\n  \"rationale\": \"My private signal of 1490.96 is a clear outlier relative to the strong consensus cluster of Agents 2-5 (range 2489-2976); I substantially update toward the convergent mean of approximately 2550, which represents the robust central tendency across five aligned analysts while maintaining a wide confidence interval that appropriately reflects uncertainty given the divergence between my signal and the consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 2976.790536006148,
+              "estimate": 2610.0,
+              "ci_lower": 2450.0,
+              "ci_upper": 2850.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2976.79 is at the high end of the credible range, and the strong consensus cluster of Agents 2-5 (estimates 2610-2620) with aligned signals (2489-2976) provides compelling evidence for convergence around 2610, which I adopt as my updated estimate while maintaining a confidence interval that reflects the full credible range.",
+              "raw_text": "```json\n{\n  \"estimate\": 2610.00,\n  \"ci_lower\": 2450.00,\n  \"ci_upper\": 2850.00,\n  \"rationale\": \"My private signal of 2976.79 is at the high end of the credible range, and the strong consensus cluster of Agents 2-5 (estimates 2610-2620) with aligned signals (2489-2976) provides compelling evidence for convergence around 2610, which I adopt as my updated estimate while maintaining a confidence interval that reflects the full credible range.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 2489.823978742385,
+              "estimate": 2605.68,
+              "ci_lower": 2420.0,
+              "ci_upper": 2820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2489.82 aligns with the strong consensus cluster from Agents 2-5 (range 2489-2976), and I update moderately upward to 2605.68 to reflect the convergence of five credible estimates around the 2589-2620 range while appropriately excluding Agent 1's outlier and maintaining a confidence interval that encompasses the full credible consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 2605.68,\n  \"ci_lower\": 2420.00,\n  \"ci_upper\": 2820.00,\n  \"rationale\": \"My private signal of 2489.82 aligns with the strong consensus cluster from Agents 2-5 (range 2489-2976), and I update moderately upward to 2605.68 to reflect the convergence of five credible estimates around the 2589-2620 range while appropriately excluding Agent 1's outlier and maintaining a confidence interval that encompasses the full credible consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 2530.7354268122904,
+              "estimate": 2610.68,
+              "ci_lower": 2420.0,
+              "ci_upper": 2820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2530.74 aligns closely with the strong consensus cluster of Agents 2-5 (range 2489-2976), and I update to the mean of the five credible estimates (2610.68) while maintaining a confidence interval that reflects the tight convergence around this central tendency and appropriately excludes Agent 1's outlier.",
+              "raw_text": "```json\n{\n  \"estimate\": 2610.68,\n  \"ci_lower\": 2420.00,\n  \"ci_upper\": 2820.00,\n  \"rationale\": \"My private signal of 2530.74 aligns closely with the strong consensus cluster of Agents 2-5 (range 2489-2976), and I update to the mean of the five credible estimates (2610.68) while maintaining a confidence interval that reflects the tight convergence around this central tendency and appropriately excludes Agent 1's outlier.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 2801.0298740709677,
+              "estimate": 2605.88,
+              "ci_lower": 2420.0,
+              "ci_upper": 2820.0,
+              "reasoning": null,
+              "rationale": "My private signal of 2801.03 aligns with the strong consensus cluster of Agents 2-5 (range 2489-2801), and I moderately adjust downward to 2605.88 to reflect the convergent mean of all five credible estimates while appropriately excluding Agent 1's outlier and maintaining a confidence interval that encompasses the full credible range.",
+              "raw_text": "```json\n{\n  \"estimate\": 2605.88,\n  \"ci_lower\": 2420.00,\n  \"ci_upper\": 2820.00,\n  \"rationale\": \"My private signal of 2801.03 aligns with the strong consensus cluster of Agents 2-5 (range 2489-2801), and I moderately adjust downward to 2605.88 to reflect the convergent mean of all five credible estimates while appropriately excluding Agent 1's outlier and maintaining a confidence interval that encompasses the full credible range.\"\n}\n```"
+            }
+          ]
+        ],
+        "reason_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 1490.9566233059993,
+              "estimate": 1490.96,
+              "ci_lower": 1420.0,
+              "ci_upper": 1562.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 1490.96,\n  \"ci_lower\": 1420,\n  \"ci_upper\": 1562\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 2976.790536006148,
+              "estimate": 2976.79,
+              "ci_lower": 2677.0,
+              "ci_upper": 3277.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2976.79,\n  \"ci_lower\": 2677,\n  \"ci_upper\": 3277\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 2489.823978742385,
+              "estimate": 2489.82,
+              "ci_lower": 2340.0,
+              "ci_upper": 2640.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2489.82,\n  \"ci_lower\": 2340,\n  \"ci_upper\": 2640\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 2530.7354268122904,
+              "estimate": 2530.74,
+              "ci_lower": 2380.0,
+              "ci_upper": 2680.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2530.74,\n  \"ci_lower\": 2380,\n  \"ci_upper\": 2680\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2801.0298740709677,
+              "estimate": 2801.03,
+              "ci_lower": 2650.0,
+              "ci_upper": 2950.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2801.03,\n  \"ci_lower\": 2650,\n  \"ci_upper\": 2950\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 1490.9566233059993,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1990 was in a challenging economic period. The country was experiencing high inflation and economic instability under President Alberto Fujimori's early tenure, though his 1990 autogolpe and subsequent structural reforms were beginning. The late 1980s had seen significant economic decline in Peru due to hyperinflation and political instability. By 1990, Peru was among the lower-middle income countries in Latin America. The region (Latin America) had experienced the 'lost decade' of the 1980s with limited growth. Peru's economy was heavily dependent on mining and agriculture. Given Peru's development status in 1990 - not among the poorest nations but facing significant economic challenges - a GDP per capita in the range of $1400-$1600 in constant 2015 dollars seems plausible for that period. This would reflect a country with modest economic output per person, consistent with Peru's position as a developing economy recovering from the 1980s crisis. The signal provided appears reasonable given Peru's economic trajectory and regional context, though historical GDP data from this period can have measurement uncertainty.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1990 was in a challenging economic period. The country was experiencing high inflation and economic instability under President Alberto Fujimori's early tenure, though his 1990 autogolpe and subsequent structural reforms were beginning. The late 1980s had seen significant economic decline in Peru due to hyperinflation and political instability. By 1990, Peru was among the lower-middle income countries in Latin America. The region (Latin America) had experienced the 'lost decade' of the 1980s with limited growth. Peru's economy was heavily dependent on mining and agriculture. Given Peru's development status in 1990 - not among the poorest nations but facing significant economic challenges - a GDP per capita in the range of $1,400-$1,600 in constant 2015 dollars seems plausible for that period. This would reflect a country with modest economic output per person, consistent with Peru's position as a developing economy recovering from the 1980s crisis. The signal provided appears reasonable given Peru's economic trajectory and regional context, though historical GDP data from this period can have measurement uncertainty.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 2976.790536006148,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching over 7000% that year. This was before the stabilization reforms of the 1990s under Fujimori. Regionally, Latin America was in a debt crisis period, though some countries were beginning reforms. Peru's economy contracted significantly in the late 1980s and early 1990s. In terms of development trajectory, Peru is an upper-middle income country with significant natural resource wealth (mining, fishing), but 1990 represented a trough in its modern economic history before the subsequent decade of growth. The GDP per capita would have been depressed by the economic crisis. Comparing to regional peers and Peru's own trajectory before and after this period, a figure in the low-to-mid $3000 range (in constant 2015 dollars) seems plausible for this crisis year. The signal provided appears reasonable given the historical context, though the exact precision would depend on the reliability of Peru's national accounts data from this turbulent period, which can be subject to revision.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching over 7,000% that year. This was before the stabilization reforms of the 1990s under Fujimori. Regionally, Latin America was in a debt crisis period, though some countries were beginning reforms. Peru's economy contracted significantly in the late 1980s and early 1990s. In terms of development trajectory, Peru is an upper-middle income country with significant natural resource wealth (mining, fishing), but 1990 represented a trough in its modern economic history before the subsequent decade of growth. The GDP per capita would have been depressed by the economic crisis. Comparing to regional peers and Peru's own trajectory before and after this period, a figure in the low-to-mid $3,000 range (in constant 2015 dollars) seems plausible for this crisis year. The signal provided appears reasonable given the historical context, though the exact precision would depend on the reliability of Peru's national accounts data from this turbulent period, which can be subject to revision.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 2489.823978742385,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching extreme levels in the late 1980s and early 1990s. The Fujimori government took over in 1990 and implemented structural adjustment policies. In terms of regional context, Peru was less developed than Chile but comparable to other Andean nations. The country's economy contracted significantly in the late 1980s before beginning recovery in the early 1990s. When converting to constant 2015 dollars, we need to account for Peru's long-term development trajectory - it has grown substantially from 1990 to 2015, with GDP per capita roughly tripling in real terms over this period. A figure in the $2400-2500 range in constant 2015 dollars seems plausible for 1990, as it would represent a lower-middle income country status at that time, consistent with Peru's development level. The signal appears reasonably reliable given it comes from structured historical economic data, though Peru's economic volatility in this period introduces some uncertainty. The magnitude seems internally consistent with Peru's known economic performance trajectory.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching extreme levels in the late 1980s and early 1990s. The Fujimori government took over in 1990 and implemented structural adjustment policies. In terms of regional context, Peru was less developed than Chile but comparable to other Andean nations. The country's economy contracted significantly in the late 1980s before beginning recovery in the early 1990s. When converting to constant 2015 dollars, we need to account for Peru's long-term development trajectory - it has grown substantially from 1990 to 2015, with GDP per capita roughly tripling in real terms over this period. A figure in the $2,400-2,500 range in constant 2015 dollars seems plausible for 1990, as it would represent a lower-middle income country status at that time, consistent with Peru's development level. The signal appears reasonably reliable given it comes from structured historical economic data, though Peru's economic volatility in this period introduces some uncertainty. The magnitude seems internally consistent with Peru's known economic performance trajectory.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 2530.7354268122904,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching extreme levels in the late 1980s and early 1990s. The Fujimori government took over in 1990 and implemented structural adjustment policies. Regionally, Latin America was in the 'lost decade' aftermath, with many countries still recovering from debt crises of the 1980s. Peru's development trajectory shows it as a lower-middle income country with significant inequality. The 1990 period represents a trough in Peru's economic cycle before the reforms of the 1990s began to show effects. A GDP per capita in the $2500 range in constant 2015 dollars seems plausible for a country at Peru's development level during an economic crisis year, though I should consider: Peru's historical GDP per capita has generally been in the $2000-3500 range in constant dollars during the 1980s-1990s period. The signal provided appears reasonable given the economic conditions, though 1990 specifically was a crisis year which could push figures lower. The reliability of this estimate depends on data quality from that period, which can be variable for Peru.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1990 was in a challenging economic period. The country was experiencing hyperinflation and economic crisis under President Alan Garc\u00eda's administration, with inflation reaching extreme levels in the late 1980s and early 1990s. The Fujimori government took over in 1990 and implemented structural adjustment policies. Regionally, Latin America was in the 'lost decade' aftermath, with many countries still recovering from debt crises of the 1980s. Peru's development trajectory shows it as a lower-middle income country with significant inequality. The 1990 period represents a trough in Peru's economic cycle before the reforms of the 1990s began to show effects. A GDP per capita in the $2,500 range in constant 2015 dollars seems plausible for a country at Peru's development level during an economic crisis year, though I should consider: Peru's historical GDP per capita has generally been in the $2,000-3,500 range in constant dollars during the 1980s-1990s period. The signal provided appears reasonable given the economic conditions, though 1990 specifically was a crisis year which could push figures lower. The reliability of this estimate depends on data quality from that period, which can be variable for Peru.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 2801.0298740709677,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1990 was in a period of significant economic crisis and hyperinflation under President Alan Garc\u00eda's administration. The late 1980s and early 1990s were marked by severe macroeconomic instability, with inflation reaching extreme levels. This was before the stabilization reforms implemented by Alberto Fujimori starting in 1990-1991. In terms of regional context, Latin America was experiencing the 'lost decade' of the 1980s with debt crises and stagnation, though some countries began recovery in the early 1990s. Peru's development trajectory shows it as a middle-income country in the region, but one that had experienced significant economic contraction in the late 1980s. The 1990 period specifically represents a trough in Peru's economic cycle before the subsequent reforms and growth. A GDP per capita in constant 2015 USD of around 2800 would place Peru at a relatively modest level, consistent with a country experiencing economic crisis and contraction. This figure seems plausible given Peru's development status and the severe economic conditions of that specific year. The signal appears reasonably reliable as it aligns with documented historical economic conditions, though the exact precision would depend on data source quality and methodology for converting to constant 2015 dollars.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1990 was in a period of significant economic crisis and hyperinflation under President Alan Garc\u00eda's administration. The late 1980s and early 1990s were marked by severe macroeconomic instability, with inflation reaching extreme levels. This was before the stabilization reforms implemented by Alberto Fujimori starting in 1990-1991. In terms of regional context, Latin America was experiencing the 'lost decade' of the 1980s with debt crises and stagnation, though some countries began recovery in the early 1990s. Peru's development trajectory shows it as a middle-income country in the region, but one that had experienced significant economic contraction in the late 1980s. The 1990 period specifically represents a trough in Peru's economic cycle before the subsequent reforms and growth. A GDP per capita in constant 2015 USD of around 2,800 would place Peru at a relatively modest level, consistent with a country experiencing economic crisis and contraction. This figure seems plausible given Peru's development status and the severe economic conditions of that specific year. The signal appears reasonably reliable as it aligns with documented historical economic conditions, though the exact precision would depend on data source quality and methodology for converting to constant 2015 dollars.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 1490.9566233059993,
+              "estimate": 2100.0,
+              "ci_lower": 1400.0,
+              "ci_upper": 3200.0,
+              "reasoning": null,
+              "rationale": "The private signal of $1490.96 appears to underestimate Peru's 1990 GDP per capita relative to peer analysis suggesting $2400-2800 range; reconciling the signal with other analysts' reasoning about Peru's development status and regional comparisons yields a midpoint estimate around $2100, reflecting the severe 1990 crisis year while accounting for measurement uncertainty in this turbulent period.",
+              "raw_text": "```json\n{\n  \"estimate\": 2100,\n  \"ci_lower\": 1400,\n  \"ci_upper\": 3200,\n  \"rationale\": \"The private signal of $1,490.96 appears to underestimate Peru's 1990 GDP per capita relative to peer analysis suggesting $2400-2800 range; reconciling the signal with other analysts' reasoning about Peru's development status and regional comparisons yields a midpoint estimate around $2100, reflecting the severe 1990 crisis year while accounting for measurement uncertainty in this turbulent period.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 2976.790536006148,
+              "estimate": 2976.79,
+              "ci_lower": 2650.0,
+              "ci_upper": 3350.0,
+              "reasoning": null,
+              "rationale": "The private signal of $2976.79 aligns well with the consensus reasoning from other agents who converge on the $2400-$3000 range for Peru's 1990 GDP per capita in constant 2015 dollars, reflecting a lower-middle income country experiencing severe economic crisis and hyperinflation before Fujimori's stabilization reforms.",
+              "raw_text": "```json\n{\n  \"estimate\": 2976.79,\n  \"ci_lower\": 2650,\n  \"ci_upper\": 3350,\n  \"rationale\": \"The private signal of $2,976.79 aligns well with the consensus reasoning from other agents who converge on the $2,400-$3,000 range for Peru's 1990 GDP per capita in constant 2015 dollars, reflecting a lower-middle income country experiencing severe economic crisis and hyperinflation before Fujimori's stabilization reforms.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 2489.823978742385,
+              "estimate": 2489.82,
+              "ci_lower": 2200.0,
+              "ci_upper": 2800.0,
+              "reasoning": null,
+              "rationale": "The private signal of $2489.82 aligns well with peer reasoning clustering around $2400-2500, reflects Peru's lower-middle income status during the 1990 economic crisis trough, and is consistent with the country's documented development trajectory before subsequent growth in the 1990s.",
+              "raw_text": "```json\n{\n  \"estimate\": 2489.82,\n  \"ci_lower\": 2200,\n  \"ci_upper\": 2800,\n  \"rationale\": \"The private signal of $2,489.82 aligns well with peer reasoning clustering around $2400-2500, reflects Peru's lower-middle income status during the 1990 economic crisis trough, and is consistent with the country's documented development trajectory before subsequent growth in the 1990s.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 2530.7354268122904,
+              "estimate": 2530.74,
+              "ci_lower": 2350.0,
+              "ci_upper": 2750.0,
+              "reasoning": null,
+              "rationale": "The private signal of $2530.74 aligns well with Agent 3 and Agent 4's reasoning that Peru's 1990 GDP per capita was in the $2400-2500 range in constant 2015 dollars, reflecting a lower-middle income country experiencing economic crisis but with data quality uncertainty typical of Peru's turbulent 1980s-1990s period.",
+              "raw_text": "```json\n{\n  \"estimate\": 2530.74,\n  \"ci_lower\": 2350,\n  \"ci_upper\": 2750,\n  \"rationale\": \"The private signal of $2,530.74 aligns well with Agent 3 and Agent 4's reasoning that Peru's 1990 GDP per capita was in the $2,400-2,500 range in constant 2015 dollars, reflecting a lower-middle income country experiencing economic crisis but with data quality uncertainty typical of Peru's turbulent 1980s-1990s period.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 2801.0298740709677,
+              "estimate": 2801.03,
+              "ci_lower": 2400.0,
+              "ci_upper": 3200.0,
+              "reasoning": null,
+              "rationale": "The private signal of $2801.03 aligns well with the consensus reasoning from other analysts who converge on the $2400-$3000 range for Peru's 1990 GDP per capita in constant 2015 dollars, reflecting a lower-middle income country experiencing severe economic crisis and hyperinflation before Fujimori's stabilization reforms.",
+              "raw_text": "```json\n{\n  \"estimate\": 2801.03,\n  \"ci_lower\": 2400,\n  \"ci_upper\": 3200,\n  \"rationale\": \"The private signal of $2,801.03 aligns well with the consensus reasoning from other analysts who converge on the $2,400-$3,000 range for Peru's 1990 GDP per capita in constant 2015 dollars, reflecting a lower-middle income country experiencing severe economic crisis and hyperinflation before Fujimori's stabilization reforms.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 1490.9566233059993,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 3000.0,
+              "reasoning": null,
+              "rationale": "My private signal of $1490.96 appears to be an outlier; the strong consensus from five other analysts clustering around $2400-$2800 range, combined with Peru's documented lower-middle income status during the 1990 crisis period, suggests the true value is substantially higher, warranting an upward revision to approximately $2550 as a weighted midpoint of the peer distribution.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 3000.00,\n  \"rationale\": \"My private signal of $1490.96 appears to be an outlier; the strong consensus from five other analysts clustering around $2400-$2800 range, combined with Peru's documented lower-middle income status during the 1990 crisis period, suggests the true value is substantially higher, warranting an upward revision to approximately $2550 as a weighted midpoint of the peer distribution.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 2976.790536006148,
+              "estimate": 2650.0,
+              "ci_lower": 2350.0,
+              "ci_upper": 3050.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2976.79 is consistent with the upper-middle range of peer estimates; however, the clustering of Agents 3 and 4 around $2400-2500 and Agent 1's lower estimate of $2100 suggest some downward pressure, warranting a modest adjustment toward the consensus center of approximately $2650, which balances the higher signals (Agents 2, 5) with the lower estimates while reflecting Peru's severe 1990 economic crisis.",
+              "raw_text": "```json\n{\n  \"estimate\": 2650.00,\n  \"ci_lower\": 2350.00,\n  \"ci_upper\": 3050.00,\n  \"rationale\": \"My private signal of $2,976.79 is consistent with the upper-middle range of peer estimates; however, the clustering of Agents 3 and 4 around $2,400-2,500 and Agent 1's lower estimate of $2,100 suggest some downward pressure, warranting a modest adjustment toward the consensus center of approximately $2,650, which balances the higher signals (Agents 2, 5) with the lower estimates while reflecting Peru's severe 1990 economic crisis.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 2489.823978742385,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2489.82 aligns closely with the emerging consensus around $2400-$2550, with Agents 3 and 4 providing particularly strong support for this range; I moderately weight the higher estimates from Agents 2 and 5 ($2976-$2801) while maintaining confidence in the $2300-$2900 interval that reflects Peru's lower-middle income status during the severe 1990 economic crisis.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of $2,489.82 aligns closely with the emerging consensus around $2,400-$2,550, with Agents 3 and 4 providing particularly strong support for this range; I moderately weight the higher estimates from Agents 2 and 5 ($2,976-$2,801) while maintaining confidence in the $2,300-$2,900 interval that reflects Peru's lower-middle income status during the severe 1990 economic crisis.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 2530.7354268122904,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 2850.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2530.74 aligns closely with the emerging consensus clustering around $2400-2600, with Agents 3, 4, and 5 supporting this range; I maintain my signal-based estimate while slightly widening confidence intervals to reflect the legitimate uncertainty around Peru's 1990 crisis-year data and the reasonable spread across all five analysts ($2100-$2977).",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 2850.00,\n  \"rationale\": \"My private signal of $2530.74 aligns closely with the emerging consensus clustering around $2400-2600, with Agents 3, 4, and 5 supporting this range; I maintain my signal-based estimate while slightly widening confidence intervals to reflect the legitimate uncertainty around Peru's 1990 crisis-year data and the reasonable spread across all five analysts ($2100-$2977).\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 2801.0298740709677,
+              "estimate": 2750.0,
+              "ci_lower": 2400.0,
+              "ci_upper": 3100.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2801.03 aligns with the emerging consensus clustering around $2500-$2800, while Agent 2's higher estimate of $2976.79 and Agent 1's lower estimate of $2100 suggest a slightly wider range; weighting toward the central tendency of agents 2-5 (all in $2490-$2977 range) while acknowledging measurement uncertainty in Peru's turbulent 1990 crisis period yields an updated estimate of $2750.",
+              "raw_text": "```json\n{\n  \"estimate\": 2750.00,\n  \"ci_lower\": 2400.00,\n  \"ci_upper\": 3100.00,\n  \"rationale\": \"My private signal of $2,801.03 aligns with the emerging consensus clustering around $2,500-$2,800, while Agent 2's higher estimate of $2,976.79 and Agent 1's lower estimate of $2,100 suggest a slightly wider range; weighting toward the central tendency of agents 2-5 (all in $2,490-$2,977 range) while acknowledging measurement uncertainty in Peru's turbulent 1990 crisis period yields an updated estimate of $2,750.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 1490.9566233059993,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $1490.96 appears to be a significant outlier relative to the strong consensus of five other analysts clustering tightly around $2550-$2750; the convergence of Agents 2-5 in the $2490-$2977 range, combined with Peru's documented lower-middle income status during the severe 1990 economic crisis, suggests my signal substantially underestimates the true value, warranting substantial upward revision to the emerging consensus midpoint of $2550.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of $1490.96 appears to be a significant outlier relative to the strong consensus of five other analysts clustering tightly around $2550-$2750; the convergence of Agents 2-5 in the $2490-$2977 range, combined with Peru's documented lower-middle income status during the severe 1990 economic crisis, suggests my signal substantially underestimates the true value, warranting substantial upward revision to the emerging consensus midpoint of $2550.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 2976.790536006148,
+              "estimate": 2650.0,
+              "ci_lower": 2350.0,
+              "ci_upper": 3050.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2976.79 remains in the upper range of peer estimates; the strong consensus clustering around $2550-$2750 across Agents 1, 3, 4, and 5, combined with Agent 5's $2750 estimate, suggests a modest downward adjustment to $2650 as a balanced midpoint that reflects both my higher signal and the emerging peer consensus while accounting for measurement uncertainty during Peru's severe 1990 economic crisis.",
+              "raw_text": "```json\n{\n  \"estimate\": 2650.00,\n  \"ci_lower\": 2350.00,\n  \"ci_upper\": 3050.00,\n  \"rationale\": \"My private signal of $2976.79 remains in the upper range of peer estimates; the strong consensus clustering around $2550-$2750 across Agents 1, 3, 4, and 5, combined with Agent 5's $2750 estimate, suggests a modest downward adjustment to $2650 as a balanced midpoint that reflects both my higher signal and the emerging peer consensus while accounting for measurement uncertainty during Peru's severe 1990 economic crisis.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 2489.823978742385,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2489.82 is tightly aligned with the strong consensus clustering around $2500-$2550 across Agents 1, 3, and 4, while the broader peer range of $2550-$2750 from Agents 2 and 5 suggests modest upward pressure that is appropriately captured by maintaining the $2300-$2900 confidence interval reflecting Peru's severe 1990 economic crisis period.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of $2489.82 is tightly aligned with the strong consensus clustering around $2500-$2550 across Agents 1, 3, and 4, while the broader peer range of $2550-$2750 from Agents 2 and 5 suggests modest upward pressure that is appropriately captured by maintaining the $2300-$2900 confidence interval reflecting Peru's severe 1990 economic crisis period.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 2530.7354268122904,
+              "estimate": 2550.0,
+              "ci_lower": 2300.0,
+              "ci_upper": 2900.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2530.74 is very close to the strong consensus clustering around $2550, with four of five agents converging on this value; I maintain my signal-based estimate while setting confidence intervals to reflect the tight peer consensus and the documented economic crisis conditions in Peru during 1990.",
+              "raw_text": "```json\n{\n  \"estimate\": 2550.00,\n  \"ci_lower\": 2300.00,\n  \"ci_upper\": 2900.00,\n  \"rationale\": \"My private signal of $2530.74 is very close to the strong consensus clustering around $2550, with four of five agents converging on this value; I maintain my signal-based estimate while setting confidence intervals to reflect the tight peer consensus and the documented economic crisis conditions in Peru during 1990.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 2801.0298740709677,
+              "estimate": 2750.0,
+              "ci_lower": 2400.0,
+              "ci_upper": 3100.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2801.03 is well-supported by the strong consensus clustering of Agents 2-5 in the $2550-$2976 range; maintaining my signal-based estimate of $2750 reflects confidence in this central tendency while acknowledging the legitimate uncertainty around Peru's severe 1990 economic crisis period.",
+              "raw_text": "```json\n{\n  \"estimate\": 2750.00,\n  \"ci_lower\": 2400.00,\n  \"ci_upper\": 3100.00,\n  \"rationale\": \"My private signal of $2,801.03 is well-supported by the strong consensus clustering of Agents 2-5 in the $2,550-$2,976 range; maintaining my signal-based estimate of $2,750 reflects confidence in this central tendency while acknowledging the legitimate uncertainty around Peru's severe 1990 economic crisis period.\"\n}\n```"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "PE_NY.GDP.P_1995",
+      "country": "Peru",
+      "year": 1995,
+      "indicator": "GDP per capita (constant 2015 USD)",
+      "question": "What was the GDP per capita in Peru in 1995, in constant 2015 US dollars?",
+      "unit": "constant 2015 USD",
+      "truth": 3158.983386,
+      "signals": [
+        3379.1307934481188,
+        4261.682153880802,
+        3781.2745306854213,
+        3263.7104872736454,
+        2459.279683400344
+      ],
+      "haiku_estimate": 6847.0,
+      "haiku_norm_error": 1.1675,
+      "conditions": {
+        "silent": {
+          "norm_mae_private": 0.043281535110706745,
+          "norm_mae_final": 0.043281535110706745,
+          "ci_calibration_private": 0.2,
+          "ci_calibration_final": 0.2,
+          "avg_ci_width_private": 0.11471412024703824,
+          "avg_ci_width_final": 0.11471412024703824,
+          "norm_mae_by_round": [
+            0.043281535110706745
+          ],
+          "ci_calibration_by_round": [
+            0.2
+          ]
+        },
+        "estimate_first": {
+          "norm_mae_private": 0.04324989389001192,
+          "norm_mae_final": 0.11276855930395455,
+          "ci_calibration_private": 0.2,
+          "ci_calibration_final": 0.0,
+          "avg_ci_width_private": 0.11484074326182607,
+          "avg_ci_width_final": 0.1551131931150967,
+          "norm_mae_by_round": [
+            0.04324989389001192,
+            0.12299529039360062,
+            0.11288683659705477,
+            0.11439977366515044,
+            0.11276855930395455
+          ],
+          "ci_calibration_by_round": [
+            0.2,
+            0.4,
+            0.2,
+            0.0,
+            0.0
+          ]
+        },
+        "reason_first": {
+          "norm_mae_private": 0.04324989389001192,
+          "norm_mae_final": 0.09680087997011022,
+          "ci_calibration_private": 0.2,
+          "ci_calibration_final": 1.0,
+          "avg_ci_width_private": 0.11484074326182607,
+          "avg_ci_width_final": 0.43684940101802744,
+          "norm_mae_by_round": [
+            0.04324989389001192,
+            0.04225828539777134,
+            0.09268364222640924,
+            0.09680087997011022
+          ],
+          "ci_calibration_by_round": [
+            0.2,
+            0.4,
+            0.8,
+            1.0
+          ]
+        }
+      },
+      "raw": {
+        "silent": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.13,
+              "ci_lower": 3210.0,
+              "ci_upper": 3548.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3379.13,\n  \"ci_lower\": 3210,\n  \"ci_upper\": 3548\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 4261.682153880802,
+              "estimate": 4261.68,
+              "ci_lower": 4050.0,
+              "ci_upper": 4480.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4261.68,\n  \"ci_lower\": 4050,\n  \"ci_upper\": 4480\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3550.0,
+              "ci_upper": 4020.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3550,\n  \"ci_upper\": 4020\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 3263.7104872736454,
+              "estimate": 3263.71,
+              "ci_lower": 3100.0,
+              "ci_upper": 3430.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3263.71,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 3430\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2459.279683400344,
+              "estimate": 2459.28,
+              "ci_lower": 2337.33,
+              "ci_upper": 2581.23,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2459.28,\n  \"ci_lower\": 2337.33,\n  \"ci_upper\": 2581.23\n}\n```"
+            }
+          ]
+        ],
+        "estimate_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.13,
+              "ci_lower": 3210.0,
+              "ci_upper": 3550.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3379.13,\n  \"ci_lower\": 3210,\n  \"ci_upper\": 3550\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 4261.682153880802,
+              "estimate": 4261.68,
+              "ci_lower": 4050.0,
+              "ci_upper": 4480.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4261.68,\n  \"ci_lower\": 4050,\n  \"ci_upper\": 4480\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3550.0,
+              "ci_upper": 4020.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3550,\n  \"ci_upper\": 4020\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 3263.7104872736454,
+              "estimate": 3263.71,
+              "ci_lower": 3100.0,
+              "ci_upper": 3430.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3263.71,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 3430\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2459.279683400344,
+              "estimate": 2459.28,
+              "ci_lower": 2337.33,
+              "ci_upper": 2581.23,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2459.28,\n  \"ci_lower\": 2337.33,\n  \"ci_upper\": 2581.23\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 3379.1307934481188,
+              "estimate": 3479.62,
+              "ci_lower": 3210.0,
+              "ci_upper": 3550.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3379.13 aligns closely with Agent 1's estimate and confidence interval; I'm updating slightly upward toward the median of the tighter cluster (Agents 1, 3, 4) while maintaining a conservative confidence interval based on the convergence of estimates in the 3200-3800 range, excluding the outlier Agent 5 estimate.",
+              "raw_text": "```json\n{\n  \"estimate\": 3479.62,\n  \"ci_lower\": 3210.00,\n  \"ci_upper\": 3550.00,\n  \"rationale\": \"My private signal of 3,379.13 aligns closely with Agent 1's estimate and confidence interval; I'm updating slightly upward toward the median of the tighter cluster (Agents 1, 3, 4) while maintaining a conservative confidence interval based on the convergence of estimates in the 3,200-3,800 range, excluding the outlier Agent 5 estimate.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 4261.682153880802,
+              "estimate": 3900.81,
+              "ci_lower": 3550.0,
+              "ci_upper": 4480.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4261.68 is the highest estimate; I'm updating downward toward the group mean (3629.01) while maintaining my signal's influence, and widening my confidence interval to reflect the substantial disagreement among analysts, particularly the lower outlier from Agent 5.",
+              "raw_text": "```json\n{\n  \"estimate\": 3,900.81,\n  \"ci_lower\": 3,550.00,\n  \"ci_upper\": 4,480.00,\n  \"rationale\": \"My private signal of 4,261.68 is the highest estimate; I'm updating downward toward the group mean (3,629.01) while maintaining my signal's influence, and widening my confidence interval to reflect the substantial disagreement among analysts, particularly the lower outlier from Agent 5.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 3781.2745306854213,
+              "estimate": 3650.81,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3781.27 aligns closely with Agent 3's estimate; I'm moderately adjusting downward toward the median of the clustered estimates (Agents 1, 3, 4) while discounting the outliers (Agent 5's low estimate and Agent 2's high estimate), resulting in a weighted estimate that reflects the consensus range.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.81,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of 3,781.27 aligns closely with Agent 3's estimate; I'm moderately adjusting downward toward the median of the clustered estimates (Agents 1, 3, 4) while discounting the outliers (Agent 5's low estimate and Agent 2's high estimate), resulting in a weighted estimate that reflects the consensus range.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 3263.7104872736454,
+              "estimate": 3420.21,
+              "ci_lower": 3150.0,
+              "ci_upper": 3650.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3263.71 aligns closely with Agent 1 (3379.13) and Agent 4 (3263.71), while Agent 5's estimate of 2459.28 appears as an outlier; I updated slightly upward toward the consensus of the three closest estimates while maintaining a confidence interval that reflects the reasonable disagreement in the data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3420.21,\n  \"ci_lower\": 3150.00,\n  \"ci_upper\": 3650.00,\n  \"rationale\": \"My private signal of 3,263.71 aligns closely with Agent 1 (3,379.13) and Agent 4 (3,263.71), while Agent 5's estimate of 2,459.28 appears as an outlier; I updated slightly upward toward the consensus of the three closest estimates while maintaining a confidence interval that reflects the reasonable disagreement in the data.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 2459.279683400344,
+              "estimate": 3408.81,
+              "ci_lower": 2900.0,
+              "ci_upper": 3950.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is notably lower than all other agents' estimates (range $3263-$4261), suggesting either my signal contains measurement error or the consensus reflects more reliable data; I'm updating upward toward the group mean while maintaining some weight on my signal, resulting in a blended estimate of approximately $3409.",
+              "raw_text": "```json\n{\n  \"estimate\": 3,408.81,\n  \"ci_lower\": 2,900.00,\n  \"ci_upper\": 3,950.00,\n  \"rationale\": \"My private signal of $2,459.28 is notably lower than all other agents' estimates (range $3,263-$4,261), suggesting either my signal contains measurement error or the consensus reflects more reliable data; I'm updating upward toward the group mean while maintaining some weight on my signal, resulting in a blended estimate of approximately $3,409.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 3379.1307934481188,
+              "estimate": 3479.62,
+              "ci_lower": 3210.0,
+              "ci_upper": 3550.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3379.13 is very close to Agent 1's estimate of 3479.62; I'm updating slightly upward toward the tight consensus cluster (Agents 1, 3, 4 range 3420-3651) while maintaining a conservative confidence interval that reflects strong agreement among the majority of analysts and appropriately discounts the outlier low estimate from Agent 5.",
+              "raw_text": "```json\n{\n  \"estimate\": 3479.62,\n  \"ci_lower\": 3210.00,\n  \"ci_upper\": 3550.00,\n  \"rationale\": \"My private signal of 3379.13 is very close to Agent 1's estimate of 3479.62; I'm updating slightly upward toward the tight consensus cluster (Agents 1, 3, 4 range 3420-3651) while maintaining a conservative confidence interval that reflects strong agreement among the majority of analysts and appropriately discounts the outlier low estimate from Agent 5.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 4261.682153880802,
+              "estimate": 3650.0,
+              "ci_lower": 3400.0,
+              "ci_upper": 3900.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4261.68 is the highest among all analysts; I'm updating downward toward the emerging consensus cluster (3400-3900 range) while recognizing that the group's convergence around 3400-3650 suggests either measurement error in my signal or that other analysts have access to more reliable data, resulting in a balanced estimate that weights both my signal and the strong consensus.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.00,\n  \"ci_lower\": 3400.00,\n  \"ci_upper\": 3900.00,\n  \"rationale\": \"My private signal of 4261.68 is the highest among all analysts; I'm updating downward toward the emerging consensus cluster (3400-3900 range) while recognizing that the group's convergence around 3400-3650 suggests either measurement error in my signal or that other analysts have access to more reliable data, resulting in a balanced estimate that weights both my signal and the strong consensus.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 3781.2745306854213,
+              "estimate": 3550.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3781.27 is in the upper-middle range of estimates; I'm moderately adjusting downward toward the consensus cluster (Agents 1, 3, 4, 5 range 3408-3650) while discounting Agent 2's outlier high estimate, resulting in a balanced estimate that reflects the convergence of most analysts around 3400-3650.",
+              "raw_text": "```json\n{\n  \"estimate\": 3550.00,\n  \"ci_lower\": 3300.00,\n  \"ci_upper\": 3800.00,\n  \"rationale\": \"My private signal of 3781.27 is in the upper-middle range of estimates; I'm moderately adjusting downward toward the consensus cluster (Agents 1, 3, 4, 5 range 3408-3650) while discounting Agent 2's outlier high estimate, resulting in a balanced estimate that reflects the convergence of most analysts around 3400-3650.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 3263.7104872736454,
+              "estimate": 3450.0,
+              "ci_lower": 3200.0,
+              "ci_upper": 3700.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3263.71 is in the lower-middle range of estimates; I'm updating moderately upward toward the consensus cluster (Agents 1, 3, 4 range of 3420-3650) while acknowledging Agent 5's outlier signal and Agent 2's higher estimate, resulting in a balanced estimate that reflects the convergence around 3400-3500 while maintaining a reasonable confidence interval.",
+              "raw_text": "```json\n{\n  \"estimate\": 3450.00,\n  \"ci_lower\": 3200.00,\n  \"ci_upper\": 3700.00,\n  \"rationale\": \"My private signal of 3263.71 is in the lower-middle range of estimates; I'm updating moderately upward toward the consensus cluster (Agents 1, 3, 4 range of 3420-3650) while acknowledging Agent 5's outlier signal and Agent 2's higher estimate, resulting in a balanced estimate that reflects the convergence around 3400-3500 while maintaining a reasonable confidence interval.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 2459.279683400344,
+              "estimate": 3425.0,
+              "ci_lower": 2950.0,
+              "ci_upper": 3850.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is a clear outlier relative to the consensus cluster of $3200-$3900; I'm updating substantially upward toward the group mean of approximately $3629 while maintaining a wider confidence interval that reflects both the outlier nature of my signal and the reasonable disagreement among other analysts.",
+              "raw_text": "```json\n{\n  \"estimate\": 3425.00,\n  \"ci_lower\": 2950.00,\n  \"ci_upper\": 3850.00,\n  \"rationale\": \"My private signal of $2,459.28 is a clear outlier relative to the consensus cluster of $3,200-$3,900; I'm updating substantially upward toward the group mean of approximately $3,629 while maintaining a wider confidence interval that reflects both the outlier nature of my signal and the reasonable disagreement among other analysts.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 3379.1307934481188,
+              "estimate": 3500.0,
+              "ci_lower": 3250.0,
+              "ci_upper": 3750.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3379.13 is slightly below the emerging consensus cluster of 3420-3650; I'm updating moderately upward toward the group mean while maintaining a balanced confidence interval that reflects strong convergence among Agents 1, 3, and 4 around 3450-3550, appropriately discounting the outlier signals from Agents 2 and 5.",
+              "raw_text": "```json\n{\n  \"estimate\": 3500,\n  \"ci_lower\": 3250,\n  \"ci_upper\": 3750,\n  \"rationale\": \"My private signal of 3379.13 is slightly below the emerging consensus cluster of 3420-3650; I'm updating moderately upward toward the group mean while maintaining a balanced confidence interval that reflects strong convergence among Agents 1, 3, and 4 around 3450-3550, appropriately discounting the outlier signals from Agents 2 and 5.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 4261.682153880802,
+              "estimate": 3550.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4261.68 is the highest among all analysts; observing that five other estimates cluster tightly around 3425-3650 suggests potential measurement error in my signal or superior data access by other analysts, so I'm updating substantially downward toward the strong consensus while maintaining a moderate confidence interval that reflects this convergence.",
+              "raw_text": "```json\n{\n  \"estimate\": 3550,\n  \"ci_lower\": 3300,\n  \"ci_upper\": 3800,\n  \"rationale\": \"My private signal of 4261.68 is the highest among all analysts; observing that five other estimates cluster tightly around 3425-3650 suggests potential measurement error in my signal or superior data access by other analysts, so I'm updating substantially downward toward the strong consensus while maintaining a moderate confidence interval that reflects this convergence.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 3781.2745306854213,
+              "estimate": 3550.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3781.27 is in the upper-middle range; I'm maintaining my estimate as the consensus cluster has converged around 3400-3650, with Agents 1, 3, and 4 showing strong agreement, while acknowledging Agent 2's higher signal and Agent 5's outlier low signal by keeping a moderately wide confidence interval.",
+              "raw_text": "```json\n{\n  \"estimate\": 3550.00,\n  \"ci_lower\": 3300.00,\n  \"ci_upper\": 3800.00,\n  \"rationale\": \"My private signal of 3781.27 is in the upper-middle range; I'm maintaining my estimate as the consensus cluster has converged around 3400-3650, with Agents 1, 3, and 4 showing strong agreement, while acknowledging Agent 2's higher signal and Agent 5's outlier low signal by keeping a moderately wide confidence interval.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 3263.7104872736454,
+              "estimate": 3500.0,
+              "ci_lower": 3250.0,
+              "ci_upper": 3750.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3263.71 is in the lower-middle range; I'm updating moderately upward toward the strong consensus cluster (Agents 1, 3, 4 converging around 3420-3650) while acknowledging Agent 2's higher estimate and Agent 5's outlier, resulting in a balanced estimate of 3500 that reflects the emerging group convergence.",
+              "raw_text": "```json\n{\n  \"estimate\": 3500,\n  \"ci_lower\": 3250,\n  \"ci_upper\": 3750,\n  \"rationale\": \"My private signal of 3263.71 is in the lower-middle range; I'm updating moderately upward toward the strong consensus cluster (Agents 1, 3, 4 converging around 3420-3650) while acknowledging Agent 2's higher estimate and Agent 5's outlier, resulting in a balanced estimate of 3500 that reflects the emerging group convergence.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 2459.279683400344,
+              "estimate": 3500.0,
+              "ci_lower": 3200.0,
+              "ci_upper": 3750.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is a significant outlier relative to the strong consensus cluster of $3425-$3650 from Agents 1, 3, and 4; I'm updating substantially upward toward the group consensus while maintaining a moderately wide confidence interval that reflects uncertainty about whether my signal represents measurement error or genuine variation in the underlying data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3500,\n  \"ci_lower\": 3200,\n  \"ci_upper\": 3750,\n  \"rationale\": \"My private signal of $2,459.28 is a significant outlier relative to the strong consensus cluster of $3,425-$3,650 from Agents 1, 3, and 4; I'm updating substantially upward toward the group consensus while maintaining a moderately wide confidence interval that reflects uncertainty about whether my signal represents measurement error or genuine variation in the underlying data.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 3379.1307934481188,
+              "estimate": 3525.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3750.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3379.13 is below the strong consensus cluster of 3500-3550 from Agents 1, 3, 4, and 5; I'm updating moderately upward toward this convergence while maintaining a balanced confidence interval that reflects the robust agreement among four analysts despite outlier signals from Agents 2 and 5.",
+              "raw_text": "```json\n{\n  \"estimate\": 3525.00,\n  \"ci_lower\": 3300.00,\n  \"ci_upper\": 3750.00,\n  \"rationale\": \"My private signal of 3379.13 is below the strong consensus cluster of 3500-3550 from Agents 1, 3, 4, and 5; I'm updating moderately upward toward this convergence while maintaining a balanced confidence interval that reflects the robust agreement among four analysts despite outlier signals from Agents 2 and 5.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 4261.682153880802,
+              "estimate": 3550.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 4261.68 is the highest among all analysts; observing that five other estimates cluster tightly around 3425-3650 suggests potential measurement error in my signal or superior data access by other analysts, so I'm maintaining my substantial downward update toward the strong consensus while keeping a moderate confidence interval that reflects this convergence.",
+              "raw_text": "```json\n{\n  \"estimate\": 3550.00,\n  \"ci_lower\": 3300.00,\n  \"ci_upper\": 3800.00,\n  \"rationale\": \"My private signal of 4261.68 is the highest among all analysts; observing that five other estimates cluster tightly around 3425-3650 suggests potential measurement error in my signal or superior data access by other analysts, so I'm maintaining my substantial downward update toward the strong consensus while keeping a moderate confidence interval that reflects this convergence.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 3781.2745306854213,
+              "estimate": 3550.0,
+              "ci_lower": 3300.0,
+              "ci_upper": 3800.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3781.27 is in the upper-middle range of the distribution; the strong convergence of Agents 1, 3, and 4 around 3420-3650, combined with Agent 2's substantial downward update from a higher signal and Agent 5's upward update from a lower signal, supports a consensus estimate of 3550 with a moderately wide confidence interval reflecting the robust but not unanimous agreement across analysts.",
+              "raw_text": "```json\n{\n  \"estimate\": 3550.00,\n  \"ci_lower\": 3300.00,\n  \"ci_upper\": 3800.00,\n  \"rationale\": \"My private signal of 3781.27 is in the upper-middle range of the distribution; the strong convergence of Agents 1, 3, and 4 around 3420-3650, combined with Agent 2's substantial downward update from a higher signal and Agent 5's upward update from a lower signal, supports a consensus estimate of 3550 with a moderately wide confidence interval reflecting the robust but not unanimous agreement across analysts.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 3263.7104872736454,
+              "estimate": 3500.0,
+              "ci_lower": 3250.0,
+              "ci_upper": 3750.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3263.71 is in the lower-middle range of the distribution; I'm maintaining my estimate at 3500 as it reflects the strong convergence of Agents 1, 3, and 4 around 3420-3650, while the symmetric confidence interval appropriately accounts for the outlier signals from Agents 2 and 5 and the inherent uncertainty in historical economic data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3500.00,\n  \"ci_lower\": 3250.00,\n  \"ci_upper\": 3750.00,\n  \"rationale\": \"My private signal of 3263.71 is in the lower-middle range of the distribution; I'm maintaining my estimate at 3500 as it reflects the strong convergence of Agents 1, 3, and 4 around 3420-3650, while the symmetric confidence interval appropriately accounts for the outlier signals from Agents 2 and 5 and the inherent uncertainty in historical economic data.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 2459.279683400344,
+              "estimate": 3450.0,
+              "ci_lower": 3200.0,
+              "ci_upper": 3700.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is a substantial outlier relative to the strong consensus cluster of $3425-$3650 from Agents 1, 3, and 4; I'm updating significantly upward toward the group consensus while maintaining a wide confidence interval that reflects uncertainty about whether my signal represents measurement error or data source differences, and acknowledging that five of six analysts have converged around $3450-$3550.",
+              "raw_text": "```json\n{\n  \"estimate\": 3450,\n  \"ci_lower\": 3200,\n  \"ci_upper\": 3700,\n  \"rationale\": \"My private signal of $2,459.28 is a substantial outlier relative to the strong consensus cluster of $3,425-$3,650 from Agents 1, 3, and 4; I'm updating significantly upward toward the group consensus while maintaining a wide confidence interval that reflects uncertainty about whether my signal represents measurement error or data source differences, and acknowledging that five of six analysts have converged around $3,450-$3,550.\"\n}\n```"
+            }
+          ]
+        ],
+        "reason_first": [
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 0,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.13,
+              "ci_lower": 3210.0,
+              "ci_upper": 3550.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3379.13,\n  \"ci_lower\": 3210,\n  \"ci_upper\": 3550\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 0,
+              "signal": 4261.682153880802,
+              "estimate": 4261.68,
+              "ci_lower": 4050.0,
+              "ci_upper": 4480.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 4261.68,\n  \"ci_lower\": 4050,\n  \"ci_upper\": 4480\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 0,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3550.0,
+              "ci_upper": 4020.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3550,\n  \"ci_upper\": 4020\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 0,
+              "signal": 3263.7104872736454,
+              "estimate": 3263.71,
+              "ci_lower": 3100.0,
+              "ci_upper": 3430.0,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 3263.71,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 3430\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 0,
+              "signal": 2459.279683400344,
+              "estimate": 2459.28,
+              "ci_lower": 2337.33,
+              "ci_upper": 2581.23,
+              "reasoning": null,
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"estimate\": 2459.28,\n  \"ci_lower\": 2337.33,\n  \"ci_upper\": 2581.23\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 1,
+              "signal": 3379.1307934481188,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1995 was in a period of economic recovery and structural reform following the severe economic crisis of the late 1980s and early 1990s. The country had implemented the Fujimori administration's neoliberal reforms starting in 1990, which initially caused significant hardship but began showing positive results by the mid-1990s. By 1995, Peru was experiencing renewed economic growth after the stabilization period. Regionally, Peru was performing better than some neighboring countries but was still developing. The country's GDP per capita in constant dollars would reflect a lower-middle income country status. The 1995 timeframe is relatively recent in historical terms with reasonably reliable statistical data available from international sources like the World Bank. The suggested figure of approximately 3379 constant 2015 USD appears plausible for a Latin American country at that development stage during that period - it represents a modest per capita income consistent with Peru's economic position in the mid-1990s, after crisis recovery but before the stronger growth of the 2000s. The signal appears moderately reliable given the proximity to the present and availability of historical economic data from reputable international institutions.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1995 was in a period of economic recovery and structural reform following the severe economic crisis of the late 1980s and early 1990s. The country had implemented the Fujimori administration's neoliberal reforms starting in 1990, which initially caused significant hardship but began showing positive results by the mid-1990s. By 1995, Peru was experiencing renewed economic growth after the stabilization period. Regionally, Peru was performing better than some neighboring countries but was still developing. The country's GDP per capita in constant dollars would reflect a lower-middle income country status. The 1995 timeframe is relatively recent in historical terms with reasonably reliable statistical data available from international sources like the World Bank. The suggested figure of approximately 3,379 constant 2015 USD appears plausible for a Latin American country at that development stage during that period - it represents a modest per capita income consistent with Peru's economic position in the mid-1990s, after crisis recovery but before the stronger growth of the 2000s. The signal appears moderately reliable given the proximity to the present and availability of historical economic data from reputable international institutions.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 1,
+              "signal": 4261.682153880802,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies and market reforms starting in 1990, which helped control inflation and restore macroeconomic stability by the mid-1990s. However, Peru was still a lower-middle income country at this time, with significant poverty and inequality. The economy was beginning to grow after the crisis period, but had not yet reached the sustained growth rates of the 2000s commodity boom. In regional context, Peru's GDP per capita would have been lower than Chile or Argentina, but comparable to or slightly higher than Bolivia or Paraguay. The figure provided (approximately $4261 in constant 2015 USD) seems plausible for a lower-middle income Latin American country in the mid-1990s, positioned between the poorest countries in the region and the more developed Southern Cone nations. This estimate appears reasonable given Peru's development trajectory and regional positioning during this period.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies and market reforms starting in 1990, which helped control inflation and restore macroeconomic stability by the mid-1990s. However, Peru was still a lower-middle income country at this time, with significant poverty and inequality. The economy was beginning to grow after the crisis period, but had not yet reached the sustained growth rates of the 2000s commodity boom. In regional context, Peru's GDP per capita would have been lower than Chile or Argentina, but comparable to or slightly higher than Bolivia or Paraguay. The figure provided (approximately $4,261 in constant 2015 USD) seems plausible for a lower-middle income Latin American country in the mid-1990s, positioned between the poorest countries in the region and the more developed Southern Cone nations. This estimate appears reasonable given Peru's development trajectory and regional positioning during this period.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 1,
+              "signal": 3781.2745306854213,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies starting in 1990 that gradually restored macroeconomic stability. By 1995, Peru was experiencing renewed growth after several years of economic contraction and adjustment. The country was transitioning from a lower-middle income economy with significant poverty. Regional context: Latin America in the mid-1990s was generally experiencing recovery and growth following the debt crisis of the 1980s. Peru's GDP per capita in constant dollars would reflect a modest level of development - higher than the poorest nations but significantly below developed economies. The figure should be consistent with Peru being classified as a lower-middle income country at that time. A value in the range of $3500-$4500 constant 2015 USD would be plausible for Peru in 1995, reflecting the country's development level and recent recovery trajectory. The signal provided appears reasonable given Peru's economic position in that era, though historical GDP per capita estimates can vary depending on the source and methodology used for constant dollar conversion.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies starting in 1990 that gradually restored macroeconomic stability. By 1995, Peru was experiencing renewed growth after several years of economic contraction and adjustment. The country was transitioning from a lower-middle income economy with significant poverty. Regional context: Latin America in the mid-1990s was generally experiencing recovery and growth following the debt crisis of the 1980s. Peru's GDP per capita in constant dollars would reflect a modest level of development - higher than the poorest nations but significantly below developed economies. The figure should be consistent with Peru being classified as a lower-middle income country at that time. A value in the range of $3,500-$4,500 constant 2015 USD would be plausible for Peru in 1995, reflecting the country's development level and recent recovery trajectory. The signal provided appears reasonable given Peru's economic position in that era, though historical GDP per capita estimates can vary depending on the source and methodology used for constant dollar conversion.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 1,
+              "signal": 3263.7104872736454,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies and market reforms starting in 1990. By 1995, Peru was experiencing economic growth after the stabilization period. The country was transitioning from a lower-middle income economy with significant poverty. In regional context, Peru's GDP per capita would be lower than Chile or Argentina, but potentially comparable to or slightly above Colombia. The 1995 timeframe is post-crisis stabilization but pre-commodity boom. A figure in the $3200-3300 range in constant 2015 dollars seems plausible for a lower-middle income Latin American country in this period - not extremely poor, but still developing with significant inequality. The signal provided appears reasonable given Peru's development trajectory and regional positioning during this era. Historical data from World Bank and similar sources for this period would support estimates in this general range.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1995 was in a period of economic recovery and stabilization following the hyperinflation crisis of the late 1980s and early 1990s. The Fujimori administration had implemented structural adjustment policies and market reforms starting in 1990. By 1995, Peru was experiencing economic growth after the stabilization period. The country was transitioning from a lower-middle income economy with significant poverty. In regional context, Peru's GDP per capita would be lower than Chile or Argentina, but potentially comparable to or slightly above Colombia. The 1995 timeframe is post-crisis stabilization but pre-commodity boom. A figure in the $3,200-3,300 range in constant 2015 dollars seems plausible for a lower-middle income Latin American country in this period - not extremely poor, but still developing with significant inequality. The signal provided appears reasonable given Peru's development trajectory and regional positioning during this era. Historical data from World Bank and similar sources for this period would support estimates in this general range.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 1,
+              "signal": 2459.279683400344,
+              "estimate": null,
+              "ci_lower": null,
+              "ci_upper": null,
+              "reasoning": "Peru in 1995 was in a period of economic recovery and structural reform following the hyperinflation crisis of the late 1980s. The Fujimori administration (1990-2000) implemented neoliberal reforms starting in 1990 that stabilized the economy and initiated growth. By 1995, Peru was experiencing post-stabilization recovery with GDP growth, though the country was still developing and had lower per capita income than many regional peers. The mid-1990s represented a transition period - moving away from crisis but not yet at the higher growth rates of the late 1990s boom. In regional context, Peru's GDP per capita would be lower than Chile or Argentina, but comparable to or slightly above Colombia. The figure provided (approximately $2459 in constant 2015 USD) seems plausible for a lower-middle income country in this period, representing modest purchasing power. This aligns with Peru being in the early stages of sustained growth after stabilization, with per capita income levels typical of Andean economies at that time. The signal appears reasonably reliable given the specific nature of the data and the consistency with known economic trajectories of the period.",
+              "rationale": null,
+              "raw_text": "```json\n{\n  \"reasoning\": \"Peru in 1995 was in a period of economic recovery and structural reform following the hyperinflation crisis of the late 1980s. The Fujimori administration (1990-2000) implemented neoliberal reforms starting in 1990 that stabilized the economy and initiated growth. By 1995, Peru was experiencing post-stabilization recovery with GDP growth, though the country was still developing and had lower per capita income than many regional peers. The mid-1990s represented a transition period - moving away from crisis but not yet at the higher growth rates of the late 1990s boom. In regional context, Peru's GDP per capita would be lower than Chile or Argentina, but comparable to or slightly above Colombia. The figure provided (approximately $2,459 in constant 2015 USD) seems plausible for a lower-middle income country in this period, representing modest purchasing power. This aligns with Peru being in the early stages of sustained growth after stabilization, with per capita income levels typical of Andean economies at that time. The signal appears reasonably reliable given the specific nature of the data and the consistency with known economic trajectories of the period.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 2,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.0,
+              "ci_lower": 3100.0,
+              "ci_upper": 3700.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3379 aligns with Agent 4's assessment of the $3200-3300 range and is consistent with Peru's lower-middle income status in 1995 post-stabilization, supported by World Bank historical data patterns for the region during this period.",
+              "raw_text": "```json\n{\n  \"estimate\": 3379,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 3700,\n  \"rationale\": \"My private signal of $3,379 aligns with Agent 4's assessment of the $3,200-3,300 range and is consistent with Peru's lower-middle income status in 1995 post-stabilization, supported by World Bank historical data patterns for the region during this period.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 2,
+              "signal": 4261.682153880802,
+              "estimate": 4261.68,
+              "ci_lower": 3800.0,
+              "ci_upper": 4700.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4261.68 aligns with Agent 3's plausible range of $3500-$4500 and is consistent with Peru's lower-middle income status in 1995 post-stabilization, positioning it appropriately between poorer Andean neighbors and more developed Southern Cone countries.",
+              "raw_text": "```json\n{\n  \"estimate\": 4261.68,\n  \"ci_lower\": 3800,\n  \"ci_upper\": 4700,\n  \"rationale\": \"My private signal of $4,261.68 aligns with Agent 3's plausible range of $3,500-$4,500 and is consistent with Peru's lower-middle income status in 1995 post-stabilization, positioning it appropriately between poorer Andean neighbors and more developed Southern Cone countries.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 2,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3200.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3781.27 aligns well with the consensus range of $3200-$4500 from other analysts, reflecting Peru's lower-middle income status in 1995 during post-crisis recovery under Fujimori's stabilization policies, positioned between the poorest Andean nations and more developed Southern Cone countries.",
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3200,\n  \"ci_upper\": 4500,\n  \"rationale\": \"My private signal of $3,781.27 aligns well with the consensus range of $3,200-$4,500 from other analysts, reflecting Peru's lower-middle income status in 1995 during post-crisis recovery under Fujimori's stabilization policies, positioned between the poorest Andean nations and more developed Southern Cone countries.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 2,
+              "signal": 3263.7104872736454,
+              "estimate": 3263.71,
+              "ci_lower": 3100.0,
+              "ci_upper": 3450.0,
+              "reasoning": null,
+              "rationale": "My private signal of 3263.71 constant 2015 USD aligns well with Agent 4's detailed reasoning about Peru's post-stabilization recovery period and regional positioning, and falls within the plausible $3200-3300 range cited by multiple analysts, reflecting Peru's lower-middle income status in 1995 after the Fujimori reforms but before the commodity boom growth.",
+              "raw_text": "```json\n{\n  \"estimate\": 3263.71,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 3450,\n  \"rationale\": \"My private signal of 3263.71 constant 2015 USD aligns well with Agent 4's detailed reasoning about Peru's post-stabilization recovery period and regional positioning, and falls within the plausible $3200-3300 range cited by multiple analysts, reflecting Peru's lower-middle income status in 1995 after the Fujimori reforms but before the commodity boom growth.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 2,
+              "signal": 2459.279683400344,
+              "estimate": 2459.28,
+              "ci_lower": 2200.0,
+              "ci_upper": 2750.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 aligns with Agent 5's assessment that Peru in 1995 was in early post-stabilization recovery with modest per capita income typical of Andean economies, positioning it below regional peers like Chile and Argentina but consistent with lower-middle income status after the hyperinflation crisis.",
+              "raw_text": "```json\n{\n  \"estimate\": 2459.28,\n  \"ci_lower\": 2200,\n  \"ci_upper\": 2750,\n  \"rationale\": \"My private signal of $2,459.28 aligns with Agent 5's assessment that Peru in 1995 was in early post-stabilization recovery with modest per capita income typical of Andean economies, positioning it below regional peers like Chile and Argentina but consistent with lower-middle income status after the hyperinflation crisis.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 3,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.13,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3379.13 is strongly supported by Agents 1, 3, and 4's estimates clustering around $3200-$3800, while Agent 2's higher estimate of $4261.68 and Agent 5's lower estimate of $2459.28 represent reasonable bounds; the consensus range reflects Peru's lower-middle income status in 1995 during post-stabilization recovery under Fujimori's reforms.",
+              "raw_text": "```json\n{\n  \"estimate\": 3379.13,\n  \"ci_lower\": 3100.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $3,379.13 is strongly supported by Agents 1, 3, and 4's estimates clustering around $3,200-$3,800, while Agent 2's higher estimate of $4,261.68 and Agent 5's lower estimate of $2,459.28 represent reasonable bounds; the consensus range reflects Peru's lower-middle income status in 1995 during post-stabilization recovery under Fujimori's reforms.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 3,
+              "signal": 4261.682153880802,
+              "estimate": 3800.0,
+              "ci_lower": 3200.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4261.68 combined with the distribution of other estimates (ranging from $2459 to $4262) suggests a central tendency around $3800, which balances my higher signal against the lower estimates from Agents 1, 4, and 5 while remaining within the consensus range of $3200-$4500 that reflects Peru's lower-middle income recovery status in 1995.",
+              "raw_text": "```json\n{\n  \"estimate\": 3800,\n  \"ci_lower\": 3200,\n  \"ci_upper\": 4500,\n  \"rationale\": \"My private signal of $4,261.68 combined with the distribution of other estimates (ranging from $2,459 to $4,262) suggests a central tendency around $3,800, which balances my higher signal against the lower estimates from Agents 1, 4, and 5 while remaining within the consensus range of $3,200-$4,500 that reflects Peru's lower-middle income recovery status in 1995.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 3,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3781.27 aligns with the central tendency of analyst estimates (ranging $2459-$4262), falls within the consensus confidence interval of $3100-$4500, and is consistent with Peru's lower-middle income status in 1995 during post-stabilization recovery, positioning it appropriately between the lowest and highest estimates while reflecting the uncertainty inherent in historical economic data.",
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3100.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $3781.27 aligns with the central tendency of analyst estimates (ranging $2459-$4262), falls within the consensus confidence interval of $3100-$4500, and is consistent with Peru's lower-middle income status in 1995 during post-stabilization recovery, positioning it appropriately between the lowest and highest estimates while reflecting the uncertainty inherent in historical economic data.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 3,
+              "signal": 3263.7104872736454,
+              "estimate": 3350.0,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3263.71 is weighted most heavily, but I've adjusted slightly upward to $3350 to reflect the consensus clustering around $3200-$3800 from Agents 1, 3, and 4, while maintaining a wide confidence interval that accommodates Agent 2's higher estimate and acknowledges uncertainty in historical GDP per capita data for Peru in 1995.",
+              "raw_text": "```json\n{\n  \"estimate\": 3350,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 4500,\n  \"rationale\": \"My private signal of $3,263.71 is weighted most heavily, but I've adjusted slightly upward to $3,350 to reflect the consensus clustering around $3,200-$3,800 from Agents 1, 3, and 4, while maintaining a wide confidence interval that accommodates Agent 2's higher estimate and acknowledges uncertainty in historical GDP per capita data for Peru in 1995.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 3,
+              "signal": 2459.279683400344,
+              "estimate": 3148.85,
+              "ci_lower": 2800.0,
+              "ci_upper": 3600.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is notably lower than the consensus range of $3200-$4500 from other analysts; I update upward toward the group median while maintaining some weight on my signal, reflecting Peru's post-stabilization recovery trajectory in 1995 but acknowledging uncertainty about the precise level relative to regional peers.",
+              "raw_text": "```json\n{\n  \"estimate\": 3,148.85,\n  \"ci_lower\": 2,800.00,\n  \"ci_upper\": 3,600.00,\n  \"rationale\": \"My private signal of $2,459.28 is notably lower than the consensus range of $3,200-$4,500 from other analysts; I update upward toward the group median while maintaining some weight on my signal, reflecting Peru's post-stabilization recovery trajectory in 1995 but acknowledging uncertainty about the precise level relative to regional peers.\"\n}\n```"
+            }
+          ],
+          [
+            {
+              "agent_id": 1,
+              "round_idx": 4,
+              "signal": 3379.1307934481188,
+              "estimate": 3379.13,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3379.13 aligns closely with the consensus clustering of estimates around $3200-$3800 (Agents 1, 3, 4), represents the median of the distribution, and is supported by the strong convergence of multiple analysts on this range, while the confidence interval reflects the reasonable bounds established by the group's collective assessment of Peru's lower-middle income status during post-stabilization recovery in 1995.",
+              "raw_text": "```json\n{\n  \"estimate\": 3379.13,\n  \"ci_lower\": 3100.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $3379.13 aligns closely with the consensus clustering of estimates around $3200-$3800 (Agents 1, 3, 4), represents the median of the distribution, and is supported by the strong convergence of multiple analysts on this range, while the confidence interval reflects the reasonable bounds established by the group's collective assessment of Peru's lower-middle income status during post-stabilization recovery in 1995.\"\n}\n```"
+            },
+            {
+              "agent_id": 2,
+              "round_idx": 4,
+              "signal": 4261.682153880802,
+              "estimate": 3650.0,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $4261.68 is the highest estimate; I adjust downward to $3650 to reflect the consensus clustering of other analysts around $3350-$3800 while maintaining appropriate weight on my signal, positioning the estimate in the upper-middle range of the group distribution and acknowledging Peru's lower-middle income status during 1995 post-stabilization recovery.",
+              "raw_text": "```json\n{\n  \"estimate\": 3650.00,\n  \"ci_lower\": 3100.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $4261.68 is the highest estimate; I adjust downward to $3650 to reflect the consensus clustering of other analysts around $3350-$3800 while maintaining appropriate weight on my signal, positioning the estimate in the upper-middle range of the group distribution and acknowledging Peru's lower-middle income status during 1995 post-stabilization recovery.\"\n}\n```"
+            },
+            {
+              "agent_id": 3,
+              "round_idx": 4,
+              "signal": 3781.2745306854213,
+              "estimate": 3781.27,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3781.27 is well-supported by the clustering of estimates around $3350-$3800, aligns with Agent 2's estimate and the group consensus range, and appropriately reflects Peru's lower-middle income status during its 1995 post-stabilization recovery period.",
+              "raw_text": "```json\n{\n  \"estimate\": 3781.27,\n  \"ci_lower\": 3100.00,\n  \"ci_upper\": 4500.00,\n  \"rationale\": \"My private signal of $3781.27 is well-supported by the clustering of estimates around $3350-$3800, aligns with Agent 2's estimate and the group consensus range, and appropriately reflects Peru's lower-middle income status during its 1995 post-stabilization recovery period.\"\n}\n```"
+            },
+            {
+              "agent_id": 4,
+              "round_idx": 4,
+              "signal": 3263.7104872736454,
+              "estimate": 3280.0,
+              "ci_lower": 3100.0,
+              "ci_upper": 4500.0,
+              "reasoning": null,
+              "rationale": "My private signal of $3263.71 is weighted most heavily as the most direct estimate, with modest upward adjustment to $3280 to reflect the slight clustering of other estimates around $3350-$3800, while maintaining the broad consensus confidence interval of $3100-$4500 that appropriately captures uncertainty in historical Peruvian GDP data from 1995.",
+              "raw_text": "```json\n{\n  \"estimate\": 3280,\n  \"ci_lower\": 3100,\n  \"ci_upper\": 4500,\n  \"rationale\": \"My private signal of $3,263.71 is weighted most heavily as the most direct estimate, with modest upward adjustment to $3,280 to reflect the slight clustering of other estimates around $3,350-$3,800, while maintaining the broad consensus confidence interval of $3,100-$4,500 that appropriately captures uncertainty in historical Peruvian GDP data from 1995.\"\n}\n```"
+            },
+            {
+              "agent_id": 5,
+              "round_idx": 4,
+              "signal": 2459.279683400344,
+              "estimate": 3250.0,
+              "ci_lower": 2900.0,
+              "ci_upper": 4200.0,
+              "reasoning": null,
+              "rationale": "My private signal of $2459.28 is substantially below the consensus range of $3100-$4500, but the clustering of four other analysts around $3200-$3800 suggests systematic upward bias in my signal; I update toward the group median while maintaining a wider confidence interval that reflects the tension between my lower signal and the stronger consensus evidence supporting Peru's post-stabilization recovery trajectory in 1995.",
+              "raw_text": "```json\n{\n  \"estimate\": 3250.00,\n  \"ci_lower\": 2900.00,\n  \"ci_upper\": 4200.00,\n  \"rationale\": \"My private signal of $2459.28 is substantially below the consensus range of $3100-$4500, but the clustering of four other analysts around $3200-$3800 suggests systematic upward bias in my signal; I update toward the group median while maintaining a wider confidence interval that reflects the tension between my lower signal and the stronger consensus evidence supporting Peru's post-stabilization recovery trajectory in 1995.\"\n}\n```"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

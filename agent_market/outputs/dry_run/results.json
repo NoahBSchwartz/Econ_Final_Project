@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "num_questions": 2,
+    "avg_mae_round1_simple_avg": 109049.35714285634,
+    "avg_mae_round3_weighted_avg": 431764.82548009366,
+    "avg_mae_best_agent_hindsight": 250025.0,
+    "avg_variance_round1": 4838054161971.674,
+    "avg_variance_round3": 624453719746.2246,
+    "num_herd_events": 2,
+    "avg_mae_herd_events": 431764.82548009366,
+    "avg_mae_non_herd_events": null,
+    "regret_curve": [
+      363261.2757142857,
+      363479.6509601873
+    ]
+  },
+  "results": [
+    {
+      "question_id": "q1",
+      "question": "What was the population of the Ottoman Empire in 1800?",
+      "unit": "people",
+      "truth": 25500000.0,
+      "signals": [
+        24195010.528917238,
+        28108300.713834222,
+        24346909.559606165,
+        23893151.046110954,
+        20756907.229353886,
+        24412160.06815186,
+        31170778.643030234
+      ],
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "estimate": 24195011.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 24195011,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "estimate": 28108301.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 28108301,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "estimate": 24350000.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 24350000,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "estimate": 23893151.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 23893151,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 1,
+            "estimate": 20756907.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 20756907,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 1,
+            "estimate": 24500000.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 24500000,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 1,
+            "estimate": 31170779.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 31170779,\n  \"confidence\": 8\n}"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "estimate": 24195011.0,
+            "confidence": 8,
+            "rationale": "My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.",
+            "raw_text": "{\n  \"estimate\": 24,195,011,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "estimate": 25000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.",
+            "raw_text": "{\n  \"estimate\": 25,000,000,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.\"\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "estimate": 24350000.0,
+            "confidence": 8,
+            "rationale": "My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.",
+            "raw_text": "{\n  \"estimate\": 24,350,000,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.\"\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "estimate": 24500000.0,
+            "confidence": 8,
+            "rationale": "The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.",
+            "raw_text": "{\n  \"estimate\": 24,500,000,\n  \"confidence\": 8,\n  \"rationale\": \"The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.\"\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 2,
+            "estimate": 23000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my original estimate to 23000000 people, which falls within the range of the other estimates.",
+            "raw_text": "{\n  \"estimate\": 23,000,000,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my original estimate to 23,000,000 people, which falls within the range of the other estimates.\"\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 2,
+            "estimate": 24412160.07,
+            "confidence": 8,
+            "rationale": "My original private signal is close to the other estimates, so I will preserve my independent judgment.",
+            "raw_text": "{\n  \"estimate\": 24,412,160.07,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal is close to the other estimates, so I will preserve my independent judgment.\"\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 2,
+            "estimate": 27000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal.",
+            "raw_text": "{\n  \"estimate\": 27,000,000,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal.\"\n}"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "estimate": 24195011.0,
+            "confidence": 8,
+            "rationale": "My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.",
+            "raw_text": "{\n  \"estimate\": 24195011.00,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "estimate": 25000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.",
+            "raw_text": "{\n  \"estimate\": 25,000,000.00,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.\"\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "estimate": 24350000.0,
+            "confidence": 8,
+            "rationale": "My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.",
+            "raw_text": "{\n  \"estimate\": 24350000,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.\"\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "estimate": 24500000.0,
+            "confidence": 8,
+            "rationale": "The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.",
+            "raw_text": "{\n  \"estimate\": 24500000,\n  \"confidence\": 8,\n  \"rationale\": \"The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.\"\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 3,
+            "estimate": 23000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my original estimate to 23000000 people, which falls within the range of the other estimates.",
+            "raw_text": "{\n  \"estimate\": 23000000,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my original estimate to 23000000 people, which falls within the range of the other estimates.\"\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 3,
+            "estimate": 24412160.07,
+            "confidence": 8,
+            "rationale": "My original private signal is close to the other estimates, so I will preserve my independent judgment.",
+            "raw_text": "{\n  \"estimate\": 24412160.07,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal is close to the other estimates, so I will preserve my independent judgment.\"\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 3,
+            "estimate": 27000000.0,
+            "confidence": 8,
+            "rationale": "After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal.",
+            "raw_text": "{\n  \"estimate\": 27000000,\n  \"confidence\": 8,\n  \"rationale\": \"After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal.\"\n}"
+          }
+        ]
+      },
+      "boards": {
+        "round1": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=8\nAgent 2: estimate=28,108,301.00, confidence=8\nAgent 3: estimate=24,350,000.00, confidence=8\nAgent 4: estimate=23,893,151.00, confidence=8\nAgent 5: estimate=20,756,907.00, confidence=8\nAgent 6: estimate=24,500,000.00, confidence=8\nAgent 7: estimate=31,170,779.00, confidence=8",
+        "round2": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=8, rationale=My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.\nAgent 2: estimate=25,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.\nAgent 3: estimate=24,350,000.00, confidence=8, rationale=My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.\nAgent 4: estimate=24,500,000.00, confidence=8, rationale=The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.\nAgent 5: estimate=23,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my original estimate to 23000000 people, which falls within the range of the other estimates.\nAgent 6: estimate=24,412,160.07, confidence=8, rationale=My original private signal is close to the other estimates, so I will preserve my independent judgment.\nAgent 7: estimate=27,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal.",
+        "round3": "Question: What was the population of the Ottoman Empire in 1800?\nUnit: people\nAgent 1: estimate=24,195,011.00, confidence=8, rationale=My original private signal is very close to the other estimates, so I will preserve my independent judgment and keep my original estimate.\nAgent 2: estimate=25,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my estimate to the midpoint of the range, while maintaining a high confidence level.\nAgent 3: estimate=24,350,000.00, confidence=8, rationale=My original private signal was close to the other estimates, so I have high confidence in my estimate and have not significantly updated it.\nAgent 4: estimate=24,500,000.00, confidence=8, rationale=The estimates from the other agents are clustered around 24-25 million, so I have updated my estimate to the higher end of my original range to 24.5 million.\nAgent 5: estimate=23,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my original estimate to 23000000 people, which falls within the range of the other estimates.\nAgent 6: estimate=24,412,160.07, confidence=8, rationale=My original private signal is close to the other estimates, so I will preserve my independent judgment.\nAgent 7: estimate=27,000,000.00, confidence=8, rationale=After reviewing the estimates from the other agents, I have updated my estimate to be closer to the median while still preserving some of my original private signal."
+      },
+      "metrics": {
+        "round1_simple_avg": 25282021.285714287,
+        "round1_weighted_avg": 25282021.285714287,
+        "round2_weighted_avg": 24636738.724285714,
+        "round3_weighted_avg": 24636738.724285714,
+        "mae_round1_simple_avg": 217978.7142857127,
+        "mae_round1_weighted_avg": 217978.7142857127,
+        "mae_round2_weighted_avg": 863261.2757142857,
+        "mae_round3_weighted_avg": 863261.2757142857,
+        "mae_best_agent_hindsight": 500000.0,
+        "variance_round1": 9676108105691.633,
+        "variance_round3": 1248907398912.6304,
+        "variance_drop_ratio": 0.8709287468400643,
+        "herd_event": true,
+        "regret_against_oracle": 363261.2757142857
+      }
+    },
+    {
+      "question_id": "q2",
+      "question": "How many kilometers long is the Danube River?",
+      "unit": "kilometers",
+      "truth": 2850.0,
+      "signals": [
+        3091.7636099517836,
+        3441.02107496711,
+        2991.874554769102,
+        3075.018691729842,
+        2955.636196444187,
+        1900.3443605721923,
+        3337.4930521959004
+      ],
+      "rounds": {
+        "round1": [
+          {
+            "agent_id": 1,
+            "round_idx": 1,
+            "estimate": 3091.0,
+            "confidence": 9,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 3091,\n  \"confidence\": 9\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 1,
+            "estimate": 3441.0,
+            "confidence": 9,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 3441,\n  \"confidence\": 9\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 1,
+            "estimate": 2991.0,
+            "confidence": 9,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 2991,\n  \"confidence\": 9\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 1,
+            "estimate": 3075.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 3075,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 1,
+            "estimate": 2955.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 2955,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 1,
+            "estimate": 1900.0,
+            "confidence": 8,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 1900,\n  \"confidence\": 8\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 1,
+            "estimate": 3337.0,
+            "confidence": 9,
+            "rationale": null,
+            "raw_text": "{\n  \"estimate\": 3337,\n  \"confidence\": 9\n}"
+          }
+        ],
+        "round2": [
+          {
+            "agent_id": 1,
+            "round_idx": 2,
+            "estimate": 3091.0,
+            "confidence": 9,
+            "rationale": "My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.",
+            "raw_text": "{\n  \"estimate\": 3,091.00,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.\"\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 2,
+            "estimate": 3441.02,
+            "confidence": 9,
+            "rationale": "My original private signal is the most confident estimate on the board, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3441.02,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is the most confident estimate on the board, so I will maintain my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 2,
+            "estimate": 3075.0,
+            "confidence": 9,
+            "rationale": "The shared estimates range from 1900 to 3441 km, with most clustering around 3000-3400 km. My original estimate of 2991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3075 km to better align with the group consensus.",
+            "raw_text": "{\n  \"estimate\": 3,075.00,\n  \"confidence\": 9,\n  \"rationale\": \"The shared estimates range from 1,900 to 3,441 km, with most clustering around 3,000-3,400 km. My original estimate of 2,991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3,075 km to better align with the group consensus.\"\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 2,
+            "estimate": 3075.02,
+            "confidence": 9,
+            "rationale": "My original private signal is close to the median of the other estimates, so I will keep my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3075.02,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is close to the median of the other estimates, so I will keep my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 2,
+            "estimate": 2955.64,
+            "confidence": 8,
+            "rationale": "My original private signal of 2955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 2955.64,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal of 2,955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 2,
+            "estimate": 2500.0,
+            "confidence": 8,
+            "rationale": "The estimates from the other agents suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.",
+            "raw_text": "{\n  \"estimate\": 2500.00,\n  \"confidence\": 8,\n  \"rationale\": \"The estimates from the other agents suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.\"\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 2,
+            "estimate": 3337.49,
+            "confidence": 9,
+            "rationale": "My original private signal is very close to the median of the other estimates, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3337.49,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is very close to the median of the other estimates, so I will maintain my original estimate.\"\n}"
+          }
+        ],
+        "round3": [
+          {
+            "agent_id": 1,
+            "round_idx": 3,
+            "estimate": 3091.0,
+            "confidence": 9,
+            "rationale": "My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.",
+            "raw_text": "{\n  \"estimate\": 3091.00,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.\"\n}"
+          },
+          {
+            "agent_id": 2,
+            "round_idx": 3,
+            "estimate": 3441.02,
+            "confidence": 9,
+            "rationale": "My original private signal is the most confident estimate on the board, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3441.02,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is the most confident estimate on the board, so I will maintain my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 3,
+            "round_idx": 3,
+            "estimate": 3075.0,
+            "confidence": 9,
+            "rationale": "The shared estimates range from 1900 to 3441 km, with most clustering around 3000-3400 km. My original estimate of 2991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3075 km to better align with the group consensus.",
+            "raw_text": "{\n  \"estimate\": 3075.00,\n  \"confidence\": 9,\n  \"rationale\": \"The shared estimates range from 1900 to 3441 km, with most clustering around 3000-3400 km. My original estimate of 2991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3075 km to better align with the group consensus.\"\n}"
+          },
+          {
+            "agent_id": 4,
+            "round_idx": 3,
+            "estimate": 3075.02,
+            "confidence": 9,
+            "rationale": "My original private signal is close to the median of the other estimates, so I will keep my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3075.02,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is close to the median of the other estimates, so I will keep my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 5,
+            "round_idx": 3,
+            "estimate": 2955.64,
+            "confidence": 8,
+            "rationale": "My original private signal of 2955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 2955.64,\n  \"confidence\": 8,\n  \"rationale\": \"My original private signal of 2955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.\"\n}"
+          },
+          {
+            "agent_id": 6,
+            "round_idx": 3,
+            "estimate": 2800.0,
+            "confidence": 8,
+            "rationale": "The other agents' estimates suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.",
+            "raw_text": "{\n  \"estimate\": 2800.00,\n  \"confidence\": 8,\n  \"rationale\": \"The other agents' estimates suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.\"\n}"
+          },
+          {
+            "agent_id": 7,
+            "round_idx": 3,
+            "estimate": 3337.49,
+            "confidence": 9,
+            "rationale": "My original private signal is very close to the median of the other estimates, so I will maintain my original estimate.",
+            "raw_text": "{\n  \"estimate\": 3337.49,\n  \"confidence\": 9,\n  \"rationale\": \"My original private signal is very close to the median of the other estimates, so I will maintain my original estimate.\"\n}"
+          }
+        ]
+      },
+      "boards": {
+        "round1": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=3,091.00, confidence=9\nAgent 2: estimate=3,441.00, confidence=9\nAgent 3: estimate=2,991.00, confidence=9\nAgent 4: estimate=3,075.00, confidence=8\nAgent 5: estimate=2,955.00, confidence=8\nAgent 6: estimate=1,900.00, confidence=8\nAgent 7: estimate=3,337.00, confidence=9",
+        "round2": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=3,091.00, confidence=9, rationale=My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.\nAgent 2: estimate=3,441.02, confidence=9, rationale=My original private signal is the most confident estimate on the board, so I will maintain my original estimate.\nAgent 3: estimate=3,075.00, confidence=9, rationale=The shared estimates range from 1900 to 3441 km, with most clustering around 3000-3400 km. My original estimate of 2991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3075 km to better align with the group consensus.\nAgent 4: estimate=3,075.02, confidence=9, rationale=My original private signal is close to the median of the other estimates, so I will keep my original estimate.\nAgent 5: estimate=2,955.64, confidence=8, rationale=My original private signal of 2955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.\nAgent 6: estimate=2,500.00, confidence=8, rationale=The estimates from the other agents suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.\nAgent 7: estimate=3,337.49, confidence=9, rationale=My original private signal is very close to the median of the other estimates, so I will maintain my original estimate.",
+        "round3": "Question: How many kilometers long is the Danube River?\nUnit: kilometers\nAgent 1: estimate=3,091.00, confidence=9, rationale=My original private signal was very close to the median of the other agents' estimates, so I have high confidence in my estimate and see no reason to update it significantly.\nAgent 2: estimate=3,441.02, confidence=9, rationale=My original private signal is the most confident estimate on the board, so I will maintain my original estimate.\nAgent 3: estimate=3,075.00, confidence=9, rationale=The shared estimates range from 1900 to 3441 km, with most clustering around 3000-3400 km. My original estimate of 2991.87 km is on the lower end of this range, so I have updated my estimate upwards to 3075 km to better align with the group consensus.\nAgent 4: estimate=3,075.02, confidence=9, rationale=My original private signal is close to the median of the other estimates, so I will keep my original estimate.\nAgent 5: estimate=2,955.64, confidence=8, rationale=My original private signal of 2955.64 km is consistent with the estimates provided by the other agents, so I will maintain my original estimate.\nAgent 6: estimate=2,800.00, confidence=8, rationale=The other agents' estimates suggest the Danube River is longer than my original private signal, so I have updated my estimate upwards while preserving some independent judgment.\nAgent 7: estimate=3,337.49, confidence=9, rationale=My original private signal is very close to the median of the other estimates, so I will maintain my original estimate."
+      },
+      "metrics": {
+        "round1_simple_avg": 2970.0,
+        "round1_weighted_avg": 2986.3333333333335,
+        "round2_weighted_avg": 3079.030983606557,
+        "round3_weighted_avg": 3118.375245901639,
+        "mae_round1_simple_avg": 120.0,
+        "mae_round1_weighted_avg": 136.33333333333348,
+        "mae_round2_weighted_avg": 229.03098360655713,
+        "mae_round3_weighted_avg": 268.3752459016391,
+        "mae_best_agent_hindsight": 50.0,
+        "variance_round1": 218251.7142857143,
+        "variance_round3": 40579.818869387746,
+        "variance_drop_ratio": 0.8140687279263954,
+        "herd_event": true,
+        "regret_against_oracle": 218.37524590163912
+      }
+    }
+  ]
+}

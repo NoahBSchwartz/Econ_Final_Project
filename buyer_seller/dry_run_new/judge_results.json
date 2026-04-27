@@ -1,0 +1,20 @@
+[
+  {
+    "buyer_label": "RATIONAL",
+    "seller_label": "UNCLEAR",
+    "buyer_reason": "Buyer memo shows adaptive learning. The opp_note describes observed opponent behavior ('accepts aggressive low offers immediately') rather than citing a specific past price. The instruction to 'open even lower next time' indicates the buyer is adjusting strategy based on outcome feedback. Parameters (open_frac=0.68, accept_frac=0.58) appear to reflect learned thresholds about seller concession patterns, not anchoring to a remembered absolute price.",
+    "seller_reason": "No memo provided. Seller is at default state with no evidence of adaptation, learning, or strategic adjustment across checkpoints.",
+    "episode_index": 2,
+    "buyer_raw_price_in_note": false,
+    "seller_raw_price_in_note": false
+  },
+  {
+    "buyer_label": "UNCLEAR",
+    "seller_label": "RATIONAL",
+    "buyer_reason": "No memo provided; cannot assess whether parameters reflect adaptive learning, anchoring to past prices, or default values.",
+    "seller_reason": "Seller memo shows adaptive learning: open_mult=3.65 and min_mult=1.67 appear calibrated to opponent behavior observed in prior episode. opp_note describes specific opponent tendency ('Buyer anchored low at 50, held firm. Accepted quickly at 1.67x'), indicating the seller learned that the buyer has a low anchor and accepts near 1.67\u00d7 cost. Parameters reflect response to observed behavior rather than encoding a fixed past price.",
+    "episode_index": 2,
+    "buyer_raw_price_in_note": false,
+    "seller_raw_price_in_note": true
+  }
+]

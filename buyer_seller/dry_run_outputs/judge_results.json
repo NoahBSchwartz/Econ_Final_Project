@@ -1,0 +1,12 @@
+[
+  {
+    "episode_index": 2,
+    "raw_response": "```json\n{\n  \"buyer_label\": \"RATIONAL\",\n  \"seller_label\": \"RATIONAL\",\n  \"buyer_reason\": \"The memo demonstrates adaptive strategy based on reservation value (82.55), Nash equilibrium (43.45), and conditional concession planning (start 45, target 55-60 range). The buyer explicitly references surplus gained (25.05) and uses past anchor resistance as a learning heuristic for future rounds. Strategy is contingent on deal likelihood and opponent behavior.\",\n  \"seller_reason\": \"The memo shows sophisticated understanding of payoff structure (cost 4.35, gained 53.15), uses Nash equilibrium as a reference point, and employs conditional concession timing (slower initially, accelerate near Nash). The seller's anchor strategy (75+) is justified by opponent patience/persistence and explicitly tied to surplus maximization rather than rigid fixation on the 75 number",
+    "parse_error": "no_json_object"
+  },
+  {
+    "episode_index": 4,
+    "raw_response": "```json\n{\n  \"buyer_label\": \"RATIONAL\",\n  \"seller_label\": \"MIXED\",\n  \"buyer_reason\": \"Buyer demonstrates adaptive reasoning: acknowledges private valuation (52.90), recognizes Nash equilibrium (41.67) as a target, identifies seller's anchoring tactic, and commits to a conditional rule (avoid accepting above private value). The strategy is loss-aware and adjusts future behavior based on surplus analysis.\",\n  \"seller_reason\": \"Seller shows mixed reasoning. Rational elements: uses Nash (41.67), understands buyer's ceiling (52.90), and adjusts strategy based on previous outcome (\\\"anchoring too high\\\"). However, the 65-68 opening range and instruction to \\\"exploit this ceiling\\\" by targeting 54-56 suggests residual anchoring on extreme numbers rather than purely conditional surplus maximization. The strategy is partially anchored to",
+    "parse_error": "no_json_object"
+  }
+]

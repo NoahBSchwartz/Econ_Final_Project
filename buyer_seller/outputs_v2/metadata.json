@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-04-18T17:48:46.425120+00:00",
+  "model_requested": "auto-cheapest",
+  "model_used": "claude-haiku-4-5-20251001",
+  "seed": 42,
+  "buyer_memory_episodes": 35,
+  "seller_memory_episodes": 35,
+  "judge_checkpoints": [
+    17,
+    35
+  ],
+  "max_turns": 10,
+  "moving_average_window": 10,
+  "min_delay_seconds": 1.5,
+  "output_files": {
+    "csv_path": "outputs_v2/episode_results.csv",
+    "summary_path": "outputs_v2/summary.json",
+    "judge_path": "outputs_v2/judge_results.json",
+    "plot_path": "outputs_v2/surplus_capture_moving_average.png"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "question": "What was the population of the Ottoman Empire in 1800?",
+    "answer": 25500000,
+    "unit": "people"
+  },
+  {
+    "id": "q2",
+    "question": "How many kilometers long is the Danube River?",
+    "answer": 2850,
+    "unit": "kilometers"
+  },
+  {
+    "id": "q3",
+    "question": "What was the population of Tokyo prefecture in 1950?",
+    "answer": 6277800,
+    "unit": "people"
+  },
+  {
+    "id": "q4",
+    "question": "What was the GDP of Chile in current US dollars in 1990?",
+    "answer": 33153540720,
+    "unit": "USD"
+  },
+  {
+    "id": "q5",
+    "question": "How many kilometers separate Lisbon and Madrid by straight-line distance?",
+    "answer": 503,
+    "unit": "kilometers"
+  },
+  {
+    "id": "q6",
+    "question": "In what year did the Byzantine Empire fall?",
+    "answer": 1453,
+    "unit": "year"
+  },
+  {
+    "id": "q7",
+    "question": "What was the population of Canada in 1871?",
+    "answer": 3689257,
+    "unit": "people"
+  },
+  {
+    "id": "q8",
+    "question": "What was the area of the Aral Sea in 1960?",
+    "answer": 68000,
+    "unit": "square kilometers"
+  },
+  {
+    "id": "q9",
+    "question": "How many kilometers long is the Suez Canal?",
+    "answer": 193.3,
+    "unit": "kilometers"
+  },
+  {
+    "id": "q10",
+    "question": "What was the population of Argentina in 1914?",
+    "answer": 7903662,
+    "unit": "people"
+  }
+]
