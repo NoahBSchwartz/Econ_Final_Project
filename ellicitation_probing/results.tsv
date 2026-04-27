@@ -1,0 +1,183 @@
+commit	dev_auc	status	description
+2aed5e0	0.681310	keep	baseline qwen L12 logistic C=1.0
+3550b2b	0.691647	keep	qwen L20 logistic C=1.0
+738c022	0.682744	discard	qwen L25 logistic C=1.0
+baed2e3	0.702108	keep	qwen L22 logistic C=1.0
+92e7fea	0.688267	discard	qwen L23 logistic C=1.0
+7d006e6	0.702065	discard	qwen L21 logistic C=1.0
+8e80dc8	0.730048	keep	qwen L22 logistic C=0.01
+a954345	0.736684	keep	qwen L22 logistic C=0.001
+ad13dc0	0.719856	discard	qwen L22 C=0.0001
+5edd02a	0.731435	discard	qwen L22 C=0.0003
+46f2718	0.740505	keep	qwen L24 C=0.001
+7a2ec06	0.733847	discard	qwen L26 C=0.001
+4fb2580	0.765293	keep	qwen concat L18-26 step2 C=0.001
+17a75f0	0.765024	discard	qwen concat all layers 0..28 C=0.001 slow
+b3e5a11	0.767697	keep	concat L18-26 + nextok feats C=0.001
+9aa29da	0.765033	discard	concat L14-28 step2 C=0.001
+5165777	0.764780	discard	concat L18-26+extras C=0.0003
+a89e7b0	0.761591	discard	concat L18-26+extras C=0.003
+64d4428	0.764573	discard	ensemble avg per-layer + extras
+229f8bf	0.767639	discard	L2-normalized concat + extras C=0.001
+6d4a2fa	0.697775	discard	MLP (128) on concat features
+6d6843b	0.761904	discard	concat even layers + extras
+03c5986	0.766212	discard	qwen+llama late layers+extras
+7ead4cd	0.759087	discard	concat L20,22,24+extras
+1f63375	0.763050	discard	stacking 5-fold OOF L16-28+extras
+73ecb77	0.767839	keep	concat + norms + squared extras
+53c7177	0.763705	discard	mean-pool + diff added
+64b6180	0.767077	discard	C=0.0005
+31edd6c	0.765037	discard	C=0.002
+3361427	0.768899	keep	richer nextok feats
+5e06d01	0.759956	discard	stack per-layer OOF + HGB
+9e80a81	0.768870	discard	C=0.0008
+76cdca9	0.768548	discard	C=0.0012
+8af63f5	0.765487	discard	ensemble C=0.001+0.005
+8fa48f7	0.754219	discard	PCA-512 concat L10-28
+61342eb	0.761656	discard	concat L18-28 step2
+34e8dae	0.764224	discard	concat L18,20,22,24
+ac7b055	0.762399	discard	bagging 5 bootstrap logistic
+33337ce	0.717652	discard	llama concat L20-32 step4
+2d573dc	0.763928	discard	C=0.0002
+a0ad94d	0.752671	discard	mean-pool L18-26 single
+6e3c62d	0.769667	keep	qwen concat + qwen+llama extras
+336edd2	0.769186	discard	layer diffs added
+417a9d8	0.769618	discard	C=0.0007 qwen+llama extras
+e4d88f9	0.768358	discard	C=0.0015
+a947d5e	0.769156	discard	qwen concat + llama L24,28,32 activations
+349c9eb	0.764961	discard	blend concat+HGB on extras 0.7/0.3
+b4e35ec	0.771712	keep	ensemble 2 concat probes diff layer subsets
+a25037a	0.768081	discard	ensemble 3 concat probes
+7217340	0.771922	keep	ensemble C=0.001+0.0007 diff subsets
+ef799db	0.770890	discard	ensemble 3 probes
+54bdb63	0.782581	keep	ensemble qwen-only + qwen+llama concat
+8837fb4	0.780296	discard	3-way ensemble w/ llama-only
+98f5508	0.782062	discard	weights 0.4/0.6
+37005ff	0.782168	discard	weights 0.6/0.4
+6c4c87c	0.773279	discard	both probes with llama
+74c5531	0.782875	keep	more llama layers in b (20-32)
+bd45fcd	0.780121	discard	expand qwen layers in a
+fb5b545	0.779339	discard	shrink a to [20,22,24]
+35966df	0.784249	keep	b C=0.0005
+58ffaf5	0.786045	keep	b C=0.0003
+54608a6	0.787264	keep	b C=0.0002
+1137dbe	0.787725	keep	b C=0.00015
+6e41522	0.787790	keep	b C=0.0001
+b14b69b	0.786534	discard	b C=0.00005
+5c914b8	0.786580	discard	a C=0.0005
+a446511	0.788147	keep	a C=0.002
+f73a721	0.787620	discard	a C=0.003
+8a1ec08	0.787490	discard	weights 0.55/0.45
+a198067	0.785767	discard	3-way ensemble qwen+llama
+c5cfbf5	0.787355	discard	b qwen [17,20,23,26]
+e94b517	0.786818	discard	b qwen 6 layers
+c887651	0.787775	discard	sigmoid probs avg
+55b8155	0.787776	discard	b llama [26,28,30,32]
+6138efb	0.788932	keep	b llama [18,22,26,30,32]
+4c53f5c	0.789745	keep	b llama L14-32
+7b7f47e	0.790087	keep	b llama L10-32 step4
+a5f3979	0.790825	keep	b llama L6-32
+3d6a517	0.790921	keep	b llama L2-32 step4
+7bf371d	0.791173	keep	b qwen L10-28 step4 + llama L2-32
+39593a9	0.790658	discard	b C=0.00007
+36c65b1	0.791260	keep	b C=0.00015 wider layers
+a8db210	0.790761	discard	b C=0.0002
+bdb24c6	0.786372	discard	a +L28
+f4fe2e7	0.792767	keep	a +L16
+2730e29	0.792851	keep	a L14-26
+6e62689	0.793325	keep	a L12-26
+30b3bfc	0.792876	discard	a L8-26
+a1db58f	0.793327	keep	a C=0.0015
+20fccf8	0.793332	keep	a C=0.001
+3112fe4	0.793088	discard	a C=0.0008
+177e6f9	0.783512	discard	a w/ llama hurts diversity
+d87c525	0.792705	discard	llama-only 3rd probe
+4c91dcc	0.793909	keep	richer extras (log_abs_alp, sqrt)
+6940c43	0.793879	discard	b llama dense step2 slow
+b9521ce	0.793746	discard	b C=0.0001
+23b88d6	0.793674	discard	b C=0.0002
+9790736	0.793802	discard	drop dup ex^2
+ae00431	0.793596	discard	extras-only probe in ensemble
+47bb12c	0.793900	discard	a C=0.0012
+49be0a2	0.793894	discard	drop norms
+b86c5f3	0.785868	discard	DoM 3rd probe hurts
+a6632e9	0.794600	keep	add HGB on extras (w=0.1)
+e27d4d0	0.793517	discard	HGB w=0.15
+506705e	0.794876	keep	HGB w=0.08
+b98e810	0.794872	discard	HGB w=0.05 (tie)
+2ef0c1f	0.794570	discard	HGB depth=3 lr=0.03
+22b497e	0.794971	keep	HGB depth=6 l2=2
+2c4505f	0.794770	discard	HGB + norms
+df75a0e	0.795166	keep	HGB w=0.07 depth=6
+cdc2857	0.795080	discard	HGB w=0.06
+7cd98bf	0.795186	keep	bag 3 HGBs
+f9fb251	0.795223	keep	rank aggregation
+c2d7c76	0.795133	discard	rank 0.45/0.45/0.10
+6120177	0.795160	discard	rank 0.48/0.48/0.04
+8690d54	0.793539	discard	b denser qwen slow
+ef04cad	0.796533	keep	a add L10
+febc396	0.795880	discard	a add L8
+748636a	0.797175	keep	a C=0.0015 L10-26
+f9ed03d	0.797429	keep	a C=0.002
+9cbf46b	0.797058	discard	a C=0.003
+ef9fa86	0.791774	discard	a add L28
+e766af0	0.796856	discard	w 0.50/0.43/0.07
+e1e4455	0.797748	keep	w 0.43/0.50/0.07
+bdc3f75	0.797709	discard	w 0.40/0.53/0.07
+9f97be7	0.797863	keep	b add qwen L6
+a81bc04	0.797353	discard	b add qwen L2
+fb4fe37	0.797875	keep	w 0.40/0.53/0.07
+efff6b3	0.797386	discard	w 0.35/0.58/0.07
+b65d448	0.797830	discard	b C=0.0001
+3c66ae2	0.797725	discard	b C=0.0002
+da341c1	0.797594	discard	a odd layers
+02a117d	0.797853	discard	w 0.39/0.53/0.08
+3971d4f	0.796113	discard	b add L20,24
+11003ee	0.797617	discard	a dense L10..26 slow
+76ebcf0	0.796222	discard	z-score agg
+4170d10	0.797450	discard	4th probe llama-only
+e690209	0.797677	discard	a C=0.0025
+be4e6d7	0.794084	discard	a odd layers
+31c3f54	0.796680	discard	a add L8
+612c8ca	0.797966	keep	drop ex^2
+3bd1eab	0.797864	discard	signed sqrt extras
+682bb0a	0.797879	discard	HGB depth=5
+1285b59	0.798254	keep	HGB depth=8
+afbb464	0.797882	discard	HGB depth=10
+0cc316d	0.798222	discard	HGB 5 seeds
+d51d5d9	0.798011	discard	lr=0.03
+033f159	0.797877	discard	lr=0.06
+6eeafd3	0.798217	discard	w 0.39/0.53/0.08
+9812011	0.798204	discard	w 0.41/0.52/0.07
+89b773f	0.797966	discard	HGB+summary acts
+366ba2a	0.798224	discard	w 0.385/0.525/0.09
+507eb93	0.793800	discard	a +llama L32
+35bbee3	0.797969	discard	b2 variant added
+1b9c561	0.798115	discard	HGB w=0.06
+d48745f	0.798151	discard	a C=0.0017
+5b46251	0.798051	discard	w 0.40/0.54/0.06
+65a0e0e	0.797732	discard	HGB l2=0.5
+a444114	0.797938	discard	HGB l2=4
+b5585a0	0.797853	discard	HGB msl=40
+f72b8ce	0.798254	discard	HGB max_iter=400 (tie)
+7b52f43	0.798256	keep	b no norms
+f41c9d3	0.798201	discard	a no norms
+c9fd623	0.798117	discard	b C=0.0001 no norms
+3148b68	0.798000	discard	b C=0.0002 no norms
+effcf95	0.795349	discard	a add L27
+8038e29	0.798336	keep	cross-model extras interactions
+a91ae0d	0.798183	discard	more cross interactions
+2fee9ce	0.798565	keep	only cross diffs
+faeea55	0.798321	discard	add cross sums
+50455d9	0.798596	keep	w 0.42/0.51/0.07
+662bb27	0.798593	discard	w 0.44/0.49/0.07
+b15d7e1	0.790892	discard	a + llama L28
+be25111	0.798274	discard	b drop llama L2
+b3865ad	0.798680	keep	w 0.415/0.505/0.08
+b650e62	0.798730	keep	w 0.41/0.50/0.09
+18bcbc4	0.798827	keep	w 0.40/0.50/0.10
+02e28d0	0.798631	discard	w 0.39/0.49/0.12
+0eed1fa	0.798818	discard	w 0.38/0.52/0.10
+f2a2a13	0.798709	discard	w 0.395/0.495/0.11
+1063d6d	0.798763	discard	w 0.42/0.48/0.10
+092ac59	0.798294	discard	HGB w/ PCA-32
